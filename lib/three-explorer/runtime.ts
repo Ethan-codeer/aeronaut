@@ -1,5 +1,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import type { DisplayMode } from "./digital-hangar";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { downloadModel } from "./download";
 import { frameAirframe } from "./camera";
@@ -47,6 +49,7 @@ export interface ExplorerHandle {
   autoRotate: (enabled: boolean) => void;
   selectPart: (part: string | null) => void;
   setPalette: (colors: Record<string, string>) => boolean;
+  display: (mode: DisplayMode) => void;
   dispose: () => void;
 }
 interface Options {
@@ -54,6 +57,7 @@ interface Options {
   startedAt?: number;
   initialQuality?: Quality;
   views?: typeof viewPresets;
+  studio?: boolean;
   canvas: HTMLCanvasElement;
   container: HTMLElement;
   url: string;
@@ -235,13 +239,33 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
   const fill = new THREE.DirectionalLight(0x8dbedb, 1.5);
   fill.position.set(-30, 15, -20);
   scene.add(fill);
+  const clay = new THREE.MeshStandardMaterial({
+    color: 0xd0c5b6,
+    roughness: 0.74,
+  });
+  const wireframe = new THREE.MeshBasicMaterial({
+    color: 0x8ed1f5,
+    wireframe: true,
+  });
+  let studioMap: THREE.WebGLRenderTarget | null = null;
+  function prepareStudio() {
+    const room = new RoomEnvironment();
+    const generator = new THREE.PMREMGenerator(renderer);
+    try {
+      studioMap = generator.fromScene(room, 0.04, 0.1, 100, { size: 128 });
+      scene.environment = studioMap.texture;
+      scene.environmentIntensity = 0.75;
+    } finally {
+      room.dispose();
+      generator.dispose();
+    }
+  }
   const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 400);
   const controls = new OrbitControls(camera, o.canvas);
   controls.enableDamping = false;
-  controls.enablePan = false;
+  controls.enablePan = true;
   controls.minDistance = 7;
   controls.maxDistance = 150;
-  controls.maxPolarAngle = Math.PI * 0.94;
   controls.touches.ONE = THREE.TOUCH.ROTATE;
   controls.touches.TWO = THREE.TOUCH.DOLLY_PAN;
   const metrics: ViewerMetrics = {
@@ -267,6 +291,7 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
     state: "ready",
   };
   function emit(force = false) {
+    if (!ready || disposed) return;
     const now = performance.now();
     if (force || now - lastEmit > 250) {
       lastEmit = now;
@@ -468,14 +493,25 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
     document.removeEventListener("visibilitychange", visibility);
     o.canvas.removeEventListener("webglcontextlost", lost);
     clearHighlight();
+    o.signal.removeEventListener("abort", dispose);
+    clay.dispose();
+    wireframe.dispose();
+    studioMap?.dispose();
+    scene.environment = null;
     o.canvas.removeEventListener("pointerdown", pointerDown);
     o.canvas.removeEventListener("pointerup", pointerUp);
+    airframe?.traverse((object) => {
+      if (object instanceof THREE.Mesh && object.userData.studioMaterial)
+        object.material = object.userData.studioMaterial;
+    });
     releaseObject(scene);
     scene.clear();
     renderer.dispose();
     renderer.forceContextLoss();
   }
+  o.signal.addEventListener("abort", dispose, { once: true });
   try {
+    o.signal.throwIfAborted();
     o.onPhase("下载 GLB 模型");
     const downloadStart = performance.now();
     const result = await downloadModel(
@@ -540,6 +576,7 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
         metrics.geometryBytes += object.geometry.index?.array.byteLength || 0;
       }
     });
+    if (o.studio) prepareStudio();
     const grid = new THREE.GridHelper(size * 1.6, 16, 0x315268, 0x203e52);
     grid.position.y = bounds.min.y - center.y - 0.08;
     scene.add(grid);
@@ -558,6 +595,27 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
     return {
       view,
       selectPart,
+      display(mode) {
+        if (!airframe || disposed) return;
+        airframe.traverse((object) => {
+          if (!(object instanceof THREE.Mesh)) return;
+          if (!object.userData.studioMaterial)
+            object.userData.studioMaterial =
+              baseMaterials.get(object) ?? object.material;
+        });
+        clearHighlight();
+        o.onPart?.(null);
+        airframe.traverse((object) => {
+          if (!(object instanceof THREE.Mesh)) return;
+          object.material =
+            mode === "studio"
+              ? object.userData.studioMaterial
+              : mode === "clay"
+                ? clay
+                : wireframe;
+        });
+        schedule();
+      },
       setPalette(colors) {
         if (!airframe || disposed) return false;
         // Validate the whole material transaction before changing any color.

@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "737-max-8",
+    "name": "Boeing 737 MAX 8",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 657176,
+        "sha256": "8d6a93a2bf47e06c7e585784a788130cb7e66eb191385e54e5230ef584ea83f7",
+        "triangles": 78776,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1364056,
+        "sha256": "eebaa8d1779c87802040832b0ca0a4bff9b1724715774e4b9425750f9b33e3b1",
+        "triangles": 181480,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "747-8i",
+    "name": "Boeing 747-8 Intercontinental",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 1186584,
+        "sha256": "97a476d873772d5f186e52d797370d6713b5a0caadea1015636b8bbb37c6e9e6",
+        "triangles": 147388,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 2512648,
+        "sha256": "e33e5f62fc35d778a37dec0ae884d5ad3f8a8b776ad6d97d42d38d0e38989ae6",
+        "triangles": 341748,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "787-9",
+    "name": "Boeing 787-9 Dreamliner",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 801120,
+        "sha256": "5d15d1672977e246342b64746285eded2c0bfea71f1904a525a91a7da6a87133",
+        "triangles": 98408,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1717932,
+        "sha256": "83bf3d98d1ab763b588f4dda06e8929b869926f50e62d53b3546a57607adc3bd",
+        "triangles": 234784,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "a320neo",
+    "name": "Airbus A320neo",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 623404,
+        "sha256": "f3f50b5b8473900ff83b651a5b2b406193fee74dd83f8e34d45d5d5a9c129935",
+        "triangles": 74968,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1303524,
+        "sha256": "a696755840aa18c99c81a6e9a7e7bfa6723c104d19a24a8b23ca80de72de51c4",
+        "triangles": 174656,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "a350-900",
+    "name": "Airbus A350-900",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 870800,
+        "sha256": "ec59b9fa1fc6f60da662783fd3373e839cde78604d8b098a55b5caa183eea26f",
+        "triangles": 108496,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1885944,
+        "sha256": "c56f96a6ff576d57dc6e4cd0cb4092b8bc7b8f91d8da6c8bc00f914b1a6dae4f",
+        "triangles": 259968,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "a380-800",
+    "name": "Airbus A380-800",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 1371332,
+        "sha256": "e28aaed56c21d6650dea99bdc549fa7521b93d2934b3e468cd57e639188e52ed",
+        "triangles": 173656,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 2858680,
+        "sha256": "9b57ad40dac12c738e8d6d55d35ffe226c9619e7144538f5633c6adb9910a96f",
+        "triangles": 392960,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "c919",
+    "name": "COMAC C919",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 641632,
+        "sha256": "e89c2126b6214a225eb74b2438441d21504aaddf3c90b24dc0ae157fc1a362f9",
+        "triangles": 77070,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1350992,
+        "sha256": "dd780b274612848d6ba699e60ae38c6f23a901e24abd860eb8413372fe5da985",
+        "triangles": 181070,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "e195-e2",
+    "name": "Embraer E195-E2",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "variants": {
+      "balanced": {
+        "bytes": 638256,
+        "sha256": "43c5fa46c8a9a62e58fab5ccade959b5a1fa518f7e88f8508113a53625c36fdb",
+        "triangles": 77308,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1350236,
+        "sha256": "7dd4a0db27fc12bba40453470f26fcbe2b5873fd790f3a84f89b8c8284f986ed",
+        "triangles": 182518,
+        "textures": 0
+      }
+    }
+  }
+]

@@ -113,9 +113,13 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 12px;
+  max-width: 100%;
+  font-size: 14px;
 }
 .secondaryControls select {
+  min-width: 0;
+  max-width: 100%;
+  font-size: 1rem;
   background: var(--surface);
   color: var(--text);
   padding: 10px;

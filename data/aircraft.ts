@@ -178,8 +178,8 @@ const rows: [
     "熟悉轮廓里的新一代技术。",
     "737 MAX 8 是 737 MAX 家族中的主力型号，使用 LEAP-1B 发动机和先进技术翼梢。具体航司布局差异较大。",
     "2016-01-29",
-    39.52,
-    35.9,
+    39.47,
+    35.92,
     12.3,
     6480,
     0.79,
@@ -277,9 +277,9 @@ const rows: [
     "小而出众，区域飞行的新可能。",
     "E195-E2 是 E-Jets E2 家族中最大的型号，采用新机翼和齿轮传动涡扇发动机，典型客舱为 2-2 布局。",
     "2017-03-29",
-    41.5,
-    35.12,
-    10.9,
+    41.603,
+    35.124,
+    10.71,
     5556,
     0.78,
     120,
@@ -334,6 +334,12 @@ export const aircraft: Aircraft[] = rows.map((r, i) => {
     url,
   ] = r;
   const sourceUrl = boeingDocs[model] ?? url;
+  const dimensionsSource =
+    model === "E195-E2"
+      ? "https://www.easa.europa.eu/en/downloads/7382/en"
+      : model === "737 MAX 8"
+        ? "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=26"
+        : sourceUrl;
   const slug = model.toLowerCase().replaceAll(" ", "-");
   const photo = (
     photoCredits as Record<
@@ -368,9 +374,12 @@ export const aircraft: Aircraft[] = rows.map((r, i) => {
       ? `${photo.author} · ${photo.license}`
       : "AERONAUT 原创机型示意图 · 非工程比例图",
     sources: {
-      length: sourceUrl,
-      wingspan: sourceUrl,
-      height: sourceUrl,
+      length: dimensionsSource,
+      wingspan: dimensionsSource,
+      height:
+        model === "737 MAX 8"
+          ? "https://www.boeing.com/commercial/737max"
+          : dimensionsSource,
       range:
         model === "E195-E2"
           ? "https://www.embraer.com/media/ue1bdfnq/e195-e2-spec-1.pdf"

@@ -1,0 +1,67 @@
+{
+  "slug": "737-max-8",
+  "name": "Boeing 737 MAX 8",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 39.47,
+    "span": 35.92,
+    "height": 12.3,
+    "diameter": 3.76
+  },
+  "sources": [
+    {
+      "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, sections 2.2.2 and 2.3.2",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=26",
+      "verified": "737-8 overall length 39.47 m, fuselage length 39.12 m, span 35.92 m, width 3.76 m, fuselage depth 4.01 m, stabilizer span 14.35 m, engine location, clearances, gear placement, and 2.92 m upper-to-lower winglet tip height."
+    },
+    {
+      "title": "Boeing 737 MAX technical specifications",
+      "url": "https://www.boeing.com/commercial/737max",
+      "verified": "Boeing specifies 12.3 m nominal height and CFM LEAP-1B engines for the 737-8. Its product table rounds overall length and span to 39.5 m and 35.9 m."
+    }
+  ],
+  "notes": [
+    "The 737-8 uses the low-slung MAX fuselage, a pointed radome, a rising tail cone, and a swept dorsal fin fillet. The horizontal stabilizer reaches the published aftmost overall extent.",
+    "Each Advanced Technology wingtip has an upper swept blade and distinct lower blade. The close-set LEAP-1B nacelles have flattened lower contours and chevron trailing edges.",
+    "The layout uses the twin overwing exits and standard forward and aft cabin doors of a representative 737-8. Airfoil thicknesses and surface details are reconstructions from planning drawings."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 2.4,
+      "triangles": 181480,
+      "bytes": 1364056,
+      "sha256": "eebaa8d1779c87802040832b0ca0a4bff9b1724715774e4b9425750f9b33e3b1",
+      "primitives": 28,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 0.96,
+      "triangles": 78776,
+      "bytes": 657176,
+      "sha256": "8d6a93a2bf47e06c7e585784a788130cb7e66eb191385e54e5230ef584ea83f7",
+      "primitives": 28,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}

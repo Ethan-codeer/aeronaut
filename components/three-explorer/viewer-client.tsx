@@ -1,10 +1,13 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import {
-  boeing747 as manifest,
-  boeingVariant,
-  boeing747Views,
-} from "@/lib/three-explorer/boeing747";
+  hangarPath,
+  hangarViews,
+  type HangarAsset,
+  type ModelQuality,
+  type DisplayMode,
+} from "@/lib/three-explorer/digital-hangar";
+import { anatomyParts } from "@/data/anatomy";
 import {
   createExplorer,
   type ExplorerHandle,
@@ -14,16 +17,25 @@ import {
   viewLabels,
   formatMiB,
   type ViewName,
-  type Quality,
 } from "@/lib/three-explorer/policy";
 import styles from "./explorer.module.css";
 export function ViewerClient({
   onClose,
-  onRetry,
   startedAt,
+  asset,
+  onPart,
+  part,
+  liveries,
 }: {
   onClose: () => void;
-  onRetry: () => void;
+  asset: HangarAsset;
+  onPart?: (part: string | null) => void;
+  part?: string | null;
+  liveries?: {
+    id: string;
+    name: string;
+    colors: { paint: string; accent: string };
+  }[];
   startedAt: number;
 }) {
   const container = useRef<HTMLDivElement>(null),
@@ -34,42 +46,55 @@ export function ViewerClient({
     [metrics, setMetrics] = useState<ViewerMetrics | null>(null),
     [error, setError] = useState(""),
     [view, setView] = useState<ViewName>("overview"),
-    [quality, setQuality] = useState<Quality>("balanced"),
+    [quality, setQuality] = useState<ModelQuality>("balanced"),
+    [mode, setMode] = useState<DisplayMode>("studio"),
+    [palette, setPalette] = useState(""),
+    [attempt, setAttempt] = useState(0),
     [autoRotate, setAutoRotate] = useState(false);
-  const qualityRef = useRef<Quality>("balanced");
-  const variant = boeingVariant(quality);
+  const variant = asset.variants[quality];
+  const url = hangarPath(asset, `${quality}.glb`);
   useEffect(() => {
-    if (!container.current || !canvas.current) return;
+    const stage = container.current;
+    const target = canvas.current;
+    if (!stage || !target) return;
     const controller = new AbortController();
     let closed = false;
-    void createExplorer({
-      startedAt,
-      canvas: canvas.current,
-      container: container.current,
-      url: variant.url,
-      expectedBytes: variant.bytes,
-      expectedSha256: variant.sha256,
-      expectedTextures: variant.textures,
-      initialQuality: qualityRef.current,
-      views: boeing747Views,
-      signal: controller.signal,
-      onProgress: (n, total) => {
-        if (!closed) setProgress(Math.min(100, Math.round((n / total) * 100)));
-      },
-      onPhase: (p) => {
-        if (!closed) setPhase(p);
-      },
-      onMetrics: (m) => {
-        if (!closed) setMetrics(m);
-      },
-      onFatal: (message) => {
-        if (!closed) {
-          controller.abort();
-          setError(message);
-        }
-      },
-    })
+    void Promise.resolve()
+      .then(() => {
+        if (closed) return;
+        return createExplorer({
+          startedAt,
+          canvas: target,
+          container: stage,
+          url,
+          expectedBytes: variant.bytes,
+          expectedSha256: variant.sha256,
+          expectedTextures: variant.textures,
+          initialQuality: quality === "ultra" ? "high" : "balanced",
+          views: hangarViews,
+          studio: true,
+          onPart,
+          signal: controller.signal,
+          onProgress: (n, total) => {
+            if (!closed)
+              setProgress(Math.min(100, Math.round((n / total) * 100)));
+          },
+          onPhase: (p) => {
+            if (!closed) setPhase(p);
+          },
+          onMetrics: (m) => {
+            if (!closed) setMetrics(m);
+          },
+          onFatal: (message) => {
+            if (!closed) {
+              controller.abort();
+              setError(message);
+            }
+          },
+        });
+      })
       .then((value) => {
+        if (!value) return;
         if (closed) {
           value.dispose();
           return;
@@ -90,7 +115,20 @@ export function ViewerClient({
       handle.current?.dispose();
       handle.current = null;
     };
-  }, [startedAt, variant]);
+  }, [startedAt, variant, url, quality, attempt, onPart]);
+  function changeQuality(value: ModelQuality) {
+    setMetrics(null);
+    setProgress(0);
+    setPhase("下载 GLB 模型");
+    setError("");
+    setView("overview");
+    setAutoRotate(false);
+    setMode("studio");
+    setPalette("");
+    onPart?.(null);
+    setQuality(value);
+    setAttempt((n) => n + 1);
+  }
   const ready = !!metrics && !error;
   function changeView(value: ViewName) {
     handle.current?.view(value);
@@ -104,13 +142,13 @@ export function ViewerClient({
         aria-busy={!ready && !error}
       >
         <canvas
-          key={variant.id}
+          key={`${url}:${attempt}`}
           ref={canvas}
           className={styles.canvas}
           style={{ visibility: error ? "hidden" : "visible" }}
           tabIndex={ready ? 0 : -1}
           role="img"
-          aria-label="可旋转的Boeing 747-8洲际型四发客机模型；左右方向键旋转，加减键缩放，Home重置"
+          aria-label={`可旋转的${asset.name}模型；左右方向键旋转，加减键缩放，Home重置`}
           onKeyDown={(e) => {
             if (!ready) return;
             if (
@@ -145,15 +183,17 @@ export function ViewerClient({
         {error && (
           <>
             <img
-              src={manifest.posterUrl}
-              alt="同一Boeing 747-8 GLB模型的离线渲染图，驼峰、四台翼下发动机及五组起落架"
+              src={hangarPath(asset, asset.renders[0])}
+              alt={`${asset.name} 静态预览`}
               className={styles.poster}
             />
             <div className={styles.error} role="alert">
               <b>已切换至2D展示</b>
               <p>{error}</p>
               <div>
-                <button onClick={onRetry}>重试3D</button>
+                <button onClick={() => changeQuality("balanced")}>
+                  重试 Balanced
+                </button>
                 <button onClick={onClose}>保留2D</button>
               </div>
             </div>
@@ -223,32 +263,31 @@ export function ViewerClient({
               <select
                 value={quality}
                 disabled={!ready}
+                onChange={(e) => changeQuality(e.target.value as ModelQuality)}
+              >
+                <option value="balanced">
+                  Balanced ·{" "}
+                  {asset.variants.balanced.triangles.toLocaleString()} 面
+                </option>
+                <option value="ultra">
+                  Ultra · {asset.variants.ultra.triangles.toLocaleString()} 面
+                </option>
+              </select>
+            </label>
+            <label>
+              展示
+              <select
+                value={mode}
+                disabled={!ready}
                 onChange={(e) => {
-                  const value = e.target.value as Quality;
-                  qualityRef.current = value;
-                  if ((value === "high") !== (quality === "high")) {
-                    setMetrics(null);
-                    setProgress(0);
-                    setPhase("切换模型精度");
-                    setError("");
-                    setView("overview");
-                    setAutoRotate(false);
-                  } else handle.current?.quality(value);
-                  setQuality(value);
+                  const next = e.target.value as DisplayMode;
+                  setMode(next);
+                  handle.current?.display(next);
                 }}
               >
-                <option value="efficient">
-                  节能{boeingVariant("efficient").triangles.toLocaleString()}面
-                  · DPR ≤ 1
-                </option>
-                <option value="balanced">
-                  轻量{boeingVariant("balanced").triangles.toLocaleString()}面 ·
-                  DPR ≤ 1.5
-                </option>
-                <option value="high">
-                  高清{boeingVariant("high").triangles.toLocaleString()}面 · DPR
-                  ≤ 2
-                </option>
+                <option value="studio">Studio</option>
+                <option value="clay">Clay</option>
+                <option value="wireframe">Wireframe</option>
               </select>
             </label>
             <button
@@ -262,16 +301,73 @@ export function ViewerClient({
             >
               {autoRotate ? "停止自动旋转" : "自动旋转"}
             </button>
+            {liveries && liveries.length > 0 && (
+              <label>
+                概念配色
+                <select
+                  value={palette}
+                  disabled={!ready || mode !== "studio"}
+                  onChange={(e) => {
+                    const livery = liveries.find(
+                      (entry) => entry.id === e.target.value,
+                    );
+                    const colors = livery?.colors ?? {
+                      paint: "#ebeff3",
+                      accent: "#4e6c81",
+                    };
+                    if (
+                      handle.current?.setPalette({
+                        AeronautPaint: colors.paint,
+                        AeronautAccent: colors.accent,
+                      })
+                    )
+                      setPalette(e.target.value);
+                  }}
+                >
+                  <option value="">中性展示涂装</option>
+                  {liveries.map((entry) => (
+                    <option key={entry.id} value={entry.id}>
+                      {entry.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
             <button onClick={onClose}>退出3D并释放资源</button>
           </div>
           <p className={styles.hint}>
-            单指拖动旋转，双指捏合缩放；画布外可滚动页面。键盘方向键、＋/−、Home也可操作。默认不自动旋转。
+            单指拖动旋转，双指捏合缩放或平移，鼠标右键拖动平移。画布外可滚动页面。键盘方向键、＋/−、Home也可操作。默认不自动旋转。
           </p>
+          {onPart && (
+            <div className={styles.toolbar} aria-label="高亮飞机结构">
+              {anatomyParts
+                .filter((entry) =>
+                  [
+                    "body",
+                    "wing",
+                    "engine",
+                    "vertical",
+                    "horizontal",
+                    "gear",
+                  ].includes(entry.id),
+                )
+                .map((entry) => (
+                  <button
+                    key={entry.id}
+                    disabled={!ready}
+                    aria-pressed={part === entry.id}
+                    onClick={() => handle.current?.selectPart(entry.id)}
+                  >
+                    {entry.name}
+                  </button>
+                ))}
+            </div>
+          )}
           {metrics && (
             <details className={styles.diagnostics}>
               <summary>本次浏览器的实测读数与资源估算</summary>
               <p>
-                {variant.label} ·
+                {quality === "ultra" ? "Ultra" : "Balanced"} ·
                 DPR按当前档位与像素预算限制。切换模型精度会释放上一档资源。
               </p>
               <div className={styles.metrics}>
@@ -366,7 +462,7 @@ export function ViewerClient({
                             height: innerHeight,
                             dpr: devicePixelRatio,
                           },
-                          model: variant.id,
+                          model: asset.slug,
                           quality,
                           metrics,
                           scope:

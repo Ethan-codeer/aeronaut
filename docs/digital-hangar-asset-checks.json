@@ -1,0 +1,1318 @@
+{
+  "checkedAt": "2026-12-07T15:55:50.642Z",
+  "aircraft": {
+    "a320neo": {
+      "master": {
+        "bytes": 1536989,
+        "sha256": "2109ba1c69d9b3baf772d6604452b23363cd1910eaa496a7bc229366ed8af40b",
+        "meshObjects": 83,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -17.90329933166504,
+            -18.78499984741211,
+            -3.819999933242798
+          ],
+          "max": [
+            17.90329933166504,
+            18.78499984741211,
+            7.940000057220459
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 623404,
+          "sha256": "f3f50b5b8473900ff83b651a5b2b406193fee74dd83f8e34d45d5d5a9c129935",
+          "triangles": 74968,
+          "drawCalls": 28,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.80660629272461,
+            "height": 11.759919113253282,
+            "length": 37.56999969482422
+          },
+          "bounds": {
+            "min": [
+              -17.903303146362305,
+              -3.819916051865592,
+              -18.78499984741211
+            ],
+            "max": [
+              17.903303146362305,
+              7.94000306138769,
+              18.78499984741211
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1303524,
+          "sha256": "a696755840aa18c99c81a6e9a7e7bfa6723c104d19a24a8b23ca80de72de51c4",
+          "triangles": 174656,
+          "drawCalls": 28,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.80659866333008,
+            "height": 11.759919113253282,
+            "length": 37.56999969482422
+          },
+          "bounds": {
+            "min": [
+              -17.90329933166504,
+              -3.819916051865592,
+              -18.78499984741211
+            ],
+            "max": [
+              17.90329933166504,
+              7.94000306138769,
+              18.78499984741211
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 145224,
+          "sha256": "f4fc6857c7770d944ebb63ac1455f7725328a129ea86837a9e59a036b14f2199"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 23248,
+          "sha256": "4ce34224238851c7d71cb225185d8a76396891d667a691e2ab098f391a82edb7"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 17576,
+          "sha256": "4cf6396a5948c195f99a91bb40b0999c8b856214b389eab9423f77cdfaf162b0"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 20304,
+          "sha256": "831c32bde5a273edb8939cd105c3d56f5f3b7dd78ad7b8e6adbc3472ea280982"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 170536,
+          "sha256": "cf7046a193a82c83f5d000e598e341926d61976c0fe8ec4f60d0dc79a5b72e7c"
+        }
+      ]
+    },
+    "a350-900": {
+      "master": {
+        "bytes": 2723367,
+        "sha256": "eb8a84e1bc56ccf956c94553ed7b15f2d480d8100355c0a37432f083c44cb1d7",
+        "meshObjects": 96,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -32.38087463378906,
+            -33.400001525878906,
+            -5.659999847412109
+          ],
+          "max": [
+            32.38087463378906,
+            33.400001525878906,
+            11.390000343322754
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 870800,
+          "sha256": "ec59b9fa1fc6f60da662783fd3373e839cde78604d8b098a55b5caa183eea26f",
+          "triangles": 108496,
+          "drawCalls": 31,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "EngineInterior",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 64.76175689697266,
+            "height": 17.050117638239392,
+            "length": 66.80003740848116
+          },
+          "bounds": {
+            "min": [
+              -32.38087844848633,
+              -5.6601885860991565,
+              -33.400001525878906
+            ],
+            "max": [
+              32.38087844848633,
+              11.389929052140237,
+              33.40003588260226
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1885944,
+          "sha256": "c56f96a6ff576d57dc6e4cd0cb4092b8bc7b8f91d8da6c8bc00f914b1a6dae4f",
+          "triangles": 259968,
+          "drawCalls": 31,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "EngineInterior",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 64.76174926757812,
+            "height": 17.050117638239392,
+            "length": 66.80003962090547
+          },
+          "bounds": {
+            "min": [
+              -32.38087463378906,
+              -5.6601885860991565,
+              -33.400001525878906
+            ],
+            "max": [
+              32.38087463378906,
+              11.389929052140237,
+              33.40003809502655
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 86974,
+          "sha256": "0207b8cc6f2b82d2dae1131de8b7ebb27ca6047ebfbf043246a69e0ced1ebb30"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 21268,
+          "sha256": "71f447bcca58324322b67aff10af0136cd8daa09c38c28b056bb13f45894ddd3"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 14394,
+          "sha256": "d1eac3bcbb8a7e742093d14b77d2db12aa49479d0186132e005cb9c18792120e"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 33574,
+          "sha256": "64b8aa7fad0160de48d91dcd528114a032c41cda621644f1eae17145fca2fb20"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 117920,
+          "sha256": "b1c5967e3277f9de0af67beeab075b1b086dd6f430ddcdd552809bf1c5135f5b"
+        }
+      ]
+    },
+    "a380-800": {
+      "master": {
+        "bytes": 3057729,
+        "sha256": "6482702b5a20838d0ce36e4991ea0b2553a048d9778cef4dcc9da7aefe729dba",
+        "meshObjects": 158,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -39.87808609008789,
+            -36.36000061035156,
+            -6.449999809265137
+          ],
+          "max": [
+            39.87808609008789,
+            36.36000061035156,
+            17.639999389648438
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 1371332,
+          "sha256": "e28aaed56c21d6650dea99bdc549fa7521b93d2934b3e468cd57e639188e52ed",
+          "triangles": 173656,
+          "drawCalls": 31,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 79.75617218017578,
+            "height": 24.09031741466929,
+            "length": 72.72021405649647
+          },
+          "bounds": {
+            "min": [
+              -39.87808609008789,
+              -6.450221348986488,
+              -36.36000061035156
+            ],
+            "max": [
+              39.87808609008789,
+              17.6400960656828,
+              36.360213446144904
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 2858680,
+          "sha256": "9b57ad40dac12c738e8d6d55d35ffe226c9619e7144538f5633c6adb9910a96f",
+          "triangles": 392960,
+          "drawCalls": 31,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 79.75617218017578,
+            "height": 24.09031741466929,
+            "length": 72.72021352623759
+          },
+          "bounds": {
+            "min": [
+              -39.87808609008789,
+              -6.450221348986488,
+              -36.36000061035156
+            ],
+            "max": [
+              39.87808609008789,
+              17.6400960656828,
+              36.36021291588603
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 86580,
+          "sha256": "eed7ab569c71ce6ec511f50bdd8fbaf6a5a5ebbd34b27176c9fd8eebf9ec4cf9"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 26586,
+          "sha256": "54cb80acd58c8dda048e1e18fb693795780ecf9242913896a0f92192860ad1e3"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 17560,
+          "sha256": "72d09af6cb31e9a1e46a31d46032ee53f56d282db8c1ac3c29db1d43b77ced92"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 37212,
+          "sha256": "ac1d97702f31edb0e1fefabf2814c24e197600810e752268f5506fbad7a2f1af"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 113060,
+          "sha256": "ad80997cf4d0d2316732b8658bdad95da7d9aa116f6dec44feecd88221aee92e"
+        }
+      ]
+    },
+    "737-max-8": {
+      "master": {
+        "bytes": 1588467,
+        "sha256": "734e8616ac4b5520c84bc4ac966f9eab37f5ced1a3f3c83f7933159ff5c0da72",
+        "meshObjects": 84,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -17.963991165161133,
+            -19.735000610351562,
+            -3.2799999713897705
+          ],
+          "max": [
+            17.963991165161133,
+            19.735000610351562,
+            9.020000457763672
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 657176,
+          "sha256": "8d6a93a2bf47e06c7e585784a788130cb7e66eb191385e54e5230ef584ea83f7",
+          "triangles": 78776,
+          "drawCalls": 28,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.9279899597168,
+            "height": 12.29999527620848,
+            "length": 39.4700880518372
+          },
+          "bounds": {
+            "min": [
+              -17.9639949798584,
+              -3.2800239565065628,
+              -19.735000610351562
+            ],
+            "max": [
+              17.9639949798584,
+              9.019971319701916,
+              19.73508744148564
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1364056,
+          "sha256": "eebaa8d1779c87802040832b0ca0a4bff9b1724715774e4b9425750f9b33e3b1",
+          "triangles": 181480,
+          "drawCalls": 28,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.927982330322266,
+            "height": 12.29999527620848,
+            "length": 39.470087637938995
+          },
+          "bounds": {
+            "min": [
+              -17.963991165161133,
+              -3.2800239565065628,
+              -19.735000610351562
+            ],
+            "max": [
+              17.963991165161133,
+              9.019971319701916,
+              19.735087027587433
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 143428,
+          "sha256": "682a45b7d491285d712e99ebd5466f047018e19863b281354109d76b96941e5f"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 22542,
+          "sha256": "1c9f5aa5fea50621900f0797a54a32bc1d600e0356c49089cb0fe6fb41cfcdba"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 16340,
+          "sha256": "909a0b0f5364ecf958620890600e4a718508f737b4205e79dea583a90e3f64ab"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 19612,
+          "sha256": "033a49408035e1a87e1886a049f131e9ddb8fd5a533ebfa72c12c7cd76604248"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 172930,
+          "sha256": "df5915489111a8b02e2064a9950f9379125a4dff5667a93dc3559812508fb07e"
+        }
+      ]
+    },
+    "747-8i": {
+      "master": {
+        "bytes": 2925919,
+        "sha256": "222d2bfd03de896e203ea240a6b7139d3a9fb1fe63c5197768b58fe485f3393f",
+        "meshObjects": 130,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -34.200138092041016,
+            -38.125,
+            -5.78000020980835
+          ],
+          "max": [
+            34.200138092041016,
+            38.125,
+            13.579999923706055
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 1186584,
+          "sha256": "97a476d873772d5f186e52d797370d6713b5a0caadea1015636b8bbb37c6e9e6",
+          "triangles": 147388,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 68.40027618408203,
+            "height": 19.359846599709506,
+            "length": 76.25
+          },
+          "bounds": {
+            "min": [
+              -34.200138092041016,
+              -5.779885515577462,
+              -38.125
+            ],
+            "max": [
+              34.200138092041016,
+              13.579961084132046,
+              38.125
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 2512648,
+          "sha256": "e33e5f62fc35d778a37dec0ae884d5ad3f8a8b776ad6d97d42d38d0e38989ae6",
+          "triangles": 341748,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 68.40027618408203,
+            "height": 19.359846599709506,
+            "length": 76.25
+          },
+          "bounds": {
+            "min": [
+              -34.200138092041016,
+              -5.779885515577462,
+              -38.125
+            ],
+            "max": [
+              34.200138092041016,
+              13.579961084132046,
+              38.125
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 144346,
+          "sha256": "f3dd18cf9254a46bfad610fafc27e3488162dc29c585180d088a8978114d9f08"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 22384,
+          "sha256": "db4432d4cb0543f140ac08a7c46c004dabfddf516f16640ccc25f7194364eee9"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 15940,
+          "sha256": "51bb8041f9f6ddd0edd9ad4c2dae1d296646a5aec2b241be626fc04c0541e320"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 18964,
+          "sha256": "230484e28744c69090486329d07a8e22653a6f1a2c5eb2a3e78d63c10444198a"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 173864,
+          "sha256": "eb620d374cddb97738fb3b9007bbef1be00af3f89de6aee1f5f6a7ecc8a29293"
+        }
+      ]
+    },
+    "787-9": {
+      "master": {
+        "bytes": 2172755,
+        "sha256": "5831f8dc2c49219d7c531fa2890ca653062e0a3343069fb4a93b6dd629fe70c1",
+        "meshObjects": 91,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -30.06087875366211,
+            -31.405000686645508,
+            -4.769999980926514
+          ],
+          "max": [
+            30.06087875366211,
+            31.405000686645508,
+            12.25
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 801120,
+          "sha256": "5d15d1672977e246342b64746285eded2c0bfea71f1904a525a91a7da6a87133",
+          "triangles": 98408,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 60.121761322021484,
+            "height": 17.01982494044079,
+            "length": 62.810064649394185
+          },
+          "bounds": {
+            "min": [
+              -30.060880661010742,
+              -4.769791480492028,
+              -31.405000686645508
+            ],
+            "max": [
+              30.060880661010742,
+              12.250033459948764,
+              31.405063962748677
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1717932,
+          "sha256": "83bf3d98d1ab763b588f4dda06e8929b869926f50e62d53b3546a57607adc3bd",
+          "triangles": 234784,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 60.12175750732422,
+            "height": 17.01982494044079,
+            "length": 62.810064649394185
+          },
+          "bounds": {
+            "min": [
+              -30.06087875366211,
+              -4.769791480492028,
+              -31.405000686645508
+            ],
+            "max": [
+              30.06087875366211,
+              12.250033459948764,
+              31.405063962748677
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 143536,
+          "sha256": "33fa560dc6f31669af2761b68d535c6b0b0bad32a6e69b3b3da8e1de574cdf27"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 22812,
+          "sha256": "c9d381cab007f8170865740157fd15dce2aaeb695beb1e112f2eda3c5da24a15"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 14488,
+          "sha256": "fac91a19616174999b0081acd809cf0084429520fc8b67194a3b5863600fe498"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 19320,
+          "sha256": "13a2a1f4fb0c0e5dea016fe2261d11e2b8f83d9e421d97d0c44e5a8644ec189f"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 173582,
+          "sha256": "de327546daff6296398a32d3ea64dd38682f975d9881d07072ba0773e9a531bd"
+        }
+      ]
+    },
+    "c919": {
+      "master": {
+        "bytes": 1920769,
+        "sha256": "43d6eab0b2f5f42b375d69a38dd4ec022d15c7c253634d0db1da94e4cd419138",
+        "meshObjects": 91,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -17.90070343017578,
+            -19.450000762939453,
+            -4.010000228881836
+          ],
+          "max": [
+            17.90070343017578,
+            19.450000762939453,
+            7.940000057220459
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 641632,
+          "sha256": "e89c2126b6214a225eb74b2438441d21504aaddf3c90b24dc0ae157fc1a362f9",
+          "triangles": 77070,
+          "drawCalls": 30,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "EngineInterior",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.80140686035156,
+            "height": 11.949964667023616,
+            "length": 38.900001525878906
+          },
+          "bounds": {
+            "min": [
+              -17.90070343017578,
+              -4.010017653865985,
+              -19.450000762939453
+            ],
+            "max": [
+              17.90070343017578,
+              7.9399470131576315,
+              19.450000762939453
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1350992,
+          "sha256": "dd780b274612848d6ba699e60ae38c6f23a901e24abd860eb8413372fe5da985",
+          "triangles": 181070,
+          "drawCalls": 30,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "EngineInterior",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.80140686035156,
+            "height": 11.949964667023616,
+            "length": 38.900001525878906
+          },
+          "bounds": {
+            "min": [
+              -17.90070343017578,
+              -4.010017653865985,
+              -19.450000762939453
+            ],
+            "max": [
+              17.90070343017578,
+              7.9399470131576315,
+              19.450000762939453
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 145168,
+          "sha256": "4ba4bf90e0acd663c663ed6331a11e39b6b784a7019acdbb8e4c6e64dc53b11e"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 23130,
+          "sha256": "7e9c0de9187572b8712a7bc6ce89789ec5ac4434f9796723bd2ed29522571734"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 16102,
+          "sha256": "c32936f9289ec0df8ec2c4f8f26773f6d688fef2ae20eece49d20f950bd4154d"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 20712,
+          "sha256": "f4c03885a99a648b24116a29d8e2a3123bef3240afe8e7822f3dfac8c0dc0678"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 171846,
+          "sha256": "d5644514f44b587abd0dca405947a1c461f9ac7ecdd8b33d4eef4b320fbce475"
+        }
+      ]
+    },
+    "e195-e2": {
+      "master": {
+        "bytes": 1567977,
+        "sha256": "c9b261f6af6b7c49c610977d66c3b9265fb37dd830555457d0f3ffbb3629cd0d",
+        "meshObjects": 85,
+        "namedCollections": [
+          "Engine",
+          "Fuselage",
+          "Gear",
+          "Horizontal tail",
+          "Vertical tail",
+          "Wing"
+        ],
+        "unitSystem": "METRIC",
+        "unitScale": 1,
+        "bounds": {
+          "min": [
+            -17.562292098999023,
+            -20.80150032043457,
+            -3.9800000190734863
+          ],
+          "max": [
+            17.562292098999023,
+            20.80150032043457,
+            6.730000019073486
+          ]
+        }
+      },
+      "variants": {
+        "balanced": {
+          "bytes": 638256,
+          "sha256": "43c5fa46c8a9a62e58fab5ccade959b5a1fa518f7e88f8508113a53625c36fdb",
+          "triangles": 77308,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.12458419799805,
+            "height": 10.709961242248234,
+            "length": 41.60300064086914
+          },
+          "bounds": {
+            "min": [
+              -17.562292098999023,
+              -3.9799734244066993,
+              -20.80150032043457
+            ],
+            "max": [
+              17.562292098999023,
+              6.7299878178415335,
+              20.80150032043457
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        },
+        "ultra": {
+          "bytes": 1350236,
+          "sha256": "7dd4a0db27fc12bba40453470f26fcbe2b5873fd790f3a84f89b8c8284f986ed",
+          "triangles": 182518,
+          "drawCalls": 29,
+          "materials": [
+            "AeronautPaint",
+            "AeronautBelly",
+            "WindowTrim",
+            "SmokedGlazing",
+            "Sealant",
+            "SatinAluminium",
+            "WingSkin",
+            "AeronautAccent",
+            "PortNavigationLight",
+            "StarboardNavigationLight",
+            "EngineInterior",
+            "FanTitanium",
+            "TireRubber"
+          ],
+          "dimensions": {
+            "span": 35.12458419799805,
+            "height": 10.709961242248234,
+            "length": 41.60300064086914
+          },
+          "bounds": {
+            "min": [
+              -17.562292098999023,
+              -3.9799734244066993,
+              -20.80150032043457
+            ],
+            "max": [
+              17.562292098999023,
+              6.7299878178415335,
+              20.80150032043457
+            ]
+          },
+          "gltfValidation": {
+            "source": {
+              "warnings": 0,
+              "warningCodes": []
+            },
+            "uncompressed": {
+              "warnings": 0,
+              "warningCodes": []
+            }
+          }
+        }
+      },
+      "renders": [
+        {
+          "name": "front-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 149676,
+          "sha256": "30bbc8a83ab6b408fba88805fe69d1d04c462761b9dcd1df06cc815cfe65cf90"
+        },
+        {
+          "name": "side.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 18890,
+          "sha256": "a55f95d05758931640cea5c35c9ddbc08c9df449a710c0a3b0bd4de91fc0e79e"
+        },
+        {
+          "name": "front.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 15290,
+          "sha256": "d9f13daf5e0f1dbcbcbe91d8b1c058e9b347d834cd53333f59f14b6b1bc03a2b"
+        },
+        {
+          "name": "top.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 16454,
+          "sha256": "28eff9e4353ba27ec52c8c6756c8221cf7d81c2a08de532e92cd928abf71e187"
+        },
+        {
+          "name": "rear-quarter.webp",
+          "width": 1200,
+          "height": 750,
+          "bytes": 179588,
+          "sha256": "0147198861abbe7d7d0cd786968ad2ff53eb7ad9f9cc7289f7487d1e8f78df0e"
+        }
+      ]
+    }
+  },
+  "failures": []
+}

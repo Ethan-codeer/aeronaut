@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { version } from "@/package.json";
 import { usePathname } from "next/navigation";
 import { useState, useRef } from "react";
 import { useTheme } from "./use-theme";
@@ -145,7 +146,7 @@ export function Footer() {
         </span>
         <span>
           <Globe2 size={13} /> 简体中文 / EN terminology{" "}
-          <span className="status-dot" /> V1.3.1
+          <span className="status-dot" /> V{version}
         </span>
       </div>
     </footer>
