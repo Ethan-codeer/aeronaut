@@ -1,0 +1,68 @@
+{
+  "slug": "787-9",
+  "name": "Boeing 787-9 Dreamliner",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 62.81,
+    "span": 60.12,
+    "height": 17.02,
+    "diameter": 5.77
+  },
+  "sources": [
+    {
+      "title": "Boeing 787 Airplane Characteristics for Airport Planning, Rev Q, sections 2.2.2–2.7.1",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "evidence": "The 787-9 three-view confirms 62.81 m overall length, 62.00 m fuselage length, 60.12 m span, 17.02 m height, 5.77 m shell width, 5.94 m shell height, 19.81 m tailplane span, and GEnx inlet and landing gear positions."
+    },
+    {
+      "title": "GE Aerospace GEnx engine technical specifications",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/genx",
+      "evidence": "GEnx-1B has a 111.1 in fan and 18 composite fan blades."
+    }
+  ],
+  "notes": [
+    "The long, sloped flight-deck nose and upswept tail cone follow the 787-9 side profile.",
+    "The high-aspect-ratio wing uses continuous spanwise dihedral and a curved raked tip. Tip clearance follows Boeing's parked range.",
+    "The GEnx-1B installation has a scalloped bypass nozzle, an aft core exhaust, and separate wing pylons.",
+    "Airfoil sections, precise scallop shape, window placement, and small fittings are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 1.75,
+      "triangles": 234784,
+      "bytes": 1717932,
+      "sha256": "83bf3d98d1ab763b588f4dda06e8929b869926f50e62d53b3546a57607adc3bd",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 0.66,
+      "triangles": 98408,
+      "bytes": 801120,
+      "sha256": "5d15d1672977e246342b64746285eded2c0bfea71f1904a525a91a7da6a87133",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}

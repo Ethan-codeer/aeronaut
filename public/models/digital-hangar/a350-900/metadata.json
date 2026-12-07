@@ -1,0 +1,68 @@
+{
+  "slug": "a350-900",
+  "name": "Airbus A350-900",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 66.8,
+    "span": 64.75,
+    "height": 17.05,
+    "diameter": 5.96
+  },
+  "sources": [
+    {
+      "title": "Airbus A350-900 | Dimensions",
+      "url": "https://www.aircraft.airbus.com/en/aircraft/a350/a350-900",
+      "evidence": "Overall length 66.80 m, geometric span 64.75 m, height 17.05 m, and main gear track 10.60 m."
+    },
+    {
+      "title": "Airbus A350 Aircraft Characteristics, July 2026, figs 2-2-0-991-001-A01 and 7-2-0-991-001-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916746-gxtwm2qvq4.pdf?fileName=a350-aircraft-characteristics-airport-and-maintenance-planning.pdf",
+      "evidence": "Three-view contours, 5.96 m planning shell width, 6.09 m shell height, 18.79 m tailplane span, engine positions, gear dimensions and tires."
+    }
+  ],
+  "notes": [
+    "Standard A350-900 with 10.60 m main gear track and two four-wheel main bogies.",
+    "The airport-planning drawing gives a 5.96 m shell width. Airbus lists a 5.94 m fuselage width on the product page.",
+    "Station curves follow the planning three-view, including the 65.26 m fuselage shell, canted windscreen mask and blended swept winglets.",
+    "Airfoil thickness, the wing-body fairing cross-sections, and small exterior fittings are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 1.81,
+      "triangles": 259968,
+      "bytes": 1885944,
+      "sha256": "c56f96a6ff576d57dc6e4cd0cb4092b8bc7b8f91d8da6c8bc00f914b1a6dae4f",
+      "primitives": 31,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 0.7,
+      "triangles": 108496,
+      "bytes": 870800,
+      "sha256": "ec59b9fa1fc6f60da662783fd3373e839cde78604d8b098a55b5caa183eea26f",
+      "primitives": 31,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 32,
+    "width": 1200,
+    "height": 750
+  }
+}

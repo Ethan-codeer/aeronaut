@@ -1,8 +1,8 @@
-# AERONAUT V1.3
+# AERONAUT V1.4 — The Digital Hangar Update
 
-V1.3 在原站增量加入八种机型的按需 3D、结构高亮与词典联动、机场档案扩充及 41 条涂装档案和多维筛选。七个新增模型为明确标注的原创简化教学外形与 Concept Livery；复用原 GPL 747。保留原 Sites 项目与功能。
+数字机库收录八款按公开航空资料重建的 Blender 客机。3D Explorer 和机型百科默认按需加载 Balanced 模型，可切换 Ultra、Studio、Clay 和 Wireframe，也可直接查看五个视角的渲染图。
 
-详见 [V1.3 交付记录](docs/V1.3-DELIVERY.md)，其中说明版权、数据核查范围与尚未完成的真实 iPad Safari 性能验收。
+[资产、复现与回滚](docs/V1.4-DIGITAL-HANGAR.md) · [V1.3 交付记录](docs/V1.3-DELIVERY.md)
 
 ## 历史：V1.2
 

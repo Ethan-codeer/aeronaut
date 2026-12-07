@@ -1,0 +1,12 @@
+AERONAUT Digital Hangar
+
+Original Blender meshes, Blender masters, Blender Python modeling scripts,
+material definitions and preview renders are dedicated to the public domain
+under Creative Commons CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Aircraft names identify real-world subjects. Source publications and
+manufacturer marks retain their respective owners' rights. Public source
+drawings were consulted for geometry and measurements and are not
+redistributed in this collection. Legacy model asset directories carry
+their own licenses.

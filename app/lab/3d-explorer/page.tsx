@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHeading } from "@/components/ui";
 import { ThreeExplorer } from "@/components/three-explorer/explorer";
 export const metadata = {
-  title: "Boeing 747-8 · 3D Explorer",
+  title: "数字机库 · 3D Explorer",
   robots: { index: false, follow: false },
 };
 export default function ExplorerPrototype() {
@@ -14,7 +14,7 @@ export default function ExplorerPrototype() {
       <PageHeading
         eyebrow="3D EXPLORER / 飞机外形探索"
         title="飞行的轮廓，不止一个角度。"
-        description="探索Boeing 747-8 Intercontinental的驼峰、四台发动机与后掠翼尖。两档模型精度、按需启用与2D降级展示。"
+        description="从任意角度观察八款客机。可切换模型精度与材质模式，也可直接查看五个角度的渲染图。"
       />
       <div className="module-links">
         <Link href="/lab/anatomy">认识飞机部件 ↗</Link>

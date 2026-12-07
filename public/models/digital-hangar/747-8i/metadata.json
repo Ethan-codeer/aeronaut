@@ -1,0 +1,68 @@
+{
+  "slug": "747-8i",
+  "name": "Boeing 747-8 Intercontinental",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 76.25,
+    "span": 68.4,
+    "height": 19.36,
+    "diameter": 6.5
+  },
+  "sources": [
+    {
+      "title": "Boeing 747-8 Airplane Characteristics for Airport Planning, Rev E, sections 2.2.2–2.7.1",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "evidence": "Passenger three-view confirms 76.25 m overall length, 68.40 m span, 6.50 m cabin shell, 21.99 m tailplane span, four engines, five gear assemblies, and main-deck door positions. Height 19.36 m is within Boeing's 18.97–19.51 m ground clearance range."
+    },
+    {
+      "title": "GE Aerospace GEnx engine technical specifications",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/genx",
+      "evidence": "GEnx-2B has a 104.7 in fan and 18 composite fan blades."
+    }
+  ],
+  "notes": [
+    "The Intercontinental passenger nose and stretched upper deck are one continuous pressure shell with separate upper- and main-deck glazing rows.",
+    "The model uses four GEnx-2B nacelles with scalloped bypass nozzles and a twin-wheel nose gear, plus two four-wheel wing and two four-wheel body bogies.",
+    "The raked wing extension and raised horizontal tailplane follow the airport planning three-view in the clean, parked configuration.",
+    "Airfoil sections, local fairings, window placement, and small exterior fittings are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 5.81,
+      "triangles": 341748,
+      "bytes": 2512648,
+      "sha256": "e33e5f62fc35d778a37dec0ae884d5ad3f8a8b776ad6d97d42d38d0e38989ae6",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 1.85,
+      "triangles": 147388,
+      "bytes": 1186584,
+      "sha256": "97a476d873772d5f186e52d797370d6713b5a0caadea1015636b8bbb37c6e9e6",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}

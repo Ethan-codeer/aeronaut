@@ -15,7 +15,7 @@ const fake = vi.hoisted(() => ({
   view: vi.fn(),
   zoom: vi.fn(),
   rotate: vi.fn(),
-  quality: vi.fn(),
+  display: vi.fn(),
   benchmark: vi.fn(),
   autoRotate: vi.fn(),
   create: vi.fn(),
@@ -23,6 +23,31 @@ const fake = vi.hoisted(() => ({
 }));
 vi.mock("../../lib/three-explorer/runtime", () => ({
   createExplorer: fake.create,
+}));
+vi.mock("../../data/digital-hangar.json", () => ({
+  default: [
+    ["747-8i", "Boeing 747-8 Intercontinental"],
+    ["c919", "COMAC C919"],
+  ].map(([slug, name]) => ({
+    slug,
+    name,
+    renders: [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp",
+    ],
+    variants: {
+      balanced: {
+        bytes: 269568,
+        sha256: "balanced",
+        triangles: 13300,
+        textures: 0,
+      },
+      ultra: { bytes: 506000, sha256: "ultra", triangles: 50000, textures: 0 },
+    },
+  })),
 }));
 afterEach(() => {
   cleanup();
@@ -60,18 +85,50 @@ function readyMock() {
   });
 }
 describe("independent 3D explorer UI with simulated renderer", () => {
-  it("shows a usable 2D poster and makes no renderer request before consent to load", () => {
+  it("offers aircraft selection and five static views before loading 3D", () => {
     readyMock();
     render(<ThreeExplorer />);
     expect(screen.getByRole("button", { name: /启用3D探索/ })).toBeTruthy();
-    expect(screen.getByRole("img", { name: /离线渲染图/ })).toBeTruthy();
+    expect(
+      screen
+        .getByRole("img", { name: /Boeing 747-8.*Blender 渲染/ })
+        .getAttribute("src"),
+    ).toBe("/models/digital-hangar/747-8i/front-quarter.webp");
+    fireEvent.click(screen.getByRole("button", { name: "俯视" }));
+    expect(
+      screen.getByRole("button", { name: "俯视" }).getAttribute("aria-pressed"),
+    ).toBe("true");
+    expect(
+      screen
+        .getByRole("img", { name: /俯视 Blender 渲染/ })
+        .getAttribute("src"),
+    ).toBe("/models/digital-hangar/747-8i/top.webp");
+    fireEvent.change(screen.getByRole("combobox", { name: "机型" }), {
+      target: { value: "c919" },
+    });
+    expect(
+      screen
+        .getByRole("img", { name: /COMAC C919.*Blender 渲染/ })
+        .getAttribute("src"),
+    ).toBe("/models/digital-hangar/c919/front-quarter.webp");
     expect(fake.create).not.toHaveBeenCalled();
   });
-  it("activates lazily, changes views, zooms, resets, changes quality, and releases resources", async () => {
+  it("activates lazily once under StrictMode, changes views, and releases resources", async () => {
     readyMock();
-    render(<ThreeExplorer />);
+    render(
+      <React.StrictMode>
+        <ThreeExplorer />
+      </React.StrictMode>,
+    );
     fireEvent.click(screen.getByRole("button", { name: /启用3D探索/ }));
     await waitFor(() => expect(fake.create).toHaveBeenCalledTimes(1));
+    expect(fake.create).toHaveBeenCalledWith(
+      expect.objectContaining({
+        initialQuality: "balanced",
+        url: "/models/digital-hangar/747-8i/balanced.glb",
+        expectedSha256: "balanced",
+      }),
+    );
     await waitFor(() =>
       expect(
         screen.getByRole("button", { name: "发动机" }).hasAttribute("disabled"),
@@ -83,10 +140,6 @@ describe("independent 3D explorer UI with simulated renderer", () => {
     expect(fake.view).toHaveBeenLastCalledWith("overview");
     fireEvent.click(screen.getByRole("button", { name: "放大模型" }));
     expect(fake.zoom).toHaveBeenCalledWith(0.85);
-    fireEvent.change(screen.getByRole("combobox"), {
-      target: { value: "efficient" },
-    });
-    expect(fake.quality).toHaveBeenCalledWith("efficient");
     fireEvent.keyDown(screen.getByRole("img", { name: /可旋转/ }), {
       key: "ArrowLeft",
     });
@@ -105,13 +158,22 @@ describe("independent 3D explorer UI with simulated renderer", () => {
         "WebGL 2 unavailable",
       ),
     );
-    expect(screen.getByRole("img", { name: /离线渲染图/ })).toBeTruthy();
+    expect(
+      screen
+        .getByRole("img", { name: /Boeing 747-8.*静态预览/ })
+        .getAttribute("src"),
+    ).toBe("/models/digital-hangar/747-8i/front-quarter.webp");
     fake.fail = false;
-    fireEvent.click(screen.getByRole("button", { name: "重试3D" }));
-    await waitFor(() => expect(screen.queryByRole("alert")).toBeNull());
-    expect(fake.create).toHaveBeenCalledTimes(2);
+    fireEvent.click(screen.getByRole("button", { name: "重试 Balanced" }));
+    await waitFor(() => expect(fake.create).toHaveBeenCalledTimes(2));
+    expect(screen.queryByRole("alert")).toBeNull();
+    expect(fake.create).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        url: "/models/digital-hangar/747-8i/balanced.glb",
+      }),
+    );
   });
-  it("switches to the actual high 747 asset, releases the old renderer and supports explicit auto rotation", async () => {
+  it("switches display modes and resets their controls when reloading in Ultra", async () => {
     readyMock();
     render(<ThreeExplorer />);
     fireEvent.click(screen.getByRole("button", { name: /启用3D探索/ }));
@@ -126,9 +188,18 @@ describe("independent 3D explorer UI with simulated renderer", () => {
     expect(fake.autoRotate).toHaveBeenLastCalledWith(true);
     fireEvent.click(screen.getByRole("button", { name: "停止自动旋转" }));
     expect(fake.autoRotate).toHaveBeenLastCalledWith(false);
+    const display = screen.getByRole("combobox", {
+      name: "展示",
+    }) as HTMLSelectElement;
+    expect(display.value).toBe("studio");
+    for (const mode of ["clay", "wireframe"]) {
+      fireEvent.change(display, { target: { value: mode } });
+      expect(fake.display).toHaveBeenLastCalledWith(mode);
+    }
+    fireEvent.click(screen.getByRole("button", { name: "机头" }));
     const oldCanvas = screen.getByRole("img", { name: /可旋转/ });
-    fireEvent.change(screen.getByRole("combobox"), {
-      target: { value: "high" },
+    fireEvent.change(screen.getByRole("combobox", { name: "画质" }), {
+      target: { value: "ultra" },
     });
     await waitFor(() => expect(fake.create).toHaveBeenCalledTimes(2));
     expect(fake.dispose).toHaveBeenCalledTimes(1);
@@ -136,17 +207,35 @@ describe("independent 3D explorer UI with simulated renderer", () => {
     expect(fake.create.mock.calls[1][0]).toEqual(
       expect.objectContaining({
         initialQuality: "high",
-        url: expect.stringContaining("747-8i-high-"),
+        url: "/models/digital-hangar/747-8i/ultra.glb",
+        expectedSha256: "ultra",
       }),
     );
-    fireEvent.click(screen.getByRole("button", { name: "退出3D并释放资源" }));
+    expect(display.value).toBe("studio");
+    expect(
+      screen.getByRole("button", { name: "整机" }).getAttribute("aria-pressed"),
+    ).toBe("true");
+    fireEvent.change(screen.getByRole("combobox", { name: "机型" }), {
+      target: { value: "c919" },
+    });
     expect(fake.dispose).toHaveBeenCalledTimes(2);
+    expect(fake.create).toHaveBeenCalledTimes(2);
+    expect(
+      screen.getByRole("img", { name: /COMAC C919.*Blender 渲染/ }),
+    ).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /启用3D探索/ }));
+    await waitFor(() => expect(fake.create).toHaveBeenCalledTimes(3));
+    expect(fake.create).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        url: "/models/digital-hangar/c919/balanced.glb",
+      }),
+    );
   });
   it("can cancel the module activation before mounting the renderer", async () => {
     readyMock();
     render(<ThreeExplorer />);
     fireEvent.click(screen.getByRole("button", { name: /启用3D探索/ }));
-    const cancel = screen.queryByRole("button", { name: "取消，继续浏览2D" });
+    const cancel = screen.queryByRole("button", { name: "取消" });
     expect(cancel).toBeTruthy();
     fireEvent.click(cancel!);
     await act(async () => {

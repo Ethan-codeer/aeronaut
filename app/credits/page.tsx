@@ -10,17 +10,21 @@ export default function Credits() {
   return (
     <div className="container page-content">
       <section className="paper-panel reading-panel">
-        <h2>V1.3 模型与涂装授权</h2>
+        <h2>数字机库模型与涂装授权</h2>
         <p>
-          七个新增机型为 AERONAUT 原创简化教学模型与 Concept Livery，按 CC0-1.0
-          提供；源代码与离线渲染脚本随模型公开。模型不是厂商工程资料，也不表示航司运营历史。747-8I
-          继续采用 FlightGear 的 GPL-2.0-only
-          模型，保留原署名、许可证与对应源码。
+          V1.4 的八款 Blender 原创客机外观、展示涂装及渲染图采用 CC0 1.0。
+          各机型的 3D 页面列出几何资料与尺寸来源。开发者性能调试继续使用旧版
+          FlightGear 747-8I，适用 GPL-2.0-only。
         </p>
         <div className="related-links">
-          <a href="/models/atlas/LICENSE.txt">原创模型许可 ↗</a>
-          <a href="/models/atlas/model-source.mjs">模型源码 ↗</a>
-          <a href="/models/boeing747/AUTHORS.txt">747 作者 ↗</a>
+          <a href="/models/digital-hangar/LICENSE.txt">
+            数字机库原创资产许可 ↗
+          </a>
+          <a href="https://github.com/Ethan-codeer/aeronaut/tree/main/scripts/digital-hangar">
+            Blender 建模代码 ↗
+          </a>
+          <a href="/models/atlas/LICENSE.txt">旧版 Atlas 资产许可 ↗</a>
+          <a href="/models/boeing747/AUTHORS.txt">FlightGear 747 作者 ↗</a>
           <a href="/models/boeing747/corresponding-source.zip">
             GPL 对应源码 ↗
           </a>

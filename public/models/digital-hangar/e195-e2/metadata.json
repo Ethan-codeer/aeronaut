@@ -1,0 +1,78 @@
+{
+  "slug": "e195-e2",
+  "name": "Embraer E195-E2",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 41.603,
+    "span": 35.124,
+    "height": 10.71,
+    "diameter": 3.01
+  },
+  "sources": [
+    {
+      "title": "EASA IM.A.071, Embraer ERJ 190, issue 29, section 5",
+      "url": "https://www.easa.europa.eu/en/downloads/7382/en",
+      "evidence": "ERJ 190-400 dimensions, 103 m² wing area, PW1921/PW1923 engine family, twin-wheel tricycle gear and tire sizes on pages 40 and 42."
+    },
+    {
+      "title": "Helvetic Airways E195-E2 seat plan",
+      "url": "https://www.helvetic.com/img/page_teasers/Subpage/20/HEL_E195-E2_134seats_Seatplan.png",
+      "evidence": "Production cabin front and aft doors and paired overwing exits on both sides."
+    },
+    {
+      "title": "Azul Embraer E195-E2 PS-AEF exterior photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_(ERJ_190-400_STD)_PS-AEF.jpg",
+      "evidence": "Nose, separated windscreen facets, long cabin, fin, engine profiles and landing gear arrangement. Photo is visual reference only."
+    },
+    {
+      "title": "Embraer E195-E2 underside and intake photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Embaer_195-E2,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0868).jpg",
+      "evidence": "High-aspect wing, low raked tips, three flap-track fairings per side and large geared-fan intakes. Photo is visual reference only."
+    }
+  ],
+  "notes": [
+    "Uses the EASA issue 29 ERJ 190-400 metric dimensions. Published commercial profiles list a different overall height and length.",
+    "The narrow pressure shell uses a nominal 3.01 m width with a reconstructed cross-section and a dropped nose with four individually framed windscreens.",
+    "The E2 wing has a high aspect ratio, low raked tips and a slender tapered outboard panel. The large close-coupled PW1900G cowls and aft tailplane follow variant photographs.",
+    "Door, gear, nacelle and wing station coordinates, shell section shapes and fittings are reconstructed from public references."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 2.16,
+      "triangles": 182518,
+      "bytes": 1350236,
+      "sha256": "7dd4a0db27fc12bba40453470f26fcbe2b5873fd790f3a84f89b8c8284f986ed",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 0.95,
+      "triangles": 77308,
+      "bytes": 638256,
+      "sha256": "43c5fa46c8a9a62e58fab5ccade959b5a1fa518f7e88f8508113a53625c36fdb",
+      "primitives": 29,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}
