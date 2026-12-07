@@ -1,0 +1,68 @@
+{
+  "slug": "a380-800",
+  "name": "Airbus A380-800",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 72.72,
+    "span": 79.75,
+    "height": 24.09,
+    "diameter": 7.14
+  },
+  "sources": [
+    {
+      "title": "Airbus A380 | Aircraft overview",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380",
+      "evidence": "Manufacturer overview confirms a full double deck, approximately 73 m overall length and nearly 80 m wingspan."
+    },
+    {
+      "title": "Airbus A380 Aircraft Characteristics, December 2026, figs 2-2-0-991-001-A01, 2-12-0-991-009-A01, and 7-2-0-991-003-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_947_947448-2ahmdopq8d.pdf?fileName=airbus-commercial-aircraft-ac-a380-dec-2026.pdf",
+      "evidence": "Three-view contours, 79.75 m span, 7.14 m fuselage width, 30.37 m tailplane span, Trent 900 nacelle profiles and the 22-wheel gear footprint."
+    }
+  ],
+  "notes": [
+    "Overall dimensions follow the catalog datum. Airbus’s airport-planning side-view projection is 72.73 m and varies with aircraft weight and attitude.",
+    "Double passenger decks, five main-deck and three upper-deck exits per side, two wing bogies, and two three-axle body bogies.",
+    "Small tip fences extend above and below the wing. Four Trent 900s use separate inboard and outboard stations.",
+    "Fuselage, wing and empennage station curves follow the Airbus planning three-view. Airfoil thickness and flap-track cowling profiles are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 7.95,
+      "triangles": 392960,
+      "bytes": 2858680,
+      "sha256": "9b57ad40dac12c738e8d6d55d35ffe226c9619e7144538f5633c6adb9910a96f",
+      "primitives": 31,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 2.94,
+      "triangles": 173656,
+      "bytes": 1371332,
+      "sha256": "e28aaed56c21d6650dea99bdc549fa7521b93d2934b3e468cd57e639188e52ed",
+      "primitives": 31,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 32,
+    "width": 1200,
+    "height": 750
+  }
+}

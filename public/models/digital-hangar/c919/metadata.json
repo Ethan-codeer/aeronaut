@@ -1,0 +1,83 @@
+{
+  "slug": "c919",
+  "name": "COMAC C919",
+  "license": "CC0-1.0",
+  "dimensions": {
+    "length": 38.9,
+    "span": 35.8,
+    "height": 11.95,
+    "diameter": 3.96
+  },
+  "sources": [
+    {
+      "title": "COMAC C919 product profile and manufacturer side view",
+      "url": "https://english.comac.cc/products/ca/dtp/images/P020250211384719901175.jpg",
+      "evidence": "Scaled side proportions for the radome, pressure shell, fin, tail cone, nacelles, cockpit and four exits on the viewed side."
+    },
+    {
+      "title": "COMAC C919 program overview",
+      "url": "https://english.comac.cc/products/ca/",
+      "evidence": "Manufacturer exterior reference and baseline aircraft identification."
+    },
+    {
+      "title": "COMAC C919 published specifications",
+      "url": "https://en.wikipedia.org/wiki/Comac_C919#Specifications",
+      "evidence": "Secondary dimensional cross-check for 38.90 m length, 35.80 m span, 11.95 m height and a 3.96 m wide, 4.166 m tall fuselage."
+    },
+    {
+      "title": "COMAC Express C919 B-658M exterior photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:B-658M_-_COMAC_Express_-_COMAC_C919_-_MSN_00017_-_VGHS.jpg",
+      "evidence": "Production aircraft with raised wingtips, underwing flap-track fairings and twin-wheel landing gear. Photo is visual reference only."
+    },
+    {
+      "title": "China Eastern C919 B-919A at the Singapore Airshow",
+      "url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_China_Eastern_Airlines_Comac_C919-100ER_B-919A_@_Singapore_Airshow_2024-02-25_(2).jpg",
+      "evidence": "Close identification of two flight-deck window panes per side. Photo is visual reference only."
+    }
+  ],
+  "notes": [
+    "Rounded low radome, four-pane windscreen and broad cabin barrel follow the manufacturer side profile and exact-variant photographs.",
+    "The aft belly upsweep, swept dorsal fin, and raised tips distinguish the C919 in side and quarter views.",
+    "The illustrated baseline is a neutral exterior with the production twin LEAP-1C installation and two overwing exits per side.",
+    "Cross-sections, airfoil thickness, engine and gear station coordinates, and fittings are reconstructed from public references."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 2.19,
+      "triangles": 181070,
+      "bytes": 1350992,
+      "sha256": "dd780b274612848d6ba699e60ae38c6f23a901e24abd860eb8413372fe5da985",
+      "primitives": 30,
+      "materials": 13,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 0.8,
+      "triangles": 77070,
+      "bytes": 641632,
+      "sha256": "e89c2126b6214a225eb74b2438441d21504aaddf3c90b24dc0ae157fc1a362f9",
+      "primitives": 30,
+      "materials": 13,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}
