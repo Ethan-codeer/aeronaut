@@ -17,6 +17,7 @@ MATERIALS = {
     "fan": ("FanTitanium", (.23, .28, .32), .68, .36),
     "dark": ("EngineInterior", (.038, .047, .055), .21, .53),
     "glass": ("SmokedGlazing", (.021, .04, .058), .42, .21),
+    "cockpit": ("cockpit_glass", (.021, .04, .058), .42, .21),
     "trim": ("WindowTrim", (.22, .29, .34), .41, .35),
     "seam": ("Sealant", (.25, .30, .33), .08, .6),
     "rubber": ("TireRubber", (.018, .021, .025), .0, .7),

@@ -1,14 +1,28 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useRef, useEffect, type ComponentType } from "react";
-import { hangarAssets, hangarPath } from "@/lib/three-explorer/digital-hangar";
+import {
+  useState,
+  useRef,
+  useEffect,
+  useCallback,
+  type ComponentType,
+} from "react";
+import { readExplorerQuery } from "@/data/aircraft-liveries";
+import {
+  hangarAssets,
+  hangarPath,
+  type ModelQuality,
+} from "@/lib/three-explorer/digital-hangar";
 import type { ViewerClient } from "./viewer-client";
 import { HangarPoster } from "./poster";
 import styles from "./explorer.module.css";
 
 export function ThreeExplorer() {
   const [slug, setSlug] = useState("747-8i");
+  const [initialQuality, setInitialQuality] =
+    useState<ModelQuality>("balanced");
+  const [initialLivery, setInitialLivery] = useState("");
   const asset =
     hangarAssets.find((entry) => entry.slug === slug) ?? hangarAssets[0];
   const [Debug, setDebug] = useState<ComponentType<{
@@ -28,7 +42,7 @@ export function ThreeExplorer() {
   );
   const [startedAt, setStartedAt] = useState(0);
 
-  async function activate(target: "viewer" | "debug") {
+  const activate = useCallback(async (target: "viewer" | "debug") => {
     const request = ++generation.current;
     setBusy(target);
     setError("");
@@ -50,7 +64,37 @@ export function ThreeExplorer() {
     } finally {
       if (request === generation.current) setBusy(null);
     }
-  }
+  }, []);
+
+  const updateQuery = useCallback(
+    (quality: ModelQuality, livery: string) => {
+      setInitialLivery(livery);
+      setInitialQuality(quality);
+      const url = new URL(window.location.href);
+      url.searchParams.set("aircraft", slug);
+      url.searchParams.set("quality", quality);
+      if (livery) url.searchParams.set("livery", livery);
+      else url.searchParams.delete("livery");
+      window.history.replaceState(window.history.state, "", url);
+    },
+    [slug],
+  );
+
+  useEffect(() => {
+    let closed = false;
+    queueMicrotask(() => {
+      if (closed) return;
+      const query = readExplorerQuery(window.location.search);
+      if (!query) return;
+      setSlug(query.slug);
+      setInitialQuality(query.quality);
+      setInitialLivery(query.livery?.airlineSlug ?? "");
+      if (query.livery) void activate("viewer");
+    });
+    return () => {
+      closed = true;
+    };
+  }, [activate]);
 
   function close() {
     generation.current++;
@@ -73,6 +117,13 @@ export function ThreeExplorer() {
                 onChange={(e) => {
                   close();
                   setSlug(e.target.value);
+                  setInitialLivery("");
+                  setInitialQuality("balanced");
+                  const url = new URL(window.location.href);
+                  url.searchParams.set("aircraft", e.target.value);
+                  url.searchParams.delete("livery");
+                  url.searchParams.delete("quality");
+                  window.history.replaceState(window.history.state, "", url);
                 }}
               >
                 {hangarAssets.map((entry) => (
@@ -93,6 +144,9 @@ export function ThreeExplorer() {
               key={asset.slug}
               asset={asset}
               startedAt={startedAt}
+              initialQuality={initialQuality}
+              initialLivery={initialLivery}
+              onSelection={updateQuery}
               onClose={close}
             />
           ) : (

@@ -14,40 +14,51 @@ const models = [
   "e195-e2",
   "c919",
 ];
-const routes = [
-  "/",
-  "/atlas",
-  "/atlas/compare",
-  "/atlas/compare?a=c919",
-  "/academy",
-  "/academy/quiz",
-  "/academy/spotter",
-  "/academy/airlines",
-  "/world/airlines",
-  ...JSON.parse(
-    readFileSync(new URL("../data/airlines.json", import.meta.url), "utf8"),
-  ).map((a) => `/world/airlines/${a.slug}`),
-  "/dictionary",
-  "/lab/anatomy",
-  "/lab/3d-explorer",
-  "/lab/instruments",
-  "/academy/cockpit",
-  "/academy/tails",
-  "/world/liveries",
-  "/world/airports",
-  ...["dictionary", "liveries", "airports"].flatMap((name) =>
-    JSON.parse(
-      readFileSync(new URL(`../data/${name}.json`, import.meta.url), "utf8"),
-    ).map(
-      (r) =>
-        `${name === "dictionary" ? "/dictionary" : `/world/${name}`}/${r.slug}`,
-    ),
+const liveries3D = JSON.parse(
+  readFileSync(
+    new URL("../data/aircraft-liveries/catalog.json", import.meta.url),
+    "utf8",
   ),
-  "/lab",
-  "/world",
-  "/hangar",
-  "/credits",
-  ...models.map((s) => `/atlas/${s}`),
+);
+const routes = [
+  ...new Set([
+    "/",
+    "/atlas",
+    "/atlas/compare",
+    "/atlas/compare?a=c919",
+    "/academy",
+    "/academy/quiz",
+    "/academy/spotter",
+    "/academy/airlines",
+    "/world/airlines",
+    ...JSON.parse(
+      readFileSync(new URL("../data/airlines.json", import.meta.url), "utf8"),
+    ).map((a) => `/world/airlines/${a.slug}`),
+    "/dictionary",
+    "/lab/anatomy",
+    "/lab/3d-explorer",
+    "/lab/instruments",
+    "/academy/cockpit",
+    "/academy/tails",
+    "/world/liveries",
+    "/world/airports",
+    ...["dictionary", "liveries", "airports"].flatMap((name) =>
+      JSON.parse(
+        readFileSync(new URL(`../data/${name}.json`, import.meta.url), "utf8"),
+      ).map(
+        (r) =>
+          `${name === "dictionary" ? "/dictionary" : `/world/${name}`}/${r.slug}`,
+      ),
+    ),
+    "/lab",
+    "/world",
+    "/hangar",
+    "/credits",
+    ...models.map((s) => `/atlas/${s}`),
+    ...liveries3D.map(
+      ({ museumLiverySlug }) => `/world/liveries/${museumLiverySlug}`,
+    ),
+  ]),
 ];
 const checked = new Map();
 async function check(path) {

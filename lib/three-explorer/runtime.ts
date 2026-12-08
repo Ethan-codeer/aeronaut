@@ -1,6 +1,13 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import {
+  paintSlots,
+  type BaseColorAsset,
+  type PaintSlot,
+} from "@/data/aircraft-liveries";
+import { createTextureSelection } from "./liveries/selection";
+import { loadLiveryTexture, releaseLiveryTexture } from "./liveries/texture";
 import type { DisplayMode } from "./digital-hangar";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { downloadModel } from "./download";
@@ -29,6 +36,8 @@ export interface ViewerMetrics {
   textures: number;
   geometryBytes: number;
   textureBytes: number;
+  liveryLoadMs?: number;
+  liveryTextureBytes?: number;
   framebufferBytes: number;
   pixelWidth: number;
   pixelHeight: number;
@@ -48,6 +57,7 @@ export interface ExplorerHandle {
   benchmark: () => void;
   autoRotate: (enabled: boolean) => void;
   selectPart: (part: string | null) => void;
+  setLivery: (asset: BaseColorAsset | null) => Promise<boolean>;
   setPalette: (colors: Record<string, string>) => boolean;
   display: (mode: DisplayMode) => void;
   dispose: () => void;
@@ -482,6 +492,40 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
   o.canvas.addEventListener("webglcontextlost", lost);
   document.addEventListener("visibilitychange", visibility);
   controls.addEventListener("change", schedule);
+  const paint = new Set<THREE.MeshStandardMaterial>();
+  const defaultPaint = new Map<string, THREE.Color>();
+  function paintMaterials() {
+    return [
+      ...paint,
+      ...highlights.filter(
+        (material): material is THREE.MeshStandardMaterial =>
+          material instanceof THREE.MeshStandardMaterial &&
+          defaultPaint.has(material.name),
+      ),
+    ];
+  }
+
+  const textures = createTextureSelection(
+    loadLiveryTexture,
+    (texture) => {
+      if (texture) renderer.initTexture(texture);
+      for (const material of paintMaterials()) {
+        const updateShader = Boolean(material.map) !== Boolean(texture);
+        material.map = texture;
+        material.color.copy(
+          texture ? new THREE.Color(1, 1, 1) : defaultPaint.get(material.name)!,
+        );
+        if (updateShader) material.needsUpdate = true;
+      }
+      metrics.liveryTextureBytes = texture
+        ? Math.ceil((texture.image.width * texture.image.height * 4 * 4) / 3)
+        : 0;
+      metrics.textureBytes = metrics.liveryTextureBytes;
+      schedule();
+    },
+    releaseLiveryTexture,
+  );
+
   function dispose() {
     if (disposed) return;
     disposed = true;
@@ -493,6 +537,7 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
     document.removeEventListener("visibilitychange", visibility);
     o.canvas.removeEventListener("webglcontextlost", lost);
     clearHighlight();
+    textures.dispose();
     o.signal.removeEventListener("abort", dispose);
     clay.dispose();
     wireframe.dispose();
@@ -546,6 +591,20 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
     }
     scene.add(gltf.scene);
     airframe = gltf.scene;
+    gltf.scene.traverse((object) => {
+      if (!(object instanceof THREE.Mesh)) return;
+      for (const material of Array.isArray(object.material)
+        ? object.material
+        : [object.material]) {
+        if (
+          material instanceof THREE.MeshStandardMaterial &&
+          paintSlots.includes(material.name as PaintSlot)
+        ) {
+          paint.add(material);
+          defaultPaint.set(material.name, material.color.clone());
+        }
+      }
+    });
     if (o.expectedTextures !== undefined)
       assertModelTextures(gltf.scene, o.expectedTextures);
     const bounds = new THREE.Box3().setFromObject(gltf.scene),
@@ -616,28 +675,43 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
         });
         schedule();
       },
-      setPalette(colors) {
-        if (!airframe || disposed) return false;
-        // Validate the whole material transaction before changing any color.
-        const changes: { m: THREE.MeshStandardMaterial; color: string }[] = [];
-        const materials = new Set<THREE.Material>();
-        airframe.traverse((obj) => {
-          if (obj instanceof THREE.Mesh) {
-            const m = baseMaterials.get(obj) ?? obj.material;
-            (Array.isArray(m) ? m : [m]).forEach((v) => materials.add(v));
-          }
-        });
-        for (const [name, color] of Object.entries(colors)) {
-          if (!/^#[0-9a-f]{6}$/i.test(color)) return false;
-          const found = [...materials].filter(
-            (m) => m.name === name && m instanceof THREE.MeshStandardMaterial,
-          ) as THREE.MeshStandardMaterial[];
-          if (!found.length) return false;
-          found.forEach((m) => changes.push({ m, color }));
+      async setLivery(asset) {
+        if (
+          asset &&
+          paintSlots.some(
+            (name) => name !== "paint_winglet" && !defaultPaint.has(name),
+          )
+        )
+          throw Error("此模型缺少涂装所需材质");
+        const start = performance.now();
+        const applied = await textures.select(asset);
+        if (applied) {
+          metrics.liveryLoadMs = asset ? performance.now() - start : undefined;
+          emit(true);
         }
-        clearHighlight();
-        changes.forEach(({ m, color }) => m.color.set(color));
-        o.onPart?.(null);
+        return applied;
+      },
+      setPalette(colors) {
+        if (disposed || !paint.size) return false;
+        const body = colors.AeronautPaint;
+        const accent = colors.AeronautAccent;
+        if (
+          ![body, accent].every((color) => /^#[0-9a-f]{6}$/i.test(color ?? ""))
+        )
+          return false;
+        void textures.select(null);
+        for (const material of paintMaterials()) {
+          if (
+            material.name === "paint_fuselage" ||
+            material.name === "paint_engine"
+          )
+            material.color.set(body);
+          if (
+            material.name === "paint_vertical_tail" ||
+            material.name === "paint_winglet"
+          )
+            material.color.set(accent);
+        }
         schedule();
         return true;
       },

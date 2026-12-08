@@ -8,7 +8,12 @@ import {
 } from "@/data/liveries";
 import { airlines, getAirline } from "@/data/airlines";
 import { getAircraft } from "@/data/aircraft";
+import { aircraftLiveries } from "@/data/aircraft-liveries";
 import { LicensedPhoto } from "./licensed-photo";
+const rendersByMuseumSlug = new Map(
+  aircraftLiveries.map((entry) => [entry.museumLiverySlug, entry.preview]),
+);
+
 export function LiveryGallery() {
   const [query, setQuery] = useState("");
   const [era, setEra] = useState("全部");
@@ -116,27 +121,43 @@ export function LiveryGallery() {
         {items.length} / {liveries.length} 件视觉档案
       </p>
       <div className="explore-grid">
-        {items.map((l) => (
-          <article className="livery-card" key={l.slug}>
-            <LicensedPhoto
-              media={l.media}
-              alt={`${getLiveryOrganization(l)} ${l.name}代表图片`}
-            />
-            <div className="livery-card-body">
-              <span className="eyebrow blue">
-                {l.category} / {getLiveryOrganization(l)}
-              </span>
-              <h2>
-                <Link href={`/world/liveries/${l.slug}`}>{l.name}</Link>
-              </h2>
-              <p>{l.aircraftModel}</p>
-              <p>{l.design}</p>
-              <Link className="text-link" href={`/world/liveries/${l.slug}`}>
-                走进设计背后的故事 ↗
-              </Link>
-            </div>
-          </article>
-        ))}
+        {items.map((l) => {
+          const render = rendersByMuseumSlug.get(l.slug);
+          return (
+            <article className="livery-card" key={l.slug}>
+              {render && !l.media ? (
+                <figure className="licensed-photo">
+                  <img
+                    src={render}
+                    alt={`${l.aircraftModel} · Blender 涂装渲染`}
+                    width={960}
+                    height={600}
+                    loading="lazy"
+                  />
+                  <figcaption>Blender 模型渲染</figcaption>
+                </figure>
+              ) : (
+                <LicensedPhoto
+                  media={l.media}
+                  alt={`${getLiveryOrganization(l)} ${l.name}代表图片`}
+                />
+              )}
+              <div className="livery-card-body">
+                <span className="eyebrow blue">
+                  {l.category} / {getLiveryOrganization(l)}
+                </span>
+                <h2>
+                  <Link href={`/world/liveries/${l.slug}`}>{l.name}</Link>
+                </h2>
+                <p>{l.aircraftModel}</p>
+                <p>{l.design}</p>
+                <Link className="text-link" href={`/world/liveries/${l.slug}`}>
+                  走进设计背后的故事 ↗
+                </Link>
+              </div>
+            </article>
+          );
+        })}
       </div>
       {!items.length && (
         <div className="notice">
