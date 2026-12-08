@@ -2,6 +2,7 @@
   "slug": "a320neo",
   "name": "Airbus A320neo",
   "license": "CC0-1.0",
+  "uvVersion": "a320neo-v1",
   "dimensions": {
     "length": 37.57,
     "span": 35.8,
@@ -17,7 +18,12 @@
     {
       "title": "Airbus A320 Aircraft Characteristics, July 2026, figure 2-2-0-991-009-A01",
       "url": "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf#page=48",
-      "verified": "A320neo three-view drawing, 4.14 m fuselage depth, 12.45 m stabilizer span, 2.43 m Sharklet rise, 17.71 m main gear station, and LEAP-1A inlet 11.14 m aft of the nose and 5.75 m off centerline."
+      "verified": "A320neo front and side views, 4.14 m fuselage depth, 12.45 m stabilizer span, 2.43 m Sharklet rise, and 17.71 m main gear station."
+    },
+    {
+      "title": "Airbus A320neo general dimensions, figure 2-2-0-991-009-A01 sheet 2",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf#page=49",
+      "verified": "The LEAP-1A inlet station is 11.14 m aft of the nose and 5.75 m off the centreline."
     },
     {
       "title": "Airbus A320neo ground clearances, figure 2-3-0-991-032-A01",
@@ -32,21 +38,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 1.42,
-      "triangles": 174656,
-      "bytes": 1303524,
-      "sha256": "a696755840aa18c99c81a6e9a7e7bfa6723c104d19a24a8b23ca80de72de51c4",
-      "primitives": 28,
-      "materials": 13,
+      "modelingAndExportSeconds": 5.53,
+      "triangles": 174904,
+      "bytes": 1820156,
+      "sha256": "29e1e879b67a33c0af166cab1e3e12620d9822997665c0930fc8a706844e95c2",
+      "primitives": 30,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.58,
-      "triangles": 74968,
-      "bytes": 623404,
-      "sha256": "f3f50b5b8473900ff83b651a5b2b406193fee74dd83f8e34d45d5d5a9c129935",
-      "primitives": 28,
-      "materials": 13,
+      "modelingAndExportSeconds": 1.87,
+      "triangles": 74760,
+      "bytes": 810448,
+      "sha256": "db1b3ab4b38b3d149fe06f93bafa8fb15548e6301aa298749be1adba1a61f352",
+      "primitives": 30,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -65,7 +71,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }
