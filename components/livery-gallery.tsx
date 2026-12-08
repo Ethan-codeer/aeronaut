@@ -126,7 +126,7 @@ export function LiveryGallery() {
           return (
             <article className="livery-card" key={l.slug}>
               {render && !l.media ? (
-                <figure className="licensed-photo">
+                <figure className="licensed-image">
                   <img
                     src={render}
                     alt={`${l.aircraftModel} · Blender 涂装渲染`}

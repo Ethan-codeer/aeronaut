@@ -160,7 +160,6 @@ export function ViewerClient({
       });
     return () => {
       closed = true;
-      liveryRequest.current++;
       controller.abort();
       handle.current?.dispose();
       handle.current = null;
