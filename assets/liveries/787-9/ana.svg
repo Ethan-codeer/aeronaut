@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" width="2048" height="1024">
+  <title>ANA Triton Blue Boeing 787-9 Dreamliner, port and starboard</title>
+  <defs>
+    <path id="ana-title" fill-rule="evenodd" d="M10 0h5.7l5.2 21h-4.4l-1-5H6.4l-2.8 5H-.9Zm2.1 4.6-4.1 8h6.7zM27.4 0h4.2l7.1 13.8L41.5 0h4l-4.4 21h-4.4L30 7.3 27.1 21H23zM58.6 0h5.7l5.2 21h-4.4l-1-5H55l-2.8 5h-4.5zm2.1 4.6-4.1 8h6.7z"/>
+    <path id="triton-blue" d="M24 117C315 117 626 118 891 115C1209 113 1350 109 1483 104C1667 97 1845 95 2024 94V113C1850 113 1670 114 1483 118C1323 123 1143 126 891 126H24Z"/>
+    <path id="marine-blue" d="M24 125H891C1143 125 1323 121 1483 117C1670 112 1850 110 2024 110V123C1850 124 1669 126 1483 129C1300 133 1134 135 891 133H24Z"/>
+    <path id="fin-trailing-edge" d="M485 432H495V744H285C308 710 323 678 340 639C364 588 397 541 428 498C448 472 465 449 485 432Z"/>
+  </defs>
+  <rect width="2048" height="1024" fill="#fcfcfc"/>
+  <g fill="#12317e">
+    <use href="#triton-blue"/>
+    <use href="#triton-blue" transform="translate(2048 200) scale(-1 1)"/>
+    <rect x="24" y="440" width="464" height="304"/>
+    <rect x="504" y="440" width="464" height="304"/>
+    <use href="#ana-title" transform="translate(323 74) scale(2.22 .8)"/>
+    <use href="#ana-title" transform="translate(1559 274) scale(2.22 .8)"/>
+    <path d="M490 74h23l-13 17h-25zm1238 200h23l-13 17h-25z"/>
+  </g>
+  <g fill="#1389c1">
+    <use href="#marine-blue"/>
+    <use href="#marine-blue" transform="translate(2048 200) scale(-1 1)"/>
+    <use href="#fin-trailing-edge"/>
+    <use href="#fin-trailing-edge" transform="translate(992 0) scale(-1 1)"/>
+    <path d="M513 74h9l-12 17h-10zm1238 200h9l-12 17h-10z"/>
+  </g>
+  <g fill="#fff">
+    <use href="#ana-title" transform="translate(317 569) rotate(-34) scale(1.18 1.3)"/>
+    <use href="#ana-title" transform="translate(600 522) rotate(34) scale(1.18 1.3)"/>
+  </g>
+  <g fill="#b91830">
+    <ellipse cx="284" cy="83" rx="9" ry="3.7"/>
+    <ellipse cx="1764" cy="283" rx="9" ry="3.7"/>
+  </g>
+  <g fill="#14336e" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="600">
+    <text x="651" y="87" transform="translate(-195 0) scale(1.3 1)">Inspiration of JAPAN</text>
+    <text x="1210" y="287" transform="translate(-363 0) scale(1.3 1)">Inspiration of JAPAN</text>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+[
+  {
+    "airlineSlug": "united",
+    "nameZh": "美国联合航空",
+    "nameEn": "United Airlines",
+    "era": "2021–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#002244",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.united.com/en/us/fly/company/aircraft/boeing-737-max-8.html",
+        "title": "United Fleet: Boeing 737 MAX 8"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_737_MAX_8_N27366_@IND.jpg",
+        "title": "AVA Navigate, United 737 MAX 8 N27366 in December 2025"
+      },
+      {
+        "kind": "rights",
+        "url": "https://en.wikipedia.org/wiki/File:United_Airlines_Logo.svg",
+        "title": "United logo ownership and non-free use rationale"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The N27366 photograph verifies the Evo Blue fleet paint on a standard 737-8. Redistribution clearance for the globe device is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "american-airlines",
+    "nameZh": "美国航空",
+    "nameEn": "American Airlines",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0078d2",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.aa.com/web/i18n/travel-info/experience/planes/boeing-737.html",
+        "title": "American Airlines Fleet: Boeing 737 including the 737 MAX"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:American%E2%80%99s_first_737_Max_(23864024057).jpg",
+        "title": "airbus777, American’s first 737 MAX in November 2017"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_8_(2-1_crop).jpg",
+        "title": "Tomás Del Coro, American 737 MAX 8 N338ST in March 2022"
+      },
+      {
+        "kind": "rights",
+        "url": "https://en.wikipedia.org/wiki/File:American_Airlines_logo_2013.svg",
+        "title": "American Flight Symbol identity file and non-free use rationale"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The fleet standard consists of a silver body, American titles and a stylized red, white and blue tail. Redistribution clearance for the Flight Symbol and the expressive tail artwork is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "icelandair",
+    "nameZh": "冰岛航空",
+    "nameEn": "Icelandair",
+    "era": "2022–present",
+    "registration": "TF-ICY",
+    "scope": "individual-aircraft",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#08237a",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.icelandair.com/about/our-fleet/boeing-737-max/",
+        "title": "Icelandair Fleet: Boeing 737 MAX 8 and aircraft names"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Icelandair,_TF-ICY,_Boeing_737-8_MAX_(52343194976).jpg",
+        "title": "Anna Zvereva, yellow-accent TF-ICY in August 2022"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Icelandair_Boeing_737-8_MAX_TF-ICY_(DSC07832).jpg",
+        "title": "MarcelX42, TF-ICY in February 2024"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_(c-n_44354,_TF-ICY)_2025-10-17_Andre_Gerwing_Collection_ID_026972.jpg",
+        "title": "André Gerwing, TF-ICY in October 2025"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Icelandairlogo.svg",
+        "title": "2022 Icelandair text and simple geometry public-domain classification"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The paint fields and simple tail waves are original vector constructions. The matching 2022 lettering is classified as public-domain text and geometry. Icelandair retains any applicable trademark rights. The mark identifies the airline for editorial purposes.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "flydubai",
+    "nameZh": "迪拜航空",
+    "nameEn": "flydubai",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0074bd",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://boeing.mediaroom.com/2017-07-31-Boeing-Delivers-First-737-MAX-8-to-flydubai",
+        "title": "Boeing delivers the first flydubai 737 MAX 8, July 2017"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:FlyDubai,_A6-FMB,_Boeing_737-8_MAX_(30728990597).jpg",
+        "title": "Anna Zvereva, flydubai 737 MAX 8 A6-FMB in October 2018"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Fly_Dubai_logo_2010_05.svg",
+        "title": "flydubai text logo and public-domain classification"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The public-domain classification covers the flydubai wordmark. Redistribution clearance for the separate multicolour tail ribbons and gradient pattern is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

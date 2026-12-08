@@ -1,5 +1,17 @@
 """A320neo with CFM LEAP-1A nacelles and Airbus Sharklets."""
 
+from windshield import windshields
+
+
+def details(builder):
+    windshields(builder, (
+        ((1.37, 89.0), (1.83, 89.0), (2.22, 54.0), (1.90, 52.0)),
+        ((1.94, 49.0), (2.26, 51.0), (2.64, 38.0), (2.64, 22.5)),
+        ((2.68, 22.0), (2.68, 37.0), (3.22, 31.5), (3.29, 28.0),
+         (3.29, 18.0), (3.24, 16.0)),
+    ))
+
+
 SPEC = {
     "name": "Airbus A320neo",
     "length": 37.57,
@@ -15,7 +27,12 @@ SPEC = {
         {
             "title": "Airbus A320 Aircraft Characteristics, July 2026, figure 2-2-0-991-009-A01",
             "url": "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf#page=48",
-            "verified": "A320neo three-view drawing, 4.14 m fuselage depth, 12.45 m stabilizer span, 2.43 m Sharklet rise, 17.71 m main gear station, and LEAP-1A inlet 11.14 m aft of the nose and 5.75 m off centerline.",
+            "verified": "A320neo front and side views, 4.14 m fuselage depth, 12.45 m stabilizer span, 2.43 m Sharklet rise, and 17.71 m main gear station.",
+        },
+        {
+            "title": "Airbus A320neo general dimensions, figure 2-2-0-991-009-A01 sheet 2",
+            "url": "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf#page=49",
+            "verified": "The LEAP-1A inlet station is 11.14 m aft of the nose and 5.75 m off the centreline.",
         },
         {
             "title": "Airbus A320neo ground clearances, figure 2-3-0-991-032-A01",
@@ -107,7 +124,7 @@ SPEC = {
         (7.83, 34.94, 2.12, .066),
         (7.94, 35.18, 1.91, .060),
     ),
-    "engines": ((5.75, 11.14, -2.04, 4.22, 1.326),),
+    "engines": ((5.75, 11.14, -1.95, 4.22, 1.326),),
     "fan_blades": 18,
     "window_size": (.267, .354),
     "windows": ((6.12, 13.77, .535, .695), (16.06, 27.69, .535, .695)),
@@ -119,8 +136,7 @@ SPEC = {
     ),
     "cargo": ((8.08, -1.00, 1.78, 1.18), (23.00, -.88, 1.81, 1.18),
               (26.73, -.77, .91, .92)),
-    "cockpit": (1.38, 3.06, .58, .55, .38),
-    "windscreen_panels": ((0, .34, 1), (.38, .70, .90), (.74, 1, .77)),
+    "cockpit": False,
     "gear": ((0, 5.07, .320, 1, .50), (3.795, 17.71, .556, 1, .93)),
     "flap_track_fairings": (
         (4.87, 17.00, -.69, 2.43, .40, .45),

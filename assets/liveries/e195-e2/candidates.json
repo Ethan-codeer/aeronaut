@@ -1,0 +1,84 @@
+[
+  {
+    "airlineSlug": "klm-cityhopper",
+    "nameZh": "荷兰皇家城市穿梭航空",
+    "nameEn": "KLM Cityhopper",
+    "era": "2021–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0099dc",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.klmsafetyherald.com/klmc-e195-e2-fleet", "title": "KLM Cityhopper E195-E2 fleet and delivery records" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_KLM_Cityhopper_Embraer_E195-E2_PH-NXC_(DSC02878).jpg", "title": "KLM Cityhopper E195-E2 PH-NXC wearing the standard scheme, September 2022" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:KLM_E195-E2_-_PH-NXD.jpg", "title": "KLM Cityhopper E195-E2 PH-NXD, starboard title order and engine paint" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg", "title": "KLM crown and initials, public-domain text and simple geometry with a trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original vector colors, stripes and geometry. The simple crown and initials were redrawn from circles, a cross and letter shapes, consistent with the cited public-domain text-logo assessment. KLM and Cityhopper are used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "porter-airlines",
+    "nameZh": "波特航空",
+    "nameEn": "Porter Airlines",
+    "era": "2023–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#172e49",
+    "sources": [
+      { "kind": "fleet", "url": "https://skiesmag.com/news/porter-airlines-takes-delivery-of-first-2-e195-e2s-from-embraer/", "title": "Porter takes delivery of its first two E195-E2 jets in December 2022 for February 2023 service" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_E195-E2.jpg", "title": "Porter E195-E2 C-GKQS in the standard repeat-tail scheme, April 2024" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Logo.svg", "title": "Porter wordmark, public-domain simple typography with a trademark notice" },
+      { "kind": "rights", "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright", "title": "Canadian Intellectual Property Office copyright guide on one-word titles" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original vector paint and a new diagonal arrangement of the Porter name, outlined in freely licensed DejaVu Sans. The cited existing Porter wordmark is classified as public-domain simple typography. Porter is used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "azul",
+    "nameZh": "巴西蔚蓝航空",
+    "nameEn": "Azul Brazilian Airlines",
+    "era": "2019–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#172443",
+    "sources": [
+      { "kind": "fleet", "url": "https://en.wikipedia.org/wiki/Azul_Brazilian_Airlines#Fleet", "title": "Azul fleet listing identifies the E195-E2" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_da_Azul_no_Aeroporto_Internacional_de_Belo_Horizonte-Confins_MG.JPG", "title": "Azul E195-E2 PS-ADP in the standard white, navy and lime scheme" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Logo_da_Azul_Linhas_A%C3%A9reas_Brasileiras.svg", "title": "Azul wordmark and multicolored mosaic map rights record" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "Azul's recognizable colored mosaic map requires separate copyright and trademark review for atlas redistribution.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "helvetic-airways",
+    "nameZh": "赫尔维蒂航空",
+    "nameEn": "Helvetic Airways",
+    "era": "2021–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#e9242a",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.helvetic.com/en/fleet", "title": "Helvetic Airways lists the E195-E2 and its 134-seat cabin" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:HB-AZI_@_ZRH,_2022-05-09.jpg", "title": "Helvetic E195-E2 HB-AZI in white with red aft fuselage and Swiss cross, May 2022" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Helvetic_Logo_2019_red.svg", "title": "Helvetic wordmark rights record" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The uniform red fin and white cross are reproduced geometrically in the proof. Swiss public-sign rules and treatment of the stylized Helvetic lettering require review.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

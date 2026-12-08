@@ -16,11 +16,11 @@ const paintSlots = [
 ];
 const [action, selected] = process.argv.slice(2);
 if (
-  !["prepare", "catalog"].includes(action) ||
-  (action === "prepare" && !selected)
+  !["prepare", "finalize", "catalog"].includes(action) ||
+  (action !== "catalog" && !selected)
 ) {
   throw Error(
-    "Usage: node scripts/digital-hangar/livery/pack.mjs prepare <aircraft> | catalog",
+    "Usage: node scripts/digital-hangar/livery/pack.mjs prepare <aircraft> | finalize <aircraft> | catalog",
   );
 }
 
@@ -96,6 +96,15 @@ for (const aircraft of geometry) {
         sha256: sha256(bytes),
       };
     }
+    const atlasSlug = slug === "747-8i" ? "747-8" : slug;
+    const museumEntry = museum.find(
+      (entry) =>
+        entry.slug === museumLiverySlug &&
+        entry.aircraftSlug === atlasSlug &&
+        entry.scope === candidate.scope &&
+        (candidate.scope !== "individual-aircraft" ||
+          entry.registration === candidate.registration),
+    );
     const id = `${slug}-${airlineSlug}`;
     const manifest = {
       ...candidate,
@@ -103,9 +112,7 @@ for (const aircraft of geometry) {
       schemaVersion: 1,
       aircraftSlug: slug,
       uvVersion: `${slug}-v1`,
-      museumLiverySlug: museum.some((entry) => entry.slug === museumLiverySlug)
-        ? museumLiverySlug
-        : `3d-${id}`,
+      museumLiverySlug: museumEntry?.slug ?? `3d-${id}`,
       textures,
       materialSlots: paintSlots,
       imagery,

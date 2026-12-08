@@ -105,9 +105,10 @@ SPEC = {
         (16.99, 68.06, 4.28, .059),
         (17.64, 68.76, 3.96, .050),
     ),
+    # The lip extends 0.016 engine lengths ahead of each mesh station.
     "engines": (
-        (14.80, 22.23, -3.36, 8.06, 1.94),
-        (25.70, 29.94, -2.17, 7.88, 1.94),
+        (14.80, 22.36, -3.32, 8.06, 1.88),
+        (25.70, 30.07, -2.12, 7.88, 1.88),
     ),
     "fan_blades": 24,
     "windows": (
@@ -136,8 +137,7 @@ SPEC = {
         (48.31, -2.31, 2.72, 1.57),
         (53.06, -1.79, 1.16, .92),
     ),
-    "cockpit": (1.82, 4.26, .57, .67, .47),
-    "windscreen_panels": ((0, .335, .94), (.375, .694, .86), (.735, .976, .70)),
+    "cockpit": False,
     "gear": (
         (0.00, 4.97, .525, 1, 1.05),
         (6.228, 33.58, .700, 2, 1.70),
@@ -148,7 +148,19 @@ SPEC = {
 
 
 def details(builder):
-    """Create the thin wingtip fences and the exposed flap-track fairings."""
+    """Build the flight-deck panes, wingtip fences and flap-track fairings."""
+    from windshield import windshields
+
+    # Separate front, side and rear panes. Paint between their seals stays white.
+    windshields(builder, (
+        ((1.79, 87), (2.21, 87.5), (2.60, 70), (2.59, 66.5),
+         (2.26, 61.5), (2.16, 64)),
+        ((2.34, 58), (2.70, 64.5), (2.93, 61), (3.06, 55),
+         (3.05, 43.5), (2.95, 42), (2.65, 48)),
+        ((3.13, 53.5), (3.28, 52.5), (3.57, 47), (3.69, 43),
+         (3.65, 36.5), (3.39, 37), (3.13, 41)),
+    ))
+
     for side, label in [(-1, "Port"), (1, "Starboard")]:
         # Stations describe the aerodynamic plate in side elevation. Its outboard
         # face is inside the published geometric span, with a thin rolled root.

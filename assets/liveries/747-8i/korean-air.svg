@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" width="2048" height="1024">
+  <title>Korean Air Boeing 747-8 Intercontinental, 2025 identity on the 747-8I in 2026</title>
+  <defs>
+    <path id="upper" d="M24 14H2024V135C1875 130 1708 125 1555 124H24Z"/>
+    <path id="taegeuk" fill-rule="evenodd" d="M0-46a46 46 0 1 1 0 92 46 46 0 0 1 0-92Zm-34 42c7-8 20-9 30-2C6 1 16 9 27 4c7-3 12-9 13-18C34-29 19-38 3-38c-17 0-34 13-37 34Zm68 8c-7 8-20 9-30 2C-6-1-16-9-27-4c-7 3-12 9-13 18C-34 29-19 38-3 38c17 0 34-13 37-34Z"/>
+    <path id="korean" fill-rule="evenodd" d="M0 0h4v9L14 0h5L8 10l12 11h-6L4 12v9H0zM34 0c7 0 12 4 12 10.5S41 21 34 21s-12-4-12-10.5S27 0 34 0Zm0 3.7c-4.7 0-7.8 2.6-7.8 6.8s3.1 6.8 7.8 6.8 7.8-2.6 7.8-6.8-3.1-6.8-7.8-6.8zM51 0h11c5 0 8.1 2.4 8.1 6.5 0 3.1-1.9 5.3-5.1 6L72 21h-5.2l-6.5-8H55v8h-4zm4 3.7v5.8h6.7c2.7 0 4.3-1 4.3-2.9s-1.6-2.9-4.3-2.9zM76 0h17v3.6H80v5h11v3.6H80v5.2h13.3V21H76zM108 0h4.4l10.2 21h-4.5l-2.3-4.9h-11.1l-2.3 4.9h-4.5zm-1.6 12.5h7.7l-3.8-8.1zM126 0h4.3l13 14.3V0h4v21h-4l-13.3-14.6V21h-4z"/>
+  </defs>
+  <rect width="2048" height="1024" fill="#f5f4ef"/>
+  <g fill="#22a9d9">
+    <use href="#upper"/>
+    <use href="#upper" transform="translate(2048 200) scale(-1 1)"/>
+    <rect x="24" y="440" width="464" height="304"/>
+    <rect x="504" y="440" width="464" height="304"/>
+  </g>
+  <g fill="#002c63">
+    <use href="#korean" transform="translate(326 77) scale(2.64 1.53)"/>
+    <use href="#korean" transform="translate(1333 277) scale(2.64 1.53)"/>
+    <use href="#taegeuk" transform="translate(335 606) scale(1.12 1.2)"/>
+    <use href="#taegeuk" transform="translate(657 606) scale(1.12 1.2)"/>
+    <use href="#taegeuk" transform="translate(1122 538) scale(.38 .29)"/>
+    <use href="#taegeuk" transform="translate(1848 538) scale(.38 .29)"/>
+  </g>
+</svg>

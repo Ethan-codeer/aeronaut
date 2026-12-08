@@ -1,0 +1,83 @@
+[
+  {
+    "airlineSlug": "singapore-airlines",
+    "nameZh": "新加坡航空",
+    "nameEn": "Singapore Airlines",
+    "era": "2016–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#13234a",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.singaporeair.com/en_UK/us/flying-withus/our-story/our-fleet/airbus-a350-900/", "title": "Singapore Airlines A350-900 fleet and variants" },
+      { "kind": "appearance", "url": "https://assets.singaporeair.com/is/image/singaporeairlines/masthead_airbus_A350-900-1?fmt=jpeg", "title": "Singapore Airlines aircraft photograph" },
+      { "kind": "rights", "url": "https://www.singaporeair.com/en_UK/us/flying-withus/our-story/our-heritage/", "title": "Singapore Airlines identity reference" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The navy and gold design depends on the Singapore Airlines bird emblem. No redistribution basis for that artwork was identified.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "cathay-pacific",
+    "nameZh": "国泰航空",
+    "nameEn": "Cathay Pacific",
+    "era": "2016–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#006564",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.cathaypacific.com/cx/en_US/flying-with-us/aircraft-and-fleet/airbus-a350/900.html", "title": "Cathay Pacific A350-900 fleet" },
+      { "kind": "appearance", "url": "https://www.cathaypacific.com/cx/en_US/about-us/about-our-airline/history.html", "title": "Cathay Pacific fleet and identity history" },
+      { "kind": "rights", "url": "https://www.cathaypacific.com/cx/en_US/legal-and-privacy/copyright.html", "title": "Cathay Pacific copyright notice" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The Brushwing artwork requires an applicable redistribution basis. The fleet page also features an 80th anniversary repaint, a separate design.",
+    "verificationStatus": "pending",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "qatar-airways",
+    "nameZh": "卡塔尔航空",
+    "nameEn": "Qatar Airways",
+    "era": "2014–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "qatar-standard",
+    "brandColor": "#5c0632",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.qatarairways.com/en-qa/fleet.html", "title": "Qatar Airways fleet" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:A7-ALG_Qatar_Airways_Airbus_A350-941_MSN-13.jpg", "title": "Qatar A350-941 standard scheme on A7-ALG" },
+      { "kind": "rights", "url": "https://www.qatarairways.com/en-qa/legal.html", "title": "Qatar Airways terms of use" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The photograph is a visual reference. Permission to redistribute the Oryx and Arabic brand artwork on a replacement texture remains unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "2018 Blue Crane design",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0a1d3d",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/airbus-a350-900.html", "title": "Lufthansa Group Airbus A350-900" },
+      { "kind": "appearance", "url": "https://www.lufthansa.com/us/en/359", "title": "Lufthansa A350-900 in the Blue Crane scheme" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:20241211_-_Airbus_A350-941_D-AIXV.jpg", "title": "D-AIXV photographed in the Blue Crane scheme, December 2024" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg", "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original mesh-specific paint layout and German flag bands. The actual crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

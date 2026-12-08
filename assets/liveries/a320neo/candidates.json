@@ -1,0 +1,150 @@
+[
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "2018–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#05164d",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.lufthansa.com/us/en/32n",
+        "title": "Lufthansa Fleet: Airbus A320neo"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:D-AIJE_(aircraft)",
+        "title": "D-AIJE airframe record: Airbus A320-271N"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:D-AIJE.jpg",
+        "title": "Alec Wilson, Lufthansa A320neo D-AIJE in March 2022"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+        "title": "2018 Lufthansa lettering and crane: public-domain geometry and text classification"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The wordmark record identifies public-domain text and geometry and reserves applicable trademark rights. The documented Lufthansa aircraft has Pratt & Whitney engines. The CFM LEAP-1A model needs a matching Lufthansa-operated airframe in this paint.",
+    "verificationStatus": "pending",
+    "verifiedAt": null
+  },
+  {
+    "airlineSlug": "easyjet",
+    "nameZh": "易捷航空",
+    "nameEn": "easyJet",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#ff6600",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.easyjet.com/en/help/boarding-and-flying/our-fleet",
+        "title": "easyJet Fleet: A320neo with CFM LEAP-1A and Sharklets"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:EasyJet_A320neo_(G-UZHU)_@_MAN,_July_2019.jpg",
+        "title": "Riik@mctr, G-UZHU at Manchester in July 2019"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-251N_G-UZHU_easyJet.jpg",
+        "title": "Alan Wilson, CFM A320-251N G-UZHU at Luton in April 2026"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:EasyJet_logo.svg",
+        "title": "Cooper Black text-only easyJet wordmark and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The original UV atlas uses independently drawn orange and white paint fields and the public-domain Cooper Black letter outlines from the cited logo record. easyJet retains its trademark rights. The mark identifies the airline for editorial purposes.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "indigo",
+    "nameZh": "靛蓝航空",
+    "nameEn": "IndiGo",
+    "era": "2021–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#13265e",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:VT-IID_(aircraft)",
+        "title": "VT-IID airframe record: A320-251N in IndiGo service from 2021"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:IndiGo,_VT-IID,_Airbus_A320-251N_(52016100111).jpg",
+        "title": "Anna Zvereva, CFM A320-251N VT-IID in March 2022"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:VT-IPG_-_Airbus_A320-251N_-_IndiGo_SIN_220325.jpg",
+        "title": "IndiGo A320-251N VT-IPG at Changi"
+      },
+      {
+        "kind": "rights",
+        "url": "https://en.wikipedia.org/wiki/File:IndiGo.svg",
+        "title": "IndiGo identity file and non-free use rationale"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The photographed CFM aircraft establishes the fleet scheme. Redistribution clearance for the IndiGo identity artwork, including the aircraft-tail device, is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "china-eastern",
+    "nameZh": "中国东方航空",
+    "nameEn": "China Eastern Airlines",
+    "era": "2018–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#c21e35",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:B-1033_(aircraft)",
+        "title": "B-1033 airframe record: China Eastern A320-251N since 2018"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:B-301Z@PEK_(20190520165602).jpg",
+        "title": "China Eastern A320-251N B-301Z in May 2019"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:CHINA_EASTERN_AIRLINES_A320-251N_B-300R_HND_RJTT_28-JUN-2023_(53442146585).jpg",
+        "title": "Steven Byles, CFM A320-251N B-300R at Haneda in June 2023"
+      },
+      {
+        "kind": "rights",
+        "url": "https://en.wikipedia.org/wiki/File:China_Eastern_Airlines_logo.svg",
+        "title": "China Eastern identity file and non-free use rationale"
+      }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The dated CFM A320-251N references establish the standard paint. Redistribution clearance for the red-and-blue swallow device is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

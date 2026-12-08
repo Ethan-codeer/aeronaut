@@ -18,6 +18,7 @@ const fake = vi.hoisted(() => ({
   display: vi.fn(),
   benchmark: vi.fn(),
   autoRotate: vi.fn(),
+  setLivery: vi.fn(async () => true),
   create: vi.fn(),
   fail: false,
 }));
@@ -49,8 +50,26 @@ vi.mock("../../data/digital-hangar.json", () => ({
     },
   })),
 }));
+vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
+  default: [
+    {
+      id: "747-8i-test-airline",
+      aircraftSlug: "747-8i",
+      airlineSlug: "test-airline",
+      nameZh: "测试航司",
+      category: "standard",
+      museumLiverySlug: "test-airline-story",
+      textures: {
+        balanced: { baseColor: "/test/2k.webp" },
+        ultra: { baseColor: "/test/4k.webp" },
+      },
+      preview: "/test/preview.webp",
+    },
+  ],
+}));
 afterEach(() => {
   cleanup();
+  window.history.replaceState(null, "", "/lab/3d-explorer");
   vi.clearAllMocks();
   fake.fail = false;
 });
@@ -230,6 +249,46 @@ describe("independent 3D explorer UI with simulated renderer", () => {
         url: "/models/digital-hangar/c919/balanced.glb",
       }),
     );
+  });
+  it("restores a shared livery and carries the selection to the other geometry tier", async () => {
+    readyMock();
+    window.history.replaceState(
+      null,
+      "",
+      "/lab/3d-explorer?aircraft=747-8i&quality=balanced&livery=test-airline",
+    );
+    render(<ThreeExplorer />);
+    await waitFor(() =>
+      expect(fake.setLivery).toHaveBeenCalledWith({
+        baseColor: "/test/2k.webp",
+      }),
+    );
+    expect(fake.create).toHaveBeenCalledTimes(1);
+    expect(
+      await screen.findByRole("link", { name: /探索涂装故事/ }),
+    ).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Default White" }));
+    await waitFor(() => expect(fake.setLivery).toHaveBeenLastCalledWith(null));
+    expect(fake.create).toHaveBeenCalledTimes(1);
+    fireEvent.click(screen.getByRole("button", { name: "测试航司" }));
+    await waitFor(() =>
+      expect(
+        screen
+          .getByRole("button", { name: "测试航司" })
+          .getAttribute("aria-pressed"),
+      ).toBe("true"),
+    );
+    fireEvent.change(screen.getByRole("combobox", { name: "画质" }), {
+      target: { value: "ultra" },
+    });
+    await waitFor(() =>
+      expect(fake.setLivery).toHaveBeenLastCalledWith({
+        baseColor: "/test/4k.webp",
+      }),
+    );
+    expect(fake.create).toHaveBeenCalledTimes(2);
+    expect(window.location.search).toContain("livery=test-airline");
+    expect(window.location.search).toContain("quality=ultra");
   });
   it("can cancel the module activation before mounting the renderer", async () => {
     readyMock();

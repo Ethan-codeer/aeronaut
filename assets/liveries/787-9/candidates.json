@@ -1,0 +1,83 @@
+[
+  {
+    "airlineSlug": "ana",
+    "nameZh": "全日空",
+    "nameEn": "All Nippon Airways",
+    "era": "2014–present on the 787-9",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#12317e",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.ana.co.jp/en/us/travel-information/seat-map/b787-9/", "title": "ANA's Boeing 787-9 fleet configurations" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_787-9_(JA890A)_at_Tokyo_Haneda_Airport.jpg", "title": "ANA 787-9 JA890A with standard Triton Blue stripes and ANA titles" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Logo.svg", "title": "ANA logo, Commons PD-textlogo and trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The paint uses original geometry for color bands, bar shapes, the Japanese flag and simple lettering. Commons identifies the ANA wordmark and bars as below the copyright threshold and subject to trademark restrictions. The atlas depicts the fleet scheme editorially on the shared 787-9 geometry with GEnx-1B nacelles.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "japan-airlines",
+    "nameZh": "日本航空",
+    "nameEn": "Japan Airlines",
+    "era": "2015–present on the 787-9",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "japan-airlines-tsurumaru",
+    "brandColor": "#c4142b",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.jal.co.jp/jp/en/aircraft/conf/789.html", "title": "JAL Boeing 787-9 aircraft and seats" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines,_Boeing_787-9_JA861J_NRT_(19455285040).jpg", "title": "Japan Airlines Boeing 787-9 JA861J in the revived Tsurumaru" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Japan_Airlines_Logo_(2011).svg", "title": "2011 JAL Tsurumaru mark identified as a non-free logo" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "JAL's red Tsurumaru illustration is a non-free logo. The photo's license covers the photograph, and redistribution of the crane in a standalone atlas remains unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "air-new-zealand",
+    "nameZh": "新西兰航空",
+    "nameEn": "Air New Zealand",
+    "era": "2014–present on the 787-9",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#16171b",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.airnewzealand.com/en-nz/about/fleet", "title": "Air New Zealand fleet" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/Category:Boeing_787-9_of_Air_New_Zealand", "title": "Air New Zealand 787-9 photography by registration" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_logo.svg", "title": "Air New Zealand wordmark and koru copyright and trademark note" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The simple wordmark entry does not cover the separate large fern composition on the airframe. Permission for that composition, exact standard black-and-white reference and the applicable engine fit need confirmation.",
+    "verificationStatus": "pending",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "etihad",
+    "nameZh": "阿提哈德航空",
+    "nameEn": "Etihad Airways",
+    "era": "2014–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#8c642d",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.etihad.com/en/plan/fly-with-etihad/our-fleet/boeing-787", "title": "Etihad Boeing 787 fleet profile" },
+      { "kind": "appearance", "url": "https://www.etihad.com/content/dam/eag/etihadairways/etihadcom/Global/products/fleet/etihad-787-ground.jpg", "title": "Etihad official side photograph in Facets of Abu Dhabi colors" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Etihad_Airways_Boeing_787-9_Dreamliner_-_A6-BLA_(ZRH)_(21493403821).jpg", "title": "Etihad 787-9 A6-BLA in the fleet-standard livery" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Etihad-airways-logo.svg", "title": "Etihad wordmark copyright and trademark note" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The wordmark's Commons entry does not cover the arrangement and gradient treatment of the Facets of Abu Dhabi artwork across the tail and lower fuselage. Redistribution rights for the full paint composition remain unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

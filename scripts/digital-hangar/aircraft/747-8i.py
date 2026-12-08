@@ -2,6 +2,16 @@
 
 from math import cos, pi, sin
 
+from windshield import windshields
+
+
+# Three individual panes on the starboard upper deck, from the centreline outward.
+WINDSHIELDS = (
+    ((4.42, 89), (4.59, 75), (4.95, 63), (5.37, 73), (4.98, 89)),
+    ((5.03, 62), (5.54, 52), (5.89, 65), (5.44, 72)),
+    ((5.63, 51), (6.23, 47), (6.28, 58), (5.97, 64)),
+)
+
 
 SPEC = {
     "name": "Boeing 747-8 Intercontinental",
@@ -111,7 +121,7 @@ SPEC = {
         (13.37, 72.09, 4.07, .050),
         (13.58, 72.37, 3.88, .047),
     ),
-    "engines": ((11.93, 27.25, -3.26, 5.24, 1.61), (21.18, 35.86, -2.11, 5.24, 1.61)),
+    "engines": ((11.93, 27.25, -3.26, 5.24, 1.61), (21.18, 35.66, -2.11, 5.24, 1.61)),
     "chevrons": 12,
     "fan_blades": 18,
     "windows": (
@@ -132,14 +142,15 @@ SPEC = {
     ),
     "cargo": ((13.76, -1.96, 2.79, 1.62), (50.67, -1.96, 2.79, 1.62),
               (54.28, -1.85, 1.17, .98)),
-    "cockpit": (4.75, 6.35, 3.31, .53, .27),
-    "windscreen_panels": ((0, .37, 1), (.40, .75, .94), (.79, 1, .76)),
+    "cockpit": False,
     "gear": ((0, 7.74, .50, 1, .89), (5.495, 34.33, .65, 2, .99), (1.915, 37.40, .65, 2, .99)),
 }
 
 
 def details(builder):
-    """The wing-body canoe blends the belly into the wing and body gear bays."""
+    """Add the upper-deck glazing and the wing-body landing gear fairing."""
+    windshields(builder, WINDSHIELDS)
+
     sections = (
         (20.8, .02, -2.91, .02), (22.15, 1.75, -2.77, .48),
         (24.28, 2.86, -2.46, .92), (27.26, 3.73, -2.24, 1.23),
