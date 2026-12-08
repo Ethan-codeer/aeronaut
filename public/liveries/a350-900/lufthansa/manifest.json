@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "lufthansa",
+  "nameZh": "汉莎航空",
+  "nameEn": "Lufthansa",
+  "era": "2018 Blue Crane design",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a350-900-lufthansa",
+  "brandColor": "#0a1d3d",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/airbus-a350-900.html",
+      "title": "Lufthansa Group Airbus A350-900"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://www.lufthansa.com/us/en/359",
+      "title": "Lufthansa A350-900 in the Blue Crane scheme"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:20241211_-_Airbus_A350-941_D-AIXV.jpg",
+      "title": "D-AIXV photographed in the Blue Crane scheme, December 2024"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+      "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original mesh-specific paint layout and German flag bands. The actual crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "a350-900-lufthansa",
+  "schemaVersion": 1,
+  "aircraftSlug": "a350-900",
+  "uvVersion": "a350-900-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a350-900/lufthansa/basecolor-2k.webp",
+      "sha256": "5a3f21aa074f18a3d69173ee48e12b765290832dc54ad9192bb0d113239de9c6",
+      "bytes": 26184,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a350-900/lufthansa/basecolor-4k.webp",
+      "sha256": "ce6b750018433170d731eeb3cea4b3893d01096d5c36f0a1d922eefd97f553d9",
+      "bytes": 61782,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a350-900/lufthansa/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 123348,
+      "sha256": "45122ee4ca0380834bab54053078d1312b1dbcd147c2b347c79b94aeea9d65a7"
+    },
+    "side": {
+      "path": "/liveries/a350-900/lufthansa/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18174,
+      "sha256": "4f53e7080f5cb12a5c28cf469f2e86aa7b1ecd2ee1ba7c8f8d2b80199e13c753"
+    },
+    "tail": {
+      "path": "/liveries/a350-900/lufthansa/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 24758,
+      "sha256": "083255d5283a45f13b88cdf5598ed99376fb77ac52617bfcd2b2d3d1735e2608"
+    }
+  },
+  "preview": "/liveries/a350-900/lufthansa/preview.webp"
+}
