@@ -2,6 +2,16 @@
 
 from math import atan2, cos, pi, sin
 
+from windshield import windshields
+
+
+# Two individual panes on the starboard side, from the centreline outward.
+WINDSHIELDS = (
+    ((1.46, 88), (1.55, 73), (1.97, 53), (2.52, 59), (2.20, 88)),
+    ((2.05, 52), (2.42, 42), (2.98, 34), (3.34, 34), (3.44, 42),
+     (3.17, 47), (2.61, 58)),
+)
+
 
 SPEC = {
     "name": "Boeing 787-9 Dreamliner",
@@ -114,14 +124,15 @@ SPEC = {
     "doors": ((6.30, .66, 1.06, 1.95), (18.36, .66, 1.06, 1.95),
               (35.43, .66, 1.06, 1.95), (49.66, .66, 1.06, 1.95)),
     "cargo": ((11.00, -1.47, 2.69, 1.70), (43.31, -1.47, 2.69, 1.70)),
-    "cockpit": (1.52, 3.19, .80, .54, .48),
-    "windscreen_panels": ((0, .46, 1), (.50, .77, .91), (.81, 1, .74)),
+    "cockpit": False,
     "gear": ((0, 5.41, .48, 1, .84), (4.90, 31.24, .69, 2, 1.22)),
 }
 
 
 def details(builder):
-    """Add the compact wing-body fairing and exposed turbine exhaust sections."""
+    """Add the glazing, compact wing-body fairing and turbine exhaust sections."""
+    windshields(builder, WINDSHIELDS)
+
     sections = (
         (18.95, .02, -2.72, .02), (20.18, 1.48, -2.59, .37),
         (22.48, 2.57, -2.27, .76), (25.51, 3.30, -2.18, .90),

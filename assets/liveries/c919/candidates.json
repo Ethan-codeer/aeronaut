@@ -1,0 +1,62 @@
+[
+  {
+    "airlineSlug": "china-eastern",
+    "nameZh": "中国东方航空",
+    "nameEn": "China Eastern Airlines",
+    "era": "2023–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "china-eastern-standard",
+    "brandColor": "#bd123d",
+    "sources": [
+      { "kind": "fleet", "url": "https://english.comac.cc/products/ca/", "title": "COMAC C919 program milestones and May 2023 commercial entry" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:20240107_Comac_C919_of_China_Eastern_Airlines_(B-919D)_at_SHA.jpg", "title": "Standard China Eastern C919 B-919D, Shanghai, January 2024" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:China_Eastern_Airlines_logo.svg", "title": "China Eastern mark copyright page, with US-specific public-domain assessment" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The source provides a US public-domain assessment and leaves source-country copyright unresolved. The release requires clearance for the revised swallow mark. The reference photograph is used for appearance only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "air-china",
+    "nameZh": "中国国际航空",
+    "nameEn": "Air China",
+    "era": "2024–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#154579",
+    "sources": [
+      { "kind": "fleet", "url": "https://english.comac.cc/products/ca/", "title": "COMAC timeline, Air China initial C919 delivery in August 2024" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:B-919X@PEK_(20240829112234).jpg", "title": "Air China C919 B-919X with double blue stripes and red phoenix" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Air_China_logo.svg", "title": "Air China phoenix logo, non-free-use designation" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The phoenix is marked non-free at the cited reference. Use of a drawn version as a redistributable paint atlas requires rights review.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "china-southern",
+    "nameZh": "中国南方航空",
+    "nameEn": "China Southern Airlines",
+    "era": "2024–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#1660a7",
+    "sources": [
+      { "kind": "fleet", "url": "https://english.comac.cc/products/ca/", "title": "COMAC timeline, China Southern initial C919 delivery in August 2024" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:20250731_COMAC_C919-100STD_of_China_Southern_Airlines_(B-919J)_taking-off_from_CGO_01.jpg", "title": "China Southern C919-100STD B-919J, July 2025" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:China_Southern_Airlines_logo.svg", "title": "China Southern kapok emblem, non-free-use designation" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The kapok emblem is marked non-free at the cited reference. A photo's license applies to the photo, while redistribution of the independently drawn emblem requires rights review.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

@@ -2,6 +2,8 @@
 
 from math import cos, pi, sin
 
+from windshield import windshields
+
 
 SPEC = {
     "name": "Embraer E195-E2",
@@ -133,25 +135,10 @@ SPEC = {
 
 def details(builder):
     """Add separate windscreen bezels and the E2's low wing carry-through fairing."""
-    across = 16 if builder.ultra else 10
-    height = 8
-    faces = builder.strips(across, height, False)
-    panes = ((.024, .574, 1.00), (.615, 1.0, .91))
-    for side, label in ((1, "Starboard"), (-1, "Port")):
-        for index, (left, right, depth) in enumerate(panes, 1):
-            for inset, offset, material in ((0, .014, "trim"), (.061, .030, "glass")):
-                vertices = []
-                for i in range(across):
-                    stripe = inset + (1 - 2 * inset) * i / (across - 1)
-                    s = left + (right - left) * stripe
-                    aft_taper = 1 - .72 * max(0, (s - .72) / .28)
-                    for j in range(height):
-                        t = (inset + (1 - 2 * inset) * j / (height - 1) - .5) * depth
-                        distance = 1.49 + 2.32 * s**1.62 + .95 * t * aft_taper
-                        angle = pi / 2 - 1.13 * s + (.26 * t + .10) * sin(pi * s / 2)
-                        vertices.append(builder.body_point(distance, angle if side > 0 else pi - angle, offset))
-                builder.mesh("Fuselage", f"{label} windscreen {index} {material}", vertices,
-                             faces if side > 0 else [face[::-1] for face in faces], [material])
+    windshields(builder, (
+        ((1.99, 88), (2.58, 62), (2.16, 40), (1.24, 88)),
+        ((2.72, 59), (3.28, 47), (3.72, 29), (3.39, 24), (2.29, 37)),
+    ))
 
     along = 44 if builder.ultra else 25
     around = 36 if builder.ultra else 22

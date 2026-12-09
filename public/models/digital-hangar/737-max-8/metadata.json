@@ -2,6 +2,7 @@
   "slug": "737-max-8",
   "name": "Boeing 737 MAX 8",
   "license": "CC0-1.0",
+  "uvVersion": "737-max-8-v1",
   "dimensions": {
     "length": 39.47,
     "span": 35.92,
@@ -10,9 +11,14 @@
   },
   "sources": [
     {
-      "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, sections 2.2.2 and 2.3.2",
+      "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, section 2.2.2",
       "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=26",
-      "verified": "737-8 overall length 39.47 m, fuselage length 39.12 m, span 35.92 m, width 3.76 m, fuselage depth 4.01 m, stabilizer span 14.35 m, engine location, clearances, gear placement, and 2.92 m upper-to-lower winglet tip height."
+      "verified": "737-8 overall length 39.47 m, fuselage length 39.12 m, span 35.92 m, fuselage depth 4.01 m, and each inlet 13.00 m aft of the nose and 4.82 m off centreline."
+    },
+    {
+      "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, section 2.3.2",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=30",
+      "verified": "Airport planning lists 0.43–0.56 m nominal 737-8 engine clearance with loading, tire pressure and parked attitude variations."
     },
     {
       "title": "Boeing 737 MAX technical specifications",
@@ -27,21 +33,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 2.4,
-      "triangles": 181480,
-      "bytes": 1364056,
-      "sha256": "eebaa8d1779c87802040832b0ca0a4bff9b1724715774e4b9425750f9b33e3b1",
-      "primitives": 28,
-      "materials": 13,
+      "modelingAndExportSeconds": 5.64,
+      "triangles": 181336,
+      "bytes": 1930516,
+      "sha256": "af2a110a887c6fa5ddd84455aced7d51c48149b9966a695cf48446cdde67225f",
+      "primitives": 30,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.96,
-      "triangles": 78776,
-      "bytes": 657176,
-      "sha256": "8d6a93a2bf47e06c7e585784a788130cb7e66eb191385e54e5230ef584ea83f7",
-      "primitives": 28,
-      "materials": 13,
+      "modelingAndExportSeconds": 1.93,
+      "triangles": 78440,
+      "bytes": 870868,
+      "sha256": "69d3a35b3d6e55639cabe6cc5f0b8ffa33cdb14c53915339ca056ef18f0a8d6a",
+      "primitives": 30,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -60,7 +66,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

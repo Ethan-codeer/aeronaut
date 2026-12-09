@@ -1,0 +1,65 @@
+[
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "2018–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "lufthansa-2018",
+    "brandColor": "#071839",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/boeing-747-8.html", "title": "Lufthansa Group Boeing 747-8 fleet profile" },
+      { "kind": "appearance", "url": "https://www.lufthansagroup.com/media/images/unternehmen/flotte/lufthansa/202304_LH_B748_YC_l-ws.png", "title": "Lufthansa Group's standard-design Boeing 747-8I D-ABYC side view" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:D-ABYA_EDDS_2018-02-08.jpg", "title": "Lufthansa's D-ABYA Boeing 747-8I photographed on 8 February 2018" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg", "title": "Lufthansa 2018 logo, Commons PD-textlogo and trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The typography, crane and solid-color split are independently constructed vectors. Commons documents the 2018 crane and wordmark as below the copyright originality threshold and flags the underlying mark as a trademark. The atlas depicts the aircraft editorially. No reference image or logo file was incorporated.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "air-china",
+    "nameZh": "中国国际航空",
+    "nameEn": "Air China",
+    "era": "2014–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "airchina-phoenix",
+    "brandColor": "#ba1527",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.aircraftinteriorsinternational.com/features/air-china-b747-8i-2.html", "title": "Air China's 747-8 Intercontinental passenger configuration" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Air_China_Boeing_747-89L_on_finals_into_Beijing.jpg", "title": "Air China Boeing 747-89L in the standard phoenix design" },
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Air_China_logo.svg", "title": "Air China logo marked non-free" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The stylized phoenix is a non-free emblem. The aircraft photograph establishes placement and paint colors, while permission to redistribute an independently recreated phoenix is unresolved.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "korean-air",
+    "nameZh": "大韩航空",
+    "nameEn": "Korean Air",
+    "era": "2026–present on the 747-8I",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#002c63",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/fleet", "title": "Korean Air fleet" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Korean_Air_Boeing_747-8_Approaching_LAX_(2_of_2)_(55432063341)_-_cropped.jpg", "title": "Korean Air 747-8I HL7638 photographed with the current identity on 14 March 2026" },
+      { "kind": "appearance", "url": "https://www.flightglobal.com/airlines/korean-air-unveils-new-branding-with-first-logo-change-in-over-40-years/162161.article", "title": "FlightGlobal's report on Korean Air's 2025 identity launch" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/South_Korea#Threshold_of_originality", "title": "South Korean originality threshold for simple shapes, traditional patterns and typography" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:KoreanAir_logo.svg", "title": "Historical Korean Air taegeuk mark, Commons PD-textlogo and trademark precedent" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The atlas uses independent vectors for solid-color fields, plain lettering and an original one-color interpretation of the traditional taegeuk with a circle and S-shaped divider. The historical logo source documents the originality and trademark treatment of the traditional components. The current paint is shown editorially and its marks remain trademarks.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]

@@ -2,6 +2,7 @@
   "slug": "c919",
   "name": "COMAC C919",
   "license": "CC0-1.0",
+  "uvVersion": "c919-v1",
   "dimensions": {
     "length": 38.9,
     "span": 35.8,
@@ -39,25 +40,25 @@
     "Rounded low radome, four-pane windscreen and broad cabin barrel follow the manufacturer side profile and exact-variant photographs.",
     "The aft belly upsweep, swept dorsal fin, and raised tips distinguish the C919 in side and quarter views.",
     "The illustrated baseline is a neutral exterior with the production twin LEAP-1C installation and two overwing exits per side.",
-    "Cross-sections, airfoil thickness, engine and gear station coordinates, and fittings are reconstructed from public references."
+    "Nacelle fore-aft position and vertical profile are scaled from COMAC's production side illustration. Lateral engine placement and gear stations remain reconstructions."
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 2.19,
-      "triangles": 181070,
-      "bytes": 1350992,
-      "sha256": "dd780b274612848d6ba699e60ae38c6f23a901e24abd860eb8413372fe5da985",
-      "primitives": 30,
-      "materials": 13,
+      "modelingAndExportSeconds": 5.04,
+      "triangles": 179230,
+      "bytes": 1862356,
+      "sha256": "d8e9e561720fcc3fff7e4693acf3308a23d01143c3fc05725d5153f86cbf2e6d",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.8,
-      "triangles": 77070,
-      "bytes": 641632,
-      "sha256": "e89c2126b6214a225eb74b2438441d21504aaddf3c90b24dc0ae157fc1a362f9",
-      "primitives": 30,
-      "materials": 13,
+      "modelingAndExportSeconds": 1.72,
+      "triangles": 75962,
+      "bytes": 824712,
+      "sha256": "07d769cd4f2c43554fa7e9a2bb2e68318505819473d702b742edef3b3efb40ea",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -76,7 +77,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

@@ -1,3 +1,4 @@
+import { aircraftLiveries } from "@/data/aircraft-liveries";
 import { describe, it, expect } from "vitest";
 import { existsSync } from "node:fs";
 import { terms, getTerm, filterTerms } from "../data/dictionary";
@@ -145,6 +146,16 @@ describe("V1.2 linked educational data", () => {
         if (l.media.source.startsWith("/"))
           expect(existsSync(`public${l.media.source}`)).toBe(true);
         else expect(l.media.source).toMatch(/^https:/);
+      } else if (l.mediaStatus === "3D 模型渲染") {
+        const asset = aircraftLiveries.find(
+          (entry) => entry.museumLiverySlug === l.slug,
+        );
+        expect(asset).toBeDefined();
+        expect(asset?.aircraftSlug).toBe(
+          l.aircraftSlug === "747-8" ? "747-8i" : l.aircraftSlug,
+        );
+        expect(asset?.rightsStatus).toBe("cleared");
+        expect(existsSync(`public${asset?.preview}`)).toBe(true);
       } else expect(l.mediaStatus).toBe("download-rate-limited");
     }
   });

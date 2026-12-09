@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "easyjet",
+  "nameZh": "易捷航空",
+  "nameEn": "easyJet",
+  "era": "2017–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a320neo-easyjet",
+  "brandColor": "#ff6600",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.easyjet.com/en/help/boarding-and-flying/our-fleet",
+      "title": "easyJet Fleet: A320neo with CFM LEAP-1A and Sharklets"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:EasyJet_A320neo_(G-UZHU)_@_MAN,_July_2019.jpg",
+      "title": "Riik@mctr, G-UZHU at Manchester in July 2019"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-251N_G-UZHU_easyJet.jpg",
+      "title": "Alan Wilson, CFM A320-251N G-UZHU at Luton in April 2026"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:EasyJet_logo.svg",
+      "title": "Cooper Black text-only easyJet wordmark and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The original UV atlas uses independently drawn orange and white paint fields and the public-domain Cooper Black letter outlines from the cited logo record. easyJet retains its trademark rights. The mark identifies the airline for editorial purposes.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "a320neo-easyjet",
+  "schemaVersion": 1,
+  "aircraftSlug": "a320neo",
+  "uvVersion": "a320neo-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a320neo/easyjet/basecolor-2k.webp",
+      "sha256": "249302b2db21b27c0aa7c7207dc3abfb6cb1ea9665477e95e35d12c4c6fdae34",
+      "bytes": 48642,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a320neo/easyjet/basecolor-4k.webp",
+      "sha256": "d7558d91e444ec3565cf99fc339febe1cb158229550a5bc68e6e0dfc79e656c0",
+      "bytes": 109618,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a320neo/easyjet/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 126812,
+      "sha256": "bafdd80ad0ab05089e3545d5a5cf2acc77b0e8fbe891c67082f62995d6fdbc6c"
+    },
+    "side": {
+      "path": "/liveries/a320neo/easyjet/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 24830,
+      "sha256": "407fc66194a5eede6cf9640a83892f851f0401385eb5ea34bfedd3fe322845e5"
+    },
+    "tail": {
+      "path": "/liveries/a320neo/easyjet/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 43394,
+      "sha256": "6b0620543386350e2af98821cdfc0a49551a567efb86e427da98640dbe79833e"
+    }
+  },
+  "preview": "/liveries/a320neo/easyjet/preview.webp"
+}

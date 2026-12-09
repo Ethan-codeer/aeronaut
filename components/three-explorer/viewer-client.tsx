@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   hangarPath,
   hangarViews,
@@ -19,23 +19,30 @@ import {
   type ViewName,
 } from "@/lib/three-explorer/policy";
 import styles from "./explorer.module.css";
+import { liveriesForAircraft } from "@/data/aircraft-liveries";
+import { LiverySelector, type ConceptLivery } from "./livery-selector";
+
+const noConcepts: ConceptLivery[] = [];
+
 export function ViewerClient({
   onClose,
   startedAt,
   asset,
   onPart,
   part,
-  liveries,
+  liveries = noConcepts,
+  initialQuality = "balanced",
+  initialLivery = "",
+  onSelection,
 }: {
   onClose: () => void;
   asset: HangarAsset;
   onPart?: (part: string | null) => void;
   part?: string | null;
-  liveries?: {
-    id: string;
-    name: string;
-    colors: { paint: string; accent: string };
-  }[];
+  liveries?: ConceptLivery[];
+  initialQuality?: ModelQuality;
+  initialLivery?: string;
+  onSelection?: (quality: ModelQuality, livery: string) => void;
   startedAt: number;
 }) {
   const container = useRef<HTMLDivElement>(null),
@@ -46,13 +53,54 @@ export function ViewerClient({
     [metrics, setMetrics] = useState<ViewerMetrics | null>(null),
     [error, setError] = useState(""),
     [view, setView] = useState<ViewName>("overview"),
-    [quality, setQuality] = useState<ModelQuality>("balanced"),
+    [quality, setQuality] = useState<ModelQuality>(initialQuality),
     [mode, setMode] = useState<DisplayMode>("studio"),
-    [palette, setPalette] = useState(""),
+    [activeLivery, setActiveLivery] = useState(""),
+    [loadingLivery, setLoadingLivery] = useState<string | null>(null),
+    [liveryError, setLiveryError] = useState(""),
     [attempt, setAttempt] = useState(0),
     [autoRotate, setAutoRotate] = useState(false);
   const variant = asset.variants[quality];
   const url = hangarPath(asset, `${quality}.glb`);
+  const requestedLivery = useRef(initialLivery);
+  const liveryRequest = useRef(0);
+  const realLiveries = useMemo(
+    () => liveriesForAircraft(asset.slug),
+    [asset.slug],
+  );
+  const chooseLivery = useCallback(
+    async (id: string) => {
+      const renderer = handle.current;
+      if (!renderer) return;
+      const attempt = ++liveryRequest.current;
+      requestedLivery.current = id;
+      setLoadingLivery(id || null);
+      setLiveryError("");
+      const real = realLiveries.find((entry) => entry.airlineSlug === id);
+      const concept = liveries.find((entry) => entry.id === id);
+      try {
+        const applied = concept
+          ? renderer.setPalette({
+              AeronautPaint: concept.colors.paint,
+              AeronautAccent: concept.colors.accent,
+            })
+          : await renderer.setLivery(real?.textures[quality] ?? null);
+        if (attempt !== liveryRequest.current || handle.current !== renderer)
+          return;
+        if (!applied) throw Error("涂装切换失败");
+        setActiveLivery(id);
+        onSelection?.(quality, real ? id : "");
+      } catch {
+        if (attempt === liveryRequest.current && handle.current === renderer)
+          setLiveryError("未能载入这套涂装，当前外观仍可使用。");
+      } finally {
+        if (attempt === liveryRequest.current && handle.current === renderer)
+          setLoadingLivery(null);
+      }
+    },
+    [liveries, onSelection, quality, realLiveries],
+  );
+
   useEffect(() => {
     const stage = container.current;
     const target = canvas.current;
@@ -100,6 +148,7 @@ export function ViewerClient({
           return;
         }
         handle.current = value;
+        if (requestedLivery.current) void chooseLivery(requestedLivery.current);
       })
       .catch((reason) => {
         if (!closed && !controller.signal.aborted)
@@ -115,7 +164,7 @@ export function ViewerClient({
       handle.current?.dispose();
       handle.current = null;
     };
-  }, [startedAt, variant, url, quality, attempt, onPart]);
+  }, [startedAt, variant, url, quality, attempt, onPart, chooseLivery]);
   function changeQuality(value: ModelQuality) {
     setMetrics(null);
     setProgress(0);
@@ -124,7 +173,20 @@ export function ViewerClient({
     setView("overview");
     setAutoRotate(false);
     setMode("studio");
-    setPalette("");
+    liveryRequest.current++;
+    if (!error && loadingLivery === null)
+      requestedLivery.current = activeLivery;
+    setActiveLivery("");
+    setLoadingLivery(null);
+    setLiveryError("");
+    onSelection?.(
+      value,
+      realLiveries.some(
+        (entry) => entry.airlineSlug === requestedLivery.current,
+      )
+        ? requestedLivery.current
+        : "",
+    );
     onPart?.(null);
     setQuality(value);
     setAttempt((n) => n + 1);
@@ -301,40 +363,19 @@ export function ViewerClient({
             >
               {autoRotate ? "停止自动旋转" : "自动旋转"}
             </button>
-            {liveries && liveries.length > 0 && (
-              <label>
-                概念配色
-                <select
-                  value={palette}
-                  disabled={!ready || mode !== "studio"}
-                  onChange={(e) => {
-                    const livery = liveries.find(
-                      (entry) => entry.id === e.target.value,
-                    );
-                    const colors = livery?.colors ?? {
-                      paint: "#ebeff3",
-                      accent: "#4e6c81",
-                    };
-                    if (
-                      handle.current?.setPalette({
-                        AeronautPaint: colors.paint,
-                        AeronautAccent: colors.accent,
-                      })
-                    )
-                      setPalette(e.target.value);
-                  }}
-                >
-                  <option value="">中性展示涂装</option>
-                  {liveries.map((entry) => (
-                    <option key={entry.id} value={entry.id}>
-                      {entry.name}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
             <button onClick={onClose}>退出3D并释放资源</button>
           </div>
+          {ready && (
+            <LiverySelector
+              real={realLiveries}
+              concepts={liveries}
+              active={activeLivery}
+              loading={loadingLivery}
+              error={liveryError}
+              onSelect={(id) => void chooseLivery(id)}
+              onRetry={() => void chooseLivery(requestedLivery.current)}
+            />
+          )}
           <p className={styles.hint}>
             单指拖动旋转，双指捏合缩放或平移，鼠标右键拖动平移。画布外可滚动页面。键盘方向键、＋/−、Home也可操作。默认不自动旋转。
           </p>
@@ -399,6 +440,12 @@ export function ViewerClient({
                   <span>RGBA纹理含Mip估算</span>
                   <b>{formatMiB(metrics.textureBytes)} MiB</b>
                 </div>
+                {metrics.liveryLoadMs !== undefined && (
+                  <div>
+                    <span>涂装载入</span>
+                    <b>{metrics.liveryLoadMs.toFixed(0)} ms</b>
+                  </div>
+                )}
                 <div>
                   <span>几何缓冲估算</span>
                   <b>{formatMiB(metrics.geometryBytes)} MiB</b>

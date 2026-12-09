@@ -22,7 +22,7 @@ await Promise.all([mkdir(web, { recursive: true }), mkdir(master, { recursive: t
 
 for (const tier of ['ultra', 'balanced']) {
   const document = await io.read(join(input, `${tier}.raw.glb`));
-  await document.transform(dedup(), weld(), prune(), meshopt({
+  await document.transform(dedup({ keepUniqueNames: true }), weld(), prune({ keepAttributes: true }), meshopt({
     encoder: MeshoptEncoder,
     level: 'medium',
     quantizePosition: 16,
@@ -48,6 +48,9 @@ for (const tier of ['ultra', 'balanced']) {
 
 metadata.coordinates = { units: 'metres', up: '+Y', forward: '-Z' };
 await copyFile(join(input, `${slug}.blend`), join(master, `${slug}.blend`));
+const templates = resolve('assets/liveries', slug);
+await mkdir(templates, { recursive: true });
+await copyFile(join(input, 'uv-template.svg'), join(templates, 'uv-template.svg'));
 if (mode !== '--geometry-only') {
   for (const render of metadata.renders) {
     await copyFile(join(input, render), join(web, render));

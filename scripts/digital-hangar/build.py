@@ -13,6 +13,7 @@ import bpy
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from geometry import Aircraft
+from paint_uv import apply_paint_uv, write_template
 
 
 def reset():
@@ -20,20 +21,16 @@ def reset():
     bpy.context.scene.unit_settings.system = "METRIC"
 
 
-def studio(aircraft, destination, render, size):
+def studio_rig(spec, size):
     scene = bpy.context.scene
-    span = aircraft.spec["span"]
-    max_extent = max(span, aircraft.length)
-    model = [obj for collection in aircraft.parts.values() for obj in collection.objects]
-    corners = [obj.matrix_world @ Vector(v) for obj in model for v in obj.bound_box]
-    center = Vector((0,0,(aircraft.ground+aircraft.spec["fin"][-1][0])*.5))
-    if not render:
-        return
+    max_extent = max(spec["span"], spec["length"])
+    ground = spec["fin"][-1][0] - spec["height"]
+    center = Vector((0, 0, ground + spec["height"] * .5))
     scene.world = bpy.data.worlds.new("Hangar ambient")
     scene.world.use_nodes = True
     scene.world.node_tree.nodes.get("Background").inputs[0].default_value = (.30,.38,.51,1)
     scene.world.node_tree.nodes.get("Background").inputs[1].default_value = .38
-    bpy.ops.mesh.primitive_plane_add(size=max_extent*120, location=(0,0,aircraft.ground-.04))
+    bpy.ops.mesh.primitive_plane_add(size=max_extent*120, location=(0,0,ground-.04))
     floor = bpy.context.object
     floor.name = "Studio cyclorama"
     surface = bpy.data.materials.new("Blue-grey studio floor")
@@ -79,27 +76,47 @@ def studio(aircraft, destination, render, size):
     scene.view_settings.look = "AgX - Medium High Contrast"
     scene.view_settings.exposure = .57
 
-    views = [
-        ("front-quarter",(-.84,.84,.37)), ("side",(-1,0,0)), ("front",(0,1,0)),
-        ("top",(0,0,1)), ("rear-quarter",(-.84,-.84,.37)),
-    ]
-    for name, direction in views:
-        floor.hide_render = name in {"side", "front", "top"}
-        direction = Vector(direction).normalized()
-        rotation = (-direction).to_track_quat("-Z","Y")
-        if name == "top":
-            # Orient the nose toward the top of the image.
-            from mathutils import Quaternion
-            rotation = Quaternion((1,0,0),0)
-        axes = [rotation@Vector(v) for v in ((1,0,0),(0,1,0))]
+    return scene, camera, floor, max_extent
+
+
+STUDIO_VIEWS = {
+    "front-quarter": (-.84,.84,.37),
+    "side": (-1,0,0),
+    "front": (0,1,0),
+    "top": (0,0,1),
+    "rear-quarter": (-.84,-.84,.37),
+}
+
+
+def render_frame(rig, name, direction, output, corners=None, focus=None, width=None):
+    scene, camera, floor, extent = rig
+    floor.hide_render = name != "front-quarter" and name != "rear-quarter"
+    direction = Vector(direction).normalized()
+    rotation = (-direction).to_track_quat("-Z","Y")
+    if name == "top":
+        from mathutils import Quaternion
+        rotation = Quaternion((1,0,0),0)
+    if focus is None:
+        axes = [rotation @ Vector(v) for v in ((1,0,0),(0,1,0))]
         projections = [[p.dot(axis) for p in corners] for axis in axes]
         cx, cy = [(min(p)+max(p))/2 for p in projections]
         w, h = [max(p)-min(p) for p in projections]
-        camera.location = direction*max_extent*2 + axes[0]*cx + axes[1]*cy
-        camera.rotation_euler = rotation.to_euler()
-        camera.data.ortho_scale = max(w,h*1.6)*1.16
-        scene.render.filepath = str(destination/f"{name}.webp")
-        bpy.ops.render.render(write_still=True)
+        focus = axes[0]*cx + axes[1]*cy
+        width = max(w,h*1.6)*1.16
+    camera.location = direction*extent*2 + Vector(focus)
+    camera.rotation_euler = rotation.to_euler()
+    camera.data.ortho_scale = width
+    scene.render.filepath = str(output)
+    bpy.ops.render.render(write_still=True)
+
+
+def studio(aircraft, destination, size, views=STUDIO_VIEWS):
+    model = [obj for collection in aircraft.parts.values() for obj in collection.objects]
+    corners = [obj.matrix_world @ Vector(v) for obj in model for v in obj.bound_box]
+    rig = studio_rig(aircraft.spec, size)
+    for name, direction in views.items():
+        render_frame(rig, name, direction, destination/f"{name}.webp", corners=corners)
+    scene = rig[0]
     (destination/"render-settings.json").write_text(json.dumps(dict(
         engine=scene.render.engine, device="CPU", samples=scene.cycles.samples,
         width=scene.render.resolution_x,height=scene.render.resolution_y
@@ -120,6 +137,7 @@ def main():
     parser.add_argument("--render-size",type=int,default=1200)
     parser.add_argument("--skip-renders", action="store_true")
     parser.add_argument("--only-renders", action="store_true")
+    parser.add_argument("--template-only", action="store_true")
     args = parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     destination = args.work.resolve()/args.slug
     destination.mkdir(parents=True, exist_ok=True)
@@ -134,6 +152,11 @@ def main():
         if hasattr(module,"details"):
             module.details(aircraft)
         bpy.context.view_layer.update()
+        apply_paint_uv(aircraft)
+        if tier == "ultra" and not args.only_renders:
+            write_template(aircraft, destination/"uv-template.svg")
+        if args.template_only:
+            return
         if tier == "ultra" and not args.only_renders:
             bpy.context.scene["aircraft"] = spec["name"]
             bpy.context.scene["license"] = "CC0-1.0"
@@ -143,13 +166,14 @@ def main():
             aircraft.web_meshes()
             bpy.ops.object.select_all(action="SELECT")
             bpy.ops.export_scene.gltf(filepath=str(destination/f"{tier}.raw.glb"),
-                                      export_format="GLB", export_yup=True, export_texcoords=False,
+                                      export_format="GLB", export_yup=True, export_texcoords=True,
                                       export_materials="EXPORT", use_selection=True)
             statistics[tier] = {"modelingAndExportSeconds":round(time.monotonic()-start,2)}
         if tier == "ultra" and not args.skip_renders:
-            studio(aircraft,destination,True,args.render_size)
+            studio(aircraft,destination,args.render_size)
     if not args.only_renders:
         metadata = dict(slug=args.slug,name=spec["name"], license="CC0-1.0",
+                        uvVersion=f"{args.slug}-v1",
                         dimensions={k:spec[k] for k in ("length","span","height","diameter")},
                         sources=spec["sources"], notes=spec["notes"], variants=statistics,
                         renders=["front-quarter.webp","side.webp","front.webp","top.webp","rear-quarter.webp"])

@@ -104,7 +104,8 @@ SPEC = {
         (11.19, 63.13, 3.50, .060),
         (11.39, 63.60, 3.20, .048),
     ),
-    "engines": ((10.50, 22.00, -2.93, 7.96, 1.93),),
+    # The lip extends 0.016 engine lengths ahead of the mesh station.
+    "engines": ((10.50, 22.10, -2.90, 7.96, 1.93),),
     "fan_blades": 22,
     "windows": (
         (8.37, 16.92, .58, .70),
@@ -123,42 +124,34 @@ SPEC = {
         (44.9, -1.63, 2.63, 1.51),
         (50.12, -1.35, 1.31, .87),
     ),
-    "windscreen_panels": (),
+    "cockpit": False,
     "gear": ((0, 4.63, .525, 1, .748), (5.30, 33.295, .700, 2, 1.735)),
     "gear_axle_spacing": (0, 2.04),
 }
 
 
 def details(builder):
-    """Build the windscreen surround and three flap-track fairings on each side."""
+    """Build the six flight-deck panes and nacelle-independent wing fairings."""
     from geometry import interpolate, stations
+    from windshield import windshields
+
+    # Distance aft of the nose and elliptical shell angle. Each pane follows
+    # its own plan-view outline. The rounded exterior surround is paint.
+    windshields(builder, (
+        ((1.90, 87), (2.28, 87), (2.48, 76), (2.66, 64),
+         (2.45, 54), (2.34, 56), (2.05, 69)),
+        ((2.60, 49), (2.86, 59), (3.04, 54), (3.10, 48),
+         (3.10, 36), (2.94, 36), (2.71, 42)),
+        ((3.24, 47), (3.44, 45), (3.59, 38), (3.65, 32),
+         (3.58, 30), (3.40, 34), (3.24, 38)),
+    ), surround=(
+        (1.73, 90), (2.51, 90), (2.76, 74), (3.12, 65), (3.46, 56),
+        (3.70, 46), (3.94, 34), (3.97, 28), (3.86, 23), (3.60, 22),
+        (3.26, 26), (2.95, 29), (2.63, 33), (2.31, 41), (2.13, 52),
+        (1.94, 65), (1.75, 79),
+    ))
 
     for side, label in [(-1, "Port"), (1, "Starboard")]:
-        def panel(title, start, end, lower, upper, offset, material):
-            length_samples = 32 if builder.ultra else 18
-            height_samples = 7
-            vertices = []
-            for i in range(length_samples):
-                s = start + (end - start) * i / (length_samples - 1)
-                terminal = max(0, (s - .72) / .28)
-                for j in range(height_samples):
-                    t = lower + (upper - lower) * j / (height_samples - 1)
-                    sweep = .34 * (.44 + .56 * s) * (t - .5)
-                    d = 2.25 + 2.43 * s**1.48 + sweep
-                    a = pi / 2 - 1.07 * s + .14 * sin(pi * s) * (t - .5)
-                    d += .60 * (t - .5) * (1 - .78 * terminal)
-                    angle = a + .22 * (t - .5) * sin(pi * .5 * s) * (1 - .72 * terminal)
-                    vertices.append(builder.body_point(d, angle if side > 0 else pi - angle, offset))
-            faces = builder.strips(length_samples, height_samples, False)
-            builder.mesh(
-                "Fuselage", f"{label} {title}", vertices,
-                [face[::-1] for face in faces] if side < 0 else faces, [material],
-            )
-
-        panel("painted windscreen surround", .0, 1.0, .0, 1.0, .025, "dark")
-        for index, (start, end) in enumerate(((.023, .355), (.392, .661), (.700, .920)), 1):
-            panel(f"windscreen pane {index}", start, end, .16, .84, .044, "glass")
-
         for index, (x, start, length, z, radius) in enumerate((
             (7.86, 32.18, 4.86, -1.48, .35),
             (12.75, 33.04, 4.92, -.98, .31),

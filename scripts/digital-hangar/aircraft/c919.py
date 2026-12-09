@@ -2,6 +2,8 @@
 
 from math import cos, pi, sin
 
+from windshield import windshields
+
 
 SPEC = {
     "name": "COMAC C919",
@@ -40,7 +42,7 @@ SPEC = {
         "Rounded low radome, four-pane windscreen and broad cabin barrel follow the manufacturer side profile and exact-variant photographs.",
         "The aft belly upsweep, swept dorsal fin, and raised tips distinguish the C919 in side and quarter views.",
         "The illustrated baseline is a neutral exterior with the production twin LEAP-1C installation and two overwing exits per side.",
-        "Cross-sections, airfoil thickness, engine and gear station coordinates, and fittings are reconstructed from public references.",
+        "Nacelle fore-aft position and vertical profile are scaled from COMAC's production side illustration. Lateral engine placement and gear stations remain reconstructions.",
     ],
     # Distance from nose, half-width, crown, keel, height of maximum width.
     "body": (
@@ -116,7 +118,7 @@ SPEC = {
         (7.82, 36.45, 1.63, .055),
         (7.94, 36.76, 1.24, .041),
     ),
-    "engines": ((5.43, 12.18, -1.99, 4.99, 1.23),),
+    "engines": ((5.43, 12.08, -1.90, 5.28, 1.17),),
     "fan_blades": 18,
     "flap_track_fairings": (
         (6.36, 18.68, -1.12, 2.58, .53, .48),
@@ -141,28 +143,12 @@ SPEC = {
 
 
 def details(builder):
-    """Fit the C919's painted flight-deck surround directly to its rounded nose."""
-    length_samples = 30 if builder.ultra else 18
-    height_samples = 8
-    faces = builder.strips(length_samples, height_samples, False)
+    """Fit four separately framed panes to the C919's rounded nose."""
+    windshields(builder, (
+        ((1.77, 88), (2.10, 57), (1.60, 37), (.97, 88)),
+        ((2.22, 54), (2.83, 44), (3.10, 19), (2.61, 17), (1.75, 35)),
+    ))
     for side, label in ((1, "Starboard"), (-1, "Port")):
-        for name, start, stop, lower, upper, offset, material in (
-            ("windscreen surround", 0, 1, 0, 1, .017, "dark"),
-            ("forward windscreen", .023, .593, .11, .87, .033, "glass"),
-            ("side windscreen", .623, .955, .14, .83, .033, "glass"),
-        ):
-            vertices = []
-            for i in range(length_samples):
-                s = start + (stop - start) * i / (length_samples - 1)
-                aft_taper = 1 - .56 * max(0, (s - .80) / .20)
-                for j in range(height_samples):
-                    t = lower + (upper - lower) * j / (height_samples - 1) - .5
-                    distance = 1.31 + 1.91 * s**1.93 + .72 * t * aft_taper
-                    angle = pi / 2 - 1.04 * s + .24 * t * sin(pi * s / 2) * aft_taper
-                    vertices.append(builder.body_point(distance, angle if side > 0 else pi - angle, offset))
-            builder.mesh("Fuselage", f"{label} {name}", vertices,
-                         faces if side > 0 else [face[::-1] for face in faces], [material])
-
         for index, (distance, _, width, _) in enumerate(SPEC["doors"], 1):
             vertices = builder.capsule_loop(distance - width * .16, .49, .16, .24,
                                             .054, 7 if builder.ultra else 4, side, .026)

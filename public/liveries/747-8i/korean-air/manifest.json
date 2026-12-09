@@ -1,0 +1,93 @@
+{
+  "airlineSlug": "korean-air",
+  "nameZh": "大韩航空",
+  "nameEn": "Korean Air",
+  "era": "2026–present on the 747-8I",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-747-8i-korean-air",
+  "brandColor": "#002c63",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/fleet",
+      "title": "Korean Air fleet"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Korean_Air_Boeing_747-8_Approaching_LAX_(2_of_2)_(55432063341)_-_cropped.jpg",
+      "title": "Korean Air 747-8I HL7638 photographed with the current identity on 14 March 2026"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://www.flightglobal.com/airlines/korean-air-unveils-new-branding-with-first-logo-change-in-over-40-years/162161.article",
+      "title": "FlightGlobal's report on Korean Air's 2025 identity launch"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/South_Korea#Threshold_of_originality",
+      "title": "South Korean originality threshold for simple shapes, traditional patterns and typography"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:KoreanAir_logo.svg",
+      "title": "Historical Korean Air taegeuk mark, Commons PD-textlogo and trademark precedent"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The atlas uses independent vectors for solid-color fields, plain lettering and an original one-color interpretation of the traditional taegeuk with a circle and S-shaped divider. The historical logo source documents the originality and trademark treatment of the traditional components. The current paint is shown editorially and its marks remain trademarks.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "747-8i-korean-air",
+  "schemaVersion": 1,
+  "aircraftSlug": "747-8i",
+  "uvVersion": "747-8i-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/747-8i/korean-air/basecolor-2k.webp",
+      "sha256": "ce76cc71dea77bb80ffc50c8a14393a4bc761a73a3691d04d2f9b4abae4be8d1",
+      "bytes": 25626,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/747-8i/korean-air/basecolor-4k.webp",
+      "sha256": "ea42ad72234e291408fd3aedf8bc1514adf6f441481836f2e06e830db2305f62",
+      "bytes": 58874,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/747-8i/korean-air/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 124594,
+      "sha256": "c178d267db015bf5e13f8b5d095047b76e8ea9c37000ef44bea47444cde41c39"
+    },
+    "side": {
+      "path": "/liveries/747-8i/korean-air/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 22742,
+      "sha256": "371eb814483c55ffe9a7bdf432b2dac4f81b08d694905ef07aa478f5ed21aba7"
+    },
+    "tail": {
+      "path": "/liveries/747-8i/korean-air/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 40480,
+      "sha256": "d260ac5eb2491ea22ed85aeb7f1d16f26745db4ef0fb522e929400b274deb924"
+    }
+  },
+  "preview": "/liveries/747-8i/korean-air/preview.webp"
+}

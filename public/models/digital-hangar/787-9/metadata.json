@@ -2,6 +2,7 @@
   "slug": "787-9",
   "name": "Boeing 787-9 Dreamliner",
   "license": "CC0-1.0",
+  "uvVersion": "787-9-v1",
   "dimensions": {
     "length": 62.81,
     "span": 60.12,
@@ -28,21 +29,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 1.75,
-      "triangles": 234784,
-      "bytes": 1717932,
-      "sha256": "83bf3d98d1ab763b588f4dda06e8929b869926f50e62d53b3546a57607adc3bd",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 15.78,
+      "triangles": 235032,
+      "bytes": 2403932,
+      "sha256": "2c6b198b499d292e95adc6a498de345b9019c3eb888de350e56546824fc62bc6",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.66,
-      "triangles": 98408,
-      "bytes": 801120,
-      "sha256": "5d15d1672977e246342b64746285eded2c0bfea71f1904a525a91a7da6a87133",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 4.3,
+      "triangles": 98200,
+      "bytes": 1053592,
+      "sha256": "bda8125b2215f3dc3a0b9c6c7dae32c8ad135dee5c934ba70c431553812a02e5",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -61,7 +62,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

@@ -2,6 +2,7 @@
   "slug": "a350-900",
   "name": "Airbus A350-900",
   "license": "CC0-1.0",
+  "uvVersion": "a350-900-v1",
   "dimensions": {
     "length": 66.8,
     "span": 64.75,
@@ -28,21 +29,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 1.81,
-      "triangles": 259968,
-      "bytes": 1885944,
-      "sha256": "c56f96a6ff576d57dc6e4cd0cb4092b8bc7b8f91d8da6c8bc00f914b1a6dae4f",
-      "primitives": 31,
-      "materials": 13,
+      "modelingAndExportSeconds": 9.02,
+      "triangles": 261402,
+      "bytes": 2614628,
+      "sha256": "d4a86b1796f63c52a8dbe7de93650018cefaf7c9a3a163d7a313c7591c59a40f",
+      "primitives": 33,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.7,
-      "triangles": 108496,
-      "bytes": 870800,
-      "sha256": "ec59b9fa1fc6f60da662783fd3373e839cde78604d8b098a55b5caa183eea26f",
-      "primitives": 31,
-      "materials": 13,
+      "modelingAndExportSeconds": 2.52,
+      "triangles": 108304,
+      "bytes": 1131804,
+      "sha256": "70f3dc0709fe6bebf6a059cdcbb2f015c0ecbaab8a400fa730ee313fa1b776e9",
+      "primitives": 33,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -61,7 +62,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 32,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

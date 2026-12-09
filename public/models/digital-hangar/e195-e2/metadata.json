@@ -2,6 +2,7 @@
   "slug": "e195-e2",
   "name": "Embraer E195-E2",
   "license": "CC0-1.0",
+  "uvVersion": "e195-e2-v1",
   "dimensions": {
     "length": 41.603,
     "span": 35.124,
@@ -38,21 +39,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 2.16,
-      "triangles": 182518,
-      "bytes": 1350236,
-      "sha256": "7dd4a0db27fc12bba40453470f26fcbe2b5873fd790f3a84f89b8c8284f986ed",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 4.61,
+      "triangles": 181818,
+      "bytes": 1856000,
+      "sha256": "1201dd328963fa1735161b673762e560130591415a93a7f45c6d379cff569b69",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 0.95,
-      "triangles": 77308,
-      "bytes": 638256,
-      "sha256": "43c5fa46c8a9a62e58fab5ccade959b5a1fa518f7e88f8508113a53625c36fdb",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 1.19,
+      "triangles": 76620,
+      "bytes": 819864,
+      "sha256": "3e169a7a208cbe226423667baa2d410591cc7658118304abab56d5a027e2b7e8",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -71,7 +72,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

@@ -1,6 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { liveries, getLivery, getLiveryOrganization } from "@/data/liveries";
+import {
+  aircraftLiveries,
+  liveryExplorerUrl,
+  liveryRightsStatement,
+} from "@/data/aircraft-liveries";
 import { getAirline } from "@/data/airlines";
 import { PageHeading } from "@/components/ui";
 import { LicensedPhoto } from "@/components/licensed-photo";
@@ -23,6 +28,9 @@ export default async function Livery({
   if (!l) notFound();
   const a = l.airlineSlug ? getAirline(l.airlineSlug) : undefined;
   const organization = getLiveryOrganization(l);
+  const models = aircraftLiveries.filter(
+    (entry) => entry.museumLiverySlug === l.slug,
+  );
   return (
     <div className="container page-content">
       <Link href="/world/liveries" className="back-link">
@@ -33,10 +41,22 @@ export default async function Livery({
         title={l.name}
         description={`${organization} · ${l.aircraftModel}`}
       />
-      <LicensedPhoto
-        media={l.media}
-        alt={`${organization} ${l.name} ${l.aircraftModel}代表图片`}
-      />
+      {models.length > 0 && !l.media ? (
+        <figure className="paper-panel">
+          <img
+            src={models[0].preview}
+            alt={`${l.aircraftModel} 的 ${organization} 涂装 Blender 渲染`}
+            width={960}
+            height={600}
+          />
+          <figcaption>Blender 模型渲染</figcaption>
+        </figure>
+      ) : (
+        <LicensedPhoto
+          media={l.media}
+          alt={`${organization} ${l.name} ${l.aircraftModel}代表图片`}
+        />
+      )}
       <div className="detail-layout section">
         <article className="paper-panel reading-panel">
           <h2>视觉设计</h2>
@@ -54,6 +74,15 @@ export default async function Livery({
           )}
           <h2>继续探索</h2>
           <div className="related-links">
+            {models.map((entry) => (
+              <Link href={liveryExplorerUrl(entry)} key={entry.id}>
+                在三维模型中查看
+                {models.length > 1
+                  ? ` · ${entry.aircraftSlug.toUpperCase()}`
+                  : ""}{" "}
+                ↗
+              </Link>
+            ))}
             {l.aircraftSlug && (
               <Link
                 href={`/atlas/${l.aircraftSlug}${l.modelId ? "#aircraft-3d" : ""}`}
@@ -85,6 +114,14 @@ export default async function Livery({
             。设计特点为图片与来源摘要。
           </p>
           <h2>来源与版权</h2>
+          {models.length > 0 && (
+            <>
+              <p lang="en">{liveryRightsStatement}</p>
+              {models.map((entry) => (
+                <p key={entry.id}>{entry.rightsNote}</p>
+              ))}
+            </>
+          )}
           {l.sources.map((s) => (
             <a
               className="text-link"

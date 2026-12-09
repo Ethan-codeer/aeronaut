@@ -2,6 +2,7 @@
   "slug": "747-8i",
   "name": "Boeing 747-8 Intercontinental",
   "license": "CC0-1.0",
+  "uvVersion": "747-8i-v1",
   "dimensions": {
     "length": 76.25,
     "span": 68.4,
@@ -28,21 +29,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 5.81,
-      "triangles": 341748,
-      "bytes": 2512648,
-      "sha256": "e33e5f62fc35d778a37dec0ae884d5ad3f8a8b776ad6d97d42d38d0e38989ae6",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 20.63,
+      "triangles": 341800,
+      "bytes": 3464668,
+      "sha256": "ae8c3165d768b615ce1ffebed3895fdb56d440968c1aa766212c0124b9833ce1",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 1.85,
-      "triangles": 147388,
-      "bytes": 1186584,
-      "sha256": "97a476d873772d5f186e52d797370d6713b5a0caadea1015636b8bbb37c6e9e6",
-      "primitives": 29,
-      "materials": 13,
+      "modelingAndExportSeconds": 9.64,
+      "triangles": 147116,
+      "bytes": 1518332,
+      "sha256": "d5ea7411204d67fac91e36b72e246c858451da77ac19df50c83c1b112fe91649",
+      "primitives": 31,
+      "materials": 18,
       "textures": 0
     }
   },
@@ -61,7 +62,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 16,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }

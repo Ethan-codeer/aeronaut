@@ -1,5 +1,16 @@
 """Boeing 737-8 with bifurcated Advanced Technology winglets and LEAP-1B nacelles."""
 
+from windshield import windshields
+
+
+def details(builder):
+    windshields(builder, (
+        ((1.54, 88.9), (1.94, 88.9), (2.20, 55.0), (1.98, 51.0)),
+        ((2.02, 48.0), (2.23, 52.0), (2.70, 42.5), (2.59, 27.5)),
+        ((2.63, 27.0), (2.74, 41.0), (3.15, 36.0), (3.17, 25.5)),
+    ))
+
+
 SPEC = {
     "name": "Boeing 737 MAX 8",
     "length": 39.47,
@@ -8,9 +19,14 @@ SPEC = {
     "diameter": 3.76,
     "sources": [
         {
-            "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, sections 2.2.2 and 2.3.2",
+            "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, section 2.2.2",
             "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=26",
-            "verified": "737-8 overall length 39.47 m, fuselage length 39.12 m, span 35.92 m, width 3.76 m, fuselage depth 4.01 m, stabilizer span 14.35 m, engine location, clearances, gear placement, and 2.92 m upper-to-lower winglet tip height.",
+            "verified": "737-8 overall length 39.47 m, fuselage length 39.12 m, span 35.92 m, fuselage depth 4.01 m, and each inlet 13.00 m aft of the nose and 4.82 m off centreline.",
+        },
+        {
+            "title": "Boeing 737 MAX Airplane Characteristics for Airport Planning, Rev K, section 2.3.2",
+            "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf#page=30",
+            "verified": "Airport planning lists 0.43–0.56 m nominal 737-8 engine clearance with loading, tire pressure and parked attitude variations.",
         },
         {
             "title": "Boeing 737 MAX technical specifications",
@@ -113,7 +129,7 @@ SPEC = {
         (8.88, 37.57, 1.62, .058),
         (9.02, 37.86, 1.38, .055),
     ),
-    "engines": ((4.82, 13.00, -1.70, 3.98, 1.31),),
+    "engines": ((4.82, 13.00, -1.64, 3.98, 1.31),),
     "chevrons": 12,
     "fan_blades": 18,
     "flatten_nacelle": .15,
@@ -126,8 +142,7 @@ SPEC = {
         (31.95, .47, .78, 1.72),
     ),
     "cargo": ((8.54, -1.34, 1.22, .99), (27.96, -1.31, 1.25, .99)),
-    "cockpit": (1.60, 2.95, .52, .45, .56),
-    "windscreen_panels": ((0, .35, 1), (.39, .72, .93), (.76, 1, .70)),
+    "cockpit": False,
     "gear": ((0, 4.09, .325, 1, .43), (2.86, 19.69, .555, 1, .74)),
     "flap_track_fairings": (
         (4.13, 19.19, -.67, 2.91, .41, .41),

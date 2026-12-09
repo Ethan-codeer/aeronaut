@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "klm-cityhopper",
+  "nameZh": "荷兰皇家城市穿梭航空",
+  "nameEn": "KLM Cityhopper",
+  "era": "2021–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-e195-e2-klm-cityhopper",
+  "brandColor": "#0099dc",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.klmsafetyherald.com/klmc-e195-e2-fleet",
+      "title": "KLM Cityhopper E195-E2 fleet and delivery records"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_KLM_Cityhopper_Embraer_E195-E2_PH-NXC_(DSC02878).jpg",
+      "title": "KLM Cityhopper E195-E2 PH-NXC wearing the standard scheme, September 2022"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_E195-E2_-_PH-NXD.jpg",
+      "title": "KLM Cityhopper E195-E2 PH-NXD, starboard title order and engine paint"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+      "title": "KLM crown and initials, public-domain text and simple geometry with a trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original vector colors, stripes and geometry. The simple crown and initials were redrawn from circles, a cross and letter shapes, consistent with the cited public-domain text-logo assessment. KLM and Cityhopper are used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "e195-e2-klm-cityhopper",
+  "schemaVersion": 1,
+  "aircraftSlug": "e195-e2",
+  "uvVersion": "e195-e2-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/e195-e2/klm-cityhopper/basecolor-2k.webp",
+      "sha256": "f50baf3800c342cf44ac9a29489fa3cf69268b9927f2569e9126653fb2c2ba4a",
+      "bytes": 36640,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/e195-e2/klm-cityhopper/basecolor-4k.webp",
+      "sha256": "857b4a56885ea96475ae3f431f61341d4c6acf355f8b03d236bbded8c1475e2f",
+      "bytes": 83024,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/e195-e2/klm-cityhopper/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 129852,
+      "sha256": "5fc1a65795953e085a30b173cf688c4a07c27a294ecf90479733f778c5c8b25b"
+    },
+    "side": {
+      "path": "/liveries/e195-e2/klm-cityhopper/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20132,
+      "sha256": "34c1e99b519b7aafc90b365913eaa1cba67ad48956fd1a7cc812e9813f5adf6f"
+    },
+    "tail": {
+      "path": "/liveries/e195-e2/klm-cityhopper/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 45612,
+      "sha256": "dffa24f171a5d525ec710bc8e6ef8e7cfa03e27cead1c7320739d7f4c66dde49"
+    }
+  },
+  "preview": "/liveries/e195-e2/klm-cityhopper/preview.webp"
+}

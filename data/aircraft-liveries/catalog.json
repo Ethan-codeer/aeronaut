@@ -1,0 +1,801 @@
+[
+  {
+    "airlineSlug": "icelandair",
+    "nameZh": "冰岛航空",
+    "nameEn": "Icelandair",
+    "era": "2022–present",
+    "registration": "TF-ICY",
+    "scope": "individual-aircraft",
+    "category": "standard",
+    "museumLiverySlug": "3d-737-max-8-icelandair",
+    "brandColor": "#08237a",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.icelandair.com/about/our-fleet/boeing-737-max/",
+        "title": "Icelandair Fleet: Boeing 737 MAX 8 and aircraft names"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Icelandair,_TF-ICY,_Boeing_737-8_MAX_(52343194976).jpg",
+        "title": "Anna Zvereva, yellow-accent TF-ICY in August 2022"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_Icelandair_Boeing_737-8_MAX_TF-ICY_(DSC07832).jpg",
+        "title": "MarcelX42, TF-ICY in February 2024"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_(c-n_44354,_TF-ICY)_2025-10-17_Andre_Gerwing_Collection_ID_026972.jpg",
+        "title": "André Gerwing, TF-ICY in October 2025"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Icelandairlogo.svg",
+        "title": "2022 Icelandair text and simple geometry public-domain classification"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The paint fields and simple tail waves are original vector constructions. The matching 2022 lettering is classified as public-domain text and geometry. Icelandair retains any applicable trademark rights. The mark identifies the airline for editorial purposes.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "737-max-8-icelandair",
+    "schemaVersion": 1,
+    "aircraftSlug": "737-max-8",
+    "uvVersion": "737-max-8-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/737-max-8/icelandair/basecolor-2k.webp",
+        "sha256": "5f9d88b49c63e5e82405b6c759333b15b9cfd69e285747d6b3de2290fe8a0532",
+        "bytes": 52868,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/737-max-8/icelandair/basecolor-4k.webp",
+        "sha256": "b2262907d66f9ad1d164f42b97bee7737f6897d9e9d7562f50825338da94b5f0",
+        "bytes": 112666,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/737-max-8/icelandair/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 122202,
+        "sha256": "3555d16fb64d000f4aba01cca3827741d88de2aac3d375836ffdaaffb369b229"
+      },
+      "side": {
+        "path": "/liveries/737-max-8/icelandair/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 21884,
+        "sha256": "e7706cd4dacba3dcbce1335ecd2b955125a32091c6f285ff577b7107df013ae4"
+      },
+      "tail": {
+        "path": "/liveries/737-max-8/icelandair/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 27502,
+        "sha256": "620424d3633266d2377f7924b3825db4718052d60a11f1b5fce23a83985f24b4"
+      }
+    },
+    "preview": "/liveries/737-max-8/icelandair/preview.webp"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "2018–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-747-8i-lufthansa",
+    "brandColor": "#071839",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/boeing-747-8.html",
+        "title": "Lufthansa Group Boeing 747-8 fleet profile"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://www.lufthansagroup.com/media/images/unternehmen/flotte/lufthansa/202304_LH_B748_YC_l-ws.png",
+        "title": "Lufthansa Group's standard-design Boeing 747-8I D-ABYC side view"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:D-ABYA_EDDS_2018-02-08.jpg",
+        "title": "Lufthansa's D-ABYA Boeing 747-8I photographed on 8 February 2018"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+        "title": "Lufthansa 2018 logo, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The typography, crane and solid-color split are independently constructed vectors. Commons documents the 2018 crane and wordmark as below the copyright originality threshold and flags the underlying mark as a trademark. The atlas depicts the aircraft editorially. No reference image or logo file was incorporated.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "747-8i-lufthansa",
+    "schemaVersion": 1,
+    "aircraftSlug": "747-8i",
+    "uvVersion": "747-8i-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/747-8i/lufthansa/basecolor-2k.webp",
+        "sha256": "866dbced8d5ff45e4d772980e11aa30b5f0b61716eef72518130b2612095597d",
+        "bytes": 25360,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/747-8i/lufthansa/basecolor-4k.webp",
+        "sha256": "92b0454cfedd17c7f0df782daaecc5f77dcb022852bfc80c7092b35e93c96a33",
+        "bytes": 60018,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/747-8i/lufthansa/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 121786,
+        "sha256": "7888745adaed9c3d57529aef5aaac84f15063913df011415cd70a78e5f97ee80"
+      },
+      "side": {
+        "path": "/liveries/747-8i/lufthansa/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 19016,
+        "sha256": "92beb84ba965124d7d14ca3ff03740b5cd0d349a23018c9311df85989856994d"
+      },
+      "tail": {
+        "path": "/liveries/747-8i/lufthansa/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 23180,
+        "sha256": "0714162c588a55733ee2acbf820e4a72279e10a5d93a9b36c9d3914fc1934f21"
+      }
+    },
+    "preview": "/liveries/747-8i/lufthansa/preview.webp"
+  },
+  {
+    "airlineSlug": "korean-air",
+    "nameZh": "大韩航空",
+    "nameEn": "Korean Air",
+    "era": "2026–present on the 747-8I",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-747-8i-korean-air",
+    "brandColor": "#002c63",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.koreanair.com/contents/plan-your-travel/in-flight-experience/fleet",
+        "title": "Korean Air fleet"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Korean_Air_Boeing_747-8_Approaching_LAX_(2_of_2)_(55432063341)_-_cropped.jpg",
+        "title": "Korean Air 747-8I HL7638 photographed with the current identity on 14 March 2026"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://www.flightglobal.com/airlines/korean-air-unveils-new-branding-with-first-logo-change-in-over-40-years/162161.article",
+        "title": "FlightGlobal's report on Korean Air's 2025 identity launch"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/South_Korea#Threshold_of_originality",
+        "title": "South Korean originality threshold for simple shapes, traditional patterns and typography"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:KoreanAir_logo.svg",
+        "title": "Historical Korean Air taegeuk mark, Commons PD-textlogo and trademark precedent"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The atlas uses independent vectors for solid-color fields, plain lettering and an original one-color interpretation of the traditional taegeuk with a circle and S-shaped divider. The historical logo source documents the originality and trademark treatment of the traditional components. The current paint is shown editorially and its marks remain trademarks.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "747-8i-korean-air",
+    "schemaVersion": 1,
+    "aircraftSlug": "747-8i",
+    "uvVersion": "747-8i-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/747-8i/korean-air/basecolor-2k.webp",
+        "sha256": "ce76cc71dea77bb80ffc50c8a14393a4bc761a73a3691d04d2f9b4abae4be8d1",
+        "bytes": 25626,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/747-8i/korean-air/basecolor-4k.webp",
+        "sha256": "ea42ad72234e291408fd3aedf8bc1514adf6f441481836f2e06e830db2305f62",
+        "bytes": 58874,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/747-8i/korean-air/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 124594,
+        "sha256": "c178d267db015bf5e13f8b5d095047b76e8ea9c37000ef44bea47444cde41c39"
+      },
+      "side": {
+        "path": "/liveries/747-8i/korean-air/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 22742,
+        "sha256": "371eb814483c55ffe9a7bdf432b2dac4f81b08d694905ef07aa478f5ed21aba7"
+      },
+      "tail": {
+        "path": "/liveries/747-8i/korean-air/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 40480,
+        "sha256": "d260ac5eb2491ea22ed85aeb7f1d16f26745db4ef0fb522e929400b274deb924"
+      }
+    },
+    "preview": "/liveries/747-8i/korean-air/preview.webp"
+  },
+  {
+    "airlineSlug": "air-canada",
+    "nameZh": "加拿大航空",
+    "nameEn": "Air Canada",
+    "era": "2017 fleet identity; 787-9 reference photographed in April 2018",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-787-9-air-canada",
+    "brandColor": "#1c1e22",
+    "design": "白色机身配黑色风挡周边、机腹、短舱和垂尾。红色枫叶圆标分布在前机身与垂尾。",
+    "story": "根据 2018 年伦敦希思罗拍摄的 Air Canada 787-9 C-FVLX 核对布局。展品呈现机队标准外观，采用共用的 787-9 GEnx 几何。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:C-FVLX_(aircraft)",
+        "title": "Air Canada Boeing 787-9 C-FVLX, MSN 38356 / line 668 aircraft record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:C-FVLX_06042018LHR_(40648721404).jpg",
+        "title": "Air Canada C-FVLX 787-9 with the 2017 identity at Heathrow, 6 April 2018"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+        "title": "Air Canada logo vector, Commons PD-textlogo with Canadian originality context and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The UV composition is original. The Air Canada lettering and red maple rondel use outline geometry from the Commons PD-textlogo entry, whose Canadian originality and trademark notices apply. The reference image is not redistributed. This editorial fleet-standard atlas carries no registration and does not certify an individual engine serial or fit.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-09",
+    "id": "787-9-air-canada",
+    "schemaVersion": 1,
+    "aircraftSlug": "787-9",
+    "uvVersion": "787-9-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/787-9/air-canada/basecolor-2k.webp",
+        "sha256": "3521ffc9f9c8b61bd957cce836af19e29cbe8bbde40d8c880043fae276287c4e",
+        "bytes": 24962,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/787-9/air-canada/basecolor-4k.webp",
+        "sha256": "c093005109c6fd48b5f2debf23fdece4680c1c924f886bb0e1b7b4cce7e490e1",
+        "bytes": 59356,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/787-9/air-canada/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 121000,
+        "sha256": "c19423514f63e1314aea5b4f99524cea44fd5a37731fe271d58b34e6155db35d"
+      },
+      "side": {
+        "path": "/liveries/787-9/air-canada/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 19290,
+        "sha256": "7d28bac7f292e5ea28d842a04826f3b9346c7410ad1e90cfa5ba2203735e3f08"
+      },
+      "tail": {
+        "path": "/liveries/787-9/air-canada/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 26980,
+        "sha256": "3839778d18de8c96540e5aee24b3e327fc510b9645d1c3005384eb630ef4d493"
+      }
+    },
+    "preview": "/liveries/787-9/air-canada/preview.webp"
+  },
+  {
+    "airlineSlug": "easyjet",
+    "nameZh": "易捷航空",
+    "nameEn": "easyJet",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a320neo-easyjet",
+    "brandColor": "#ff6600",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.easyjet.com/en/help/boarding-and-flying/our-fleet",
+        "title": "easyJet Fleet: A320neo with CFM LEAP-1A and Sharklets"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:EasyJet_A320neo_(G-UZHU)_@_MAN,_July_2019.jpg",
+        "title": "Riik@mctr, G-UZHU at Manchester in July 2019"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Airbus_A320-251N_G-UZHU_easyJet.jpg",
+        "title": "Alan Wilson, CFM A320-251N G-UZHU at Luton in April 2026"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:EasyJet_logo.svg",
+        "title": "Cooper Black text-only easyJet wordmark and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The original UV atlas uses independently drawn orange and white paint fields and the public-domain Cooper Black letter outlines from the cited logo record. easyJet retains its trademark rights. The mark identifies the airline for editorial purposes.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "a320neo-easyjet",
+    "schemaVersion": 1,
+    "aircraftSlug": "a320neo",
+    "uvVersion": "a320neo-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a320neo/easyjet/basecolor-2k.webp",
+        "sha256": "249302b2db21b27c0aa7c7207dc3abfb6cb1ea9665477e95e35d12c4c6fdae34",
+        "bytes": 48642,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a320neo/easyjet/basecolor-4k.webp",
+        "sha256": "d7558d91e444ec3565cf99fc339febe1cb158229550a5bc68e6e0dfc79e656c0",
+        "bytes": 109618,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a320neo/easyjet/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 126812,
+        "sha256": "bafdd80ad0ab05089e3545d5a5cf2acc77b0e8fbe891c67082f62995d6fdbc6c"
+      },
+      "side": {
+        "path": "/liveries/a320neo/easyjet/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 24830,
+        "sha256": "407fc66194a5eede6cf9640a83892f851f0401385eb5ea34bfedd3fe322845e5"
+      },
+      "tail": {
+        "path": "/liveries/a320neo/easyjet/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 43394,
+        "sha256": "6b0620543386350e2af98821cdfc0a49551a567efb86e427da98640dbe79833e"
+      }
+    },
+    "preview": "/liveries/a320neo/easyjet/preview.webp"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "2018 Blue Crane design",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a350-900-lufthansa",
+    "brandColor": "#0a1d3d",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/airbus-a350-900.html",
+        "title": "Lufthansa Group Airbus A350-900"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://www.lufthansa.com/us/en/359",
+        "title": "Lufthansa A350-900 in the Blue Crane scheme"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:20241211_-_Airbus_A350-941_D-AIXV.jpg",
+        "title": "D-AIXV photographed in the Blue Crane scheme, December 2024"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+        "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original mesh-specific paint layout and German flag bands. The actual crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "a350-900-lufthansa",
+    "schemaVersion": 1,
+    "aircraftSlug": "a350-900",
+    "uvVersion": "a350-900-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a350-900/lufthansa/basecolor-2k.webp",
+        "sha256": "5a3f21aa074f18a3d69173ee48e12b765290832dc54ad9192bb0d113239de9c6",
+        "bytes": 26184,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a350-900/lufthansa/basecolor-4k.webp",
+        "sha256": "ce6b750018433170d731eeb3cea4b3893d01096d5c36f0a1d922eefd97f553d9",
+        "bytes": 61782,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a350-900/lufthansa/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 123348,
+        "sha256": "45122ee4ca0380834bab54053078d1312b1dbcd147c2b347c79b94aeea9d65a7"
+      },
+      "side": {
+        "path": "/liveries/a350-900/lufthansa/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18174,
+        "sha256": "4f53e7080f5cb12a5c28cf469f2e86aa7b1ecd2ee1ba7c8f8d2b80199e13c753"
+      },
+      "tail": {
+        "path": "/liveries/a350-900/lufthansa/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 24758,
+        "sha256": "083255d5283a45f13b88cdf5598ed99376fb77ac52617bfcd2b2d3d1735e2608"
+      }
+    },
+    "preview": "/liveries/a350-900/lufthansa/preview.webp"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "May 2024",
+    "registration": "D-AIMC",
+    "scope": "registration-specific",
+    "category": "standard",
+    "museumLiverySlug": "3d-a380-800-lufthansa",
+    "brandColor": "#0a1d3d",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.lufthansa.com/us/en/388",
+        "title": "Lufthansa Airbus A380-800 fleet"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_A380_D-AIMC_Munich_Airport_2024-05-10_p02.jpg",
+        "title": "D-AIMC Blue Crane scheme at Munich Airport, 10 May 2024"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://newsroom.lufthansagroup.com/en/lufthansa-reactivates-airbus-a380/",
+        "title": "Lufthansa newsroom Blue Crane A380 photograph"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+        "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original mesh-specific paint layout with German flag bands and typeset registration. The crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "a380-800-lufthansa",
+    "schemaVersion": 1,
+    "aircraftSlug": "a380-800",
+    "uvVersion": "a380-800-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a380-800/lufthansa/basecolor-2k.webp",
+        "sha256": "33ff4cd1d8a86927e874edea76057369bb593201888915912e0515f502f4ad7e",
+        "bytes": 28226,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a380-800/lufthansa/basecolor-4k.webp",
+        "sha256": "bba3c8151997015d66fa8861398a7e9546c9073faf3b90413d2a3e4a010e07a2",
+        "bytes": 66210,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a380-800/lufthansa/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 120700,
+        "sha256": "332b8c3fce8deee07d6d1354e54b153301bd551fbc43e0940660889bd101c24d"
+      },
+      "side": {
+        "path": "/liveries/a380-800/lufthansa/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 21568,
+        "sha256": "9222e52c1c77d00a3cb369e158457058bf472b8195558163e1bb616660a29cf0"
+      },
+      "tail": {
+        "path": "/liveries/a380-800/lufthansa/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 25854,
+        "sha256": "4a36fe5a973f562e2d25ffb3600239d128186c7dc31b28b2514f2a77ee1fd930"
+      }
+    },
+    "preview": "/liveries/a380-800/lufthansa/preview.webp"
+  },
+  {
+    "airlineSlug": "klm-cityhopper",
+    "nameZh": "荷兰皇家城市穿梭航空",
+    "nameEn": "KLM Cityhopper",
+    "era": "2021–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-e195-e2-klm-cityhopper",
+    "brandColor": "#0099dc",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.klmsafetyherald.com/klmc-e195-e2-fleet",
+        "title": "KLM Cityhopper E195-E2 fleet and delivery records"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_KLM_Cityhopper_Embraer_E195-E2_PH-NXC_(DSC02878).jpg",
+        "title": "KLM Cityhopper E195-E2 PH-NXC wearing the standard scheme, September 2022"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_E195-E2_-_PH-NXD.jpg",
+        "title": "KLM Cityhopper E195-E2 PH-NXD, starboard title order and engine paint"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+        "title": "KLM crown and initials, public-domain text and simple geometry with a trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original vector colors, stripes and geometry. The simple crown and initials were redrawn from circles, a cross and letter shapes, consistent with the cited public-domain text-logo assessment. KLM and Cityhopper are used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "e195-e2-klm-cityhopper",
+    "schemaVersion": 1,
+    "aircraftSlug": "e195-e2",
+    "uvVersion": "e195-e2-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/e195-e2/klm-cityhopper/basecolor-2k.webp",
+        "sha256": "f50baf3800c342cf44ac9a29489fa3cf69268b9927f2569e9126653fb2c2ba4a",
+        "bytes": 36640,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/e195-e2/klm-cityhopper/basecolor-4k.webp",
+        "sha256": "857b4a56885ea96475ae3f431f61341d4c6acf355f8b03d236bbded8c1475e2f",
+        "bytes": 83024,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/e195-e2/klm-cityhopper/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 129852,
+        "sha256": "5fc1a65795953e085a30b173cf688c4a07c27a294ecf90479733f778c5c8b25b"
+      },
+      "side": {
+        "path": "/liveries/e195-e2/klm-cityhopper/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20132,
+        "sha256": "34c1e99b519b7aafc90b365913eaa1cba67ad48956fd1a7cc812e9813f5adf6f"
+      },
+      "tail": {
+        "path": "/liveries/e195-e2/klm-cityhopper/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 45612,
+        "sha256": "dffa24f171a5d525ec710bc8e6ef8e7cfa03e27cead1c7320739d7f4c66dde49"
+      }
+    },
+    "preview": "/liveries/e195-e2/klm-cityhopper/preview.webp"
+  },
+  {
+    "airlineSlug": "porter-airlines",
+    "nameZh": "波特航空",
+    "nameEn": "Porter Airlines",
+    "era": "2023–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-e195-e2-porter-airlines",
+    "brandColor": "#172e49",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://skiesmag.com/news/porter-airlines-takes-delivery-of-first-2-e195-e2s-from-embraer/",
+        "title": "Porter takes delivery of its first two E195-E2 jets in December 2022 for February 2023 service"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_E195-E2.jpg",
+        "title": "Porter E195-E2 C-GKQS in the standard repeat-tail scheme, April 2024"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Logo.svg",
+        "title": "Porter wordmark, public-domain simple typography with a trademark notice"
+      },
+      {
+        "kind": "rights",
+        "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright",
+        "title": "Canadian Intellectual Property Office copyright guide on one-word titles"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original vector paint and a new diagonal arrangement of the Porter name, outlined in freely licensed DejaVu Sans. The cited existing Porter wordmark is classified as public-domain simple typography. Porter is used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08",
+    "id": "e195-e2-porter-airlines",
+    "schemaVersion": 1,
+    "aircraftSlug": "e195-e2",
+    "uvVersion": "e195-e2-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/e195-e2/porter-airlines/basecolor-2k.webp",
+        "sha256": "944bf9b176874be0596f006df18144bf62d99dd0a6cef3fa309bec2a2abadb33",
+        "bytes": 157428,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/e195-e2/porter-airlines/basecolor-4k.webp",
+        "sha256": "76f8140f259554215062f5e52c37bc0097183df8baa6aca96d57089e843a621b",
+        "bytes": 384182,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/e195-e2/porter-airlines/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 126884,
+        "sha256": "93b96ca61449c338934cbf2f8fb0b43965cdfa606136ef0d6cd35ccd45e6e943"
+      },
+      "side": {
+        "path": "/liveries/e195-e2/porter-airlines/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 19242,
+        "sha256": "5dfcdecaff5b29521f24f2d58cb6e571f130c14527b4c7a615d17d1e7cf413bf"
+      },
+      "tail": {
+        "path": "/liveries/e195-e2/porter-airlines/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 48320,
+        "sha256": "ef43c28c822fbdd8abafb54b1f84091921793ea10ab09ca77fe84f0201cfed88"
+      }
+    },
+    "preview": "/liveries/e195-e2/porter-airlines/preview.webp"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "airlineSlug": "emirates",
+    "nameZh": "阿联酋航空",
+    "nameEn": "Emirates",
+    "era": "2023 signature livery",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#e01828",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.emirates.com/english/experience/our-fleet/a380/", "title": "Emirates A380 fleet" },
+      { "kind": "appearance", "url": "https://www.emirates.com/media-centre/emirates-unveils-new-signature-livery-for-its-fleet/", "title": "Emirates March 2023 signature livery launch" },
+      { "kind": "rights", "url": "https://www.emirates.com/english/information/terms-and-conditions/", "title": "Emirates website terms" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The repaint includes original flowing flag artwork and Arabic calligraphy. Their redistribution rights and a dated Trent 900 example must be established. The airline’s launch example A6-EOE uses Engine Alliance engines.",
+    "verificationStatus": "pending",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "singapore-airlines",
+    "nameZh": "新加坡航空",
+    "nameEn": "Singapore Airlines",
+    "era": "2007–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#13234a",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.singaporeair.com/en_UK/us/flying-withus/our-story/our-fleet/airbus-a380-800/", "title": "Singapore Airlines A380-800 fleet" },
+      { "kind": "appearance", "url": "https://assets.singaporeair.com/is/image/singaporeairlines/masthead_Airbus_A380-800?fmt=avif", "title": "Singapore Airlines A380-800 standard livery photograph" },
+      { "kind": "rights", "url": "https://www.singaporeair.com/en_UK/us/flying-withus/our-story/our-heritage/", "title": "Singapore Airlines identity reference" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The gold bird emblem requires a redistribution basis. This fleet-standard scheme is different from the SG50 livery in the museum.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "british-airways",
+    "nameZh": "英国航空",
+    "nameEn": "British Airways",
+    "era": "2013–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#12264c",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.britishairways.com/content/information/about-ba/fleet-facts/airbus-a380-800", "title": "British Airways A380-800 and Rolls-Royce Trent 900" },
+      { "kind": "appearance", "url": "https://www.britishairways.com/content/information/about-ba/fleet-facts/airbus-a380-800", "title": "British Airways A380-800 fleet photography" },
+      { "kind": "rights", "url": "https://www.britishairways.com/content/information/legal/website-terms-conditions", "title": "British Airways terms and intellectual property notice" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The aircraft wears British Airways’ painted interpretation of the Union Flag and a Speedmarque. The source terms do not clear that artwork for redistribution.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "qantas",
+    "nameZh": "澳洲航空",
+    "nameEn": "Qantas",
+    "era": "2016 flying kangaroo design",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#cf102d",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.qantas.com/au/en/about-us/our-company/fleet.html", "title": "Qantas fleet" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/Category:Airbus_A380_of_Qantas", "title": "Qantas A380 photographs by airframe" },
+      { "kind": "rights", "url": "https://www.qantas.com/au/en/support/terms-and-conditions.html", "title": "Qantas published terms" }
+    ],
+    "rightsStatus": "pending-review",
+    "rightsNote": "The Kangaroo tail emblem needs an applicable artwork rights basis. The official fleet and terms pages did not load during review. Wunala Dreaming and the Retro Roo museum entries depict other types and paint schemes.",
+    "verificationStatus": "pending",
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "nameZh": "汉莎航空",
+    "nameEn": "Lufthansa",
+    "era": "May 2024",
+    "registration": "D-AIMC",
+    "scope": "registration-specific",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0a1d3d",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.lufthansa.com/us/en/388", "title": "Lufthansa Airbus A380-800 fleet" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_A380_D-AIMC_Munich_Airport_2024-05-10_p02.jpg", "title": "D-AIMC Blue Crane scheme at Munich Airport, 10 May 2024" },
+      { "kind": "appearance", "url": "https://newsroom.lufthansagroup.com/en/lufthansa-reactivates-airbus-a380/", "title": "Lufthansa newsroom Blue Crane A380 photograph" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg", "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original mesh-specific paint layout with German flag bands and typeset registration. The crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-08"
+  }
+]
