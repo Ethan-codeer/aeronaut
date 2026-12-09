@@ -7,6 +7,7 @@ export type HangarAsset = {
   slug: string;
   name: string;
   renders: string[];
+  uvVersion?: string;
   variants: Record<
     ModelQuality,
     { bytes: number; sha256: string; triangles: number; textures: number }

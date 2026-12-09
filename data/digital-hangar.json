@@ -9,17 +9,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "737-max-8-v1",
     "variants": {
       "balanced": {
-        "bytes": 657176,
-        "sha256": "8d6a93a2bf47e06c7e585784a788130cb7e66eb191385e54e5230ef584ea83f7",
-        "triangles": 78776,
+        "bytes": 870868,
+        "sha256": "69d3a35b3d6e55639cabe6cc5f0b8ffa33cdb14c53915339ca056ef18f0a8d6a",
+        "triangles": 78440,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1364056,
-        "sha256": "eebaa8d1779c87802040832b0ca0a4bff9b1724715774e4b9425750f9b33e3b1",
-        "triangles": 181480,
+        "bytes": 1930516,
+        "sha256": "af2a110a887c6fa5ddd84455aced7d51c48149b9966a695cf48446cdde67225f",
+        "triangles": 181336,
         "textures": 0
       }
     }
@@ -34,17 +35,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "747-8i-v1",
     "variants": {
       "balanced": {
-        "bytes": 1186584,
-        "sha256": "97a476d873772d5f186e52d797370d6713b5a0caadea1015636b8bbb37c6e9e6",
-        "triangles": 147388,
+        "bytes": 1518332,
+        "sha256": "d5ea7411204d67fac91e36b72e246c858451da77ac19df50c83c1b112fe91649",
+        "triangles": 147116,
         "textures": 0
       },
       "ultra": {
-        "bytes": 2512648,
-        "sha256": "e33e5f62fc35d778a37dec0ae884d5ad3f8a8b776ad6d97d42d38d0e38989ae6",
-        "triangles": 341748,
+        "bytes": 3464668,
+        "sha256": "ae8c3165d768b615ce1ffebed3895fdb56d440968c1aa766212c0124b9833ce1",
+        "triangles": 341800,
         "textures": 0
       }
     }
@@ -59,17 +61,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "787-9-v1",
     "variants": {
       "balanced": {
-        "bytes": 801120,
-        "sha256": "5d15d1672977e246342b64746285eded2c0bfea71f1904a525a91a7da6a87133",
-        "triangles": 98408,
+        "bytes": 1053592,
+        "sha256": "bda8125b2215f3dc3a0b9c6c7dae32c8ad135dee5c934ba70c431553812a02e5",
+        "triangles": 98200,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1717932,
-        "sha256": "83bf3d98d1ab763b588f4dda06e8929b869926f50e62d53b3546a57607adc3bd",
-        "triangles": 234784,
+        "bytes": 2403932,
+        "sha256": "2c6b198b499d292e95adc6a498de345b9019c3eb888de350e56546824fc62bc6",
+        "triangles": 235032,
         "textures": 0
       }
     }
@@ -84,17 +87,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "a320neo-v1",
     "variants": {
       "balanced": {
-        "bytes": 623404,
-        "sha256": "f3f50b5b8473900ff83b651a5b2b406193fee74dd83f8e34d45d5d5a9c129935",
-        "triangles": 74968,
+        "bytes": 810448,
+        "sha256": "db1b3ab4b38b3d149fe06f93bafa8fb15548e6301aa298749be1adba1a61f352",
+        "triangles": 74760,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1303524,
-        "sha256": "a696755840aa18c99c81a6e9a7e7bfa6723c104d19a24a8b23ca80de72de51c4",
-        "triangles": 174656,
+        "bytes": 1820156,
+        "sha256": "29e1e879b67a33c0af166cab1e3e12620d9822997665c0930fc8a706844e95c2",
+        "triangles": 174904,
         "textures": 0
       }
     }
@@ -109,17 +113,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "a350-900-v1",
     "variants": {
       "balanced": {
-        "bytes": 870800,
-        "sha256": "ec59b9fa1fc6f60da662783fd3373e839cde78604d8b098a55b5caa183eea26f",
-        "triangles": 108496,
+        "bytes": 1131804,
+        "sha256": "70f3dc0709fe6bebf6a059cdcbb2f015c0ecbaab8a400fa730ee313fa1b776e9",
+        "triangles": 108304,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1885944,
-        "sha256": "c56f96a6ff576d57dc6e4cd0cb4092b8bc7b8f91d8da6c8bc00f914b1a6dae4f",
-        "triangles": 259968,
+        "bytes": 2614628,
+        "sha256": "d4a86b1796f63c52a8dbe7de93650018cefaf7c9a3a163d7a313c7591c59a40f",
+        "triangles": 261402,
         "textures": 0
       }
     }
@@ -134,17 +139,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "a380-800-v1",
     "variants": {
       "balanced": {
-        "bytes": 1371332,
-        "sha256": "e28aaed56c21d6650dea99bdc549fa7521b93d2934b3e468cd57e639188e52ed",
-        "triangles": 173656,
+        "bytes": 1728848,
+        "sha256": "ec694ae7091b43f1dd66e4a9362eda6fc4f0826d4d115b374ba62f973aa4440b",
+        "triangles": 174072,
         "textures": 0
       },
       "ultra": {
-        "bytes": 2858680,
-        "sha256": "9b57ad40dac12c738e8d6d55d35ffe226c9619e7144538f5633c6adb9910a96f",
-        "triangles": 392960,
+        "bytes": 3869844,
+        "sha256": "2a9fe1101ed80fbfc11e835c4f5e8e931e2dcd66c0c573dbb661baced4438d63",
+        "triangles": 394384,
         "textures": 0
       }
     }
@@ -159,17 +165,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "c919-v1",
     "variants": {
       "balanced": {
-        "bytes": 641632,
-        "sha256": "e89c2126b6214a225eb74b2438441d21504aaddf3c90b24dc0ae157fc1a362f9",
-        "triangles": 77070,
+        "bytes": 824712,
+        "sha256": "07d769cd4f2c43554fa7e9a2bb2e68318505819473d702b742edef3b3efb40ea",
+        "triangles": 75962,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1350992,
-        "sha256": "dd780b274612848d6ba699e60ae38c6f23a901e24abd860eb8413372fe5da985",
-        "triangles": 181070,
+        "bytes": 1862356,
+        "sha256": "d8e9e561720fcc3fff7e4693acf3308a23d01143c3fc05725d5153f86cbf2e6d",
+        "triangles": 179230,
         "textures": 0
       }
     }
@@ -184,17 +191,18 @@
       "top.webp",
       "rear-quarter.webp"
     ],
+    "uvVersion": "e195-e2-v1",
     "variants": {
       "balanced": {
-        "bytes": 638256,
-        "sha256": "43c5fa46c8a9a62e58fab5ccade959b5a1fa518f7e88f8508113a53625c36fdb",
-        "triangles": 77308,
+        "bytes": 819864,
+        "sha256": "3e169a7a208cbe226423667baa2d410591cc7658118304abab56d5a027e2b7e8",
+        "triangles": 76620,
         "textures": 0
       },
       "ultra": {
-        "bytes": 1350236,
-        "sha256": "7dd4a0db27fc12bba40453470f26fcbe2b5873fd790f3a84f89b8c8284f986ed",
-        "triangles": 182518,
+        "bytes": 1856000,
+        "sha256": "1201dd328963fa1735161b673762e560130591415a93a7f45c6d379cff569b69",
+        "triangles": 181818,
         "textures": 0
       }
     }

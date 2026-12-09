@@ -2,6 +2,7 @@
   "slug": "a380-800",
   "name": "Airbus A380-800",
   "license": "CC0-1.0",
+  "uvVersion": "a380-800-v1",
   "dimensions": {
     "length": 72.72,
     "span": 79.75,
@@ -28,21 +29,21 @@
   ],
   "variants": {
     "ultra": {
-      "modelingAndExportSeconds": 7.95,
-      "triangles": 392960,
-      "bytes": 2858680,
-      "sha256": "9b57ad40dac12c738e8d6d55d35ffe226c9619e7144538f5633c6adb9910a96f",
-      "primitives": 31,
-      "materials": 13,
+      "modelingAndExportSeconds": 15.66,
+      "triangles": 394384,
+      "bytes": 3869844,
+      "sha256": "2a9fe1101ed80fbfc11e835c4f5e8e931e2dcd66c0c573dbb661baced4438d63",
+      "primitives": 33,
+      "materials": 19,
       "textures": 0
     },
     "balanced": {
-      "modelingAndExportSeconds": 2.94,
-      "triangles": 173656,
-      "bytes": 1371332,
-      "sha256": "e28aaed56c21d6650dea99bdc549fa7521b93d2934b3e468cd57e639188e52ed",
-      "primitives": 31,
-      "materials": 13,
+      "modelingAndExportSeconds": 5.5,
+      "triangles": 174072,
+      "bytes": 1728848,
+      "sha256": "ec694ae7091b43f1dd66e4a9362eda6fc4f0826d4d115b374ba62f973aa4440b",
+      "primitives": 33,
+      "materials": 19,
       "textures": 0
     }
   },
@@ -61,7 +62,7 @@
   "preview": {
     "engine": "CYCLES",
     "device": "CPU",
-    "samples": 32,
+    "samples": 12,
     "width": 1200,
     "height": 750
   }
