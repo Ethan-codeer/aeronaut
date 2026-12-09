@@ -32,6 +32,7 @@ vi.mock("../../data/digital-hangar.json", () => ({
   ].map(([slug, name]) => ({
     slug,
     name,
+    uvVersion: `${slug}-v1`,
     renders: [
       "front-quarter.webp",
       "side.webp",
@@ -55,6 +56,7 @@ vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
     {
       id: "747-8i-test-airline",
       aircraftSlug: "747-8i",
+      uvVersion: "747-8i-v1",
       airlineSlug: "test-airline",
       nameZh: "测试航司",
       category: "standard",

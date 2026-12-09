@@ -101,17 +101,27 @@ for (const aircraft of geometry) {
       (entry) =>
         entry.slug === museumLiverySlug &&
         entry.aircraftSlug === atlasSlug &&
+        entry.airlineSlug === airlineSlug &&
         entry.scope === candidate.scope &&
         (candidate.scope !== "individual-aircraft" ||
           entry.registration === candidate.registration),
     );
+    const { uvVersion } = await json(
+      join(root, "public/models/digital-hangar", slug, "metadata.json"),
+    );
+    if (
+      !uvVersion ||
+      (action === "catalog" && aircraft.uvVersion !== uvVersion)
+    ) {
+      throw Error(`Geometry and catalog UV versions disagree for ${slug}`);
+    }
     const id = `${slug}-${airlineSlug}`;
     const manifest = {
       ...candidate,
       id,
       schemaVersion: 1,
       aircraftSlug: slug,
-      uvVersion: `${slug}-v1`,
+      uvVersion,
       museumLiverySlug: museumEntry?.slug ?? `3d-${id}`,
       textures,
       materialSlots: paintSlots,

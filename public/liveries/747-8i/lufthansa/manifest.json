@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "lufthansa",
+  "nameZh": "汉莎航空",
+  "nameEn": "Lufthansa",
+  "era": "2018–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-747-8i-lufthansa",
+  "brandColor": "#071839",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.lufthansagroup.com/en/company/fleet/lufthansa-and-regional-partners/boeing-747-8.html",
+      "title": "Lufthansa Group Boeing 747-8 fleet profile"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://www.lufthansagroup.com/media/images/unternehmen/flotte/lufthansa/202304_LH_B748_YC_l-ws.png",
+      "title": "Lufthansa Group's standard-design Boeing 747-8I D-ABYC side view"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:D-ABYA_EDDS_2018-02-08.jpg",
+      "title": "Lufthansa's D-ABYA Boeing 747-8I photographed on 8 February 2018"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+      "title": "Lufthansa 2018 logo, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The typography, crane and solid-color split are independently constructed vectors. Commons documents the 2018 crane and wordmark as below the copyright originality threshold and flags the underlying mark as a trademark. The atlas depicts the aircraft editorially. No reference image or logo file was incorporated.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "747-8i-lufthansa",
+  "schemaVersion": 1,
+  "aircraftSlug": "747-8i",
+  "uvVersion": "747-8i-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/747-8i/lufthansa/basecolor-2k.webp",
+      "sha256": "866dbced8d5ff45e4d772980e11aa30b5f0b61716eef72518130b2612095597d",
+      "bytes": 25360,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/747-8i/lufthansa/basecolor-4k.webp",
+      "sha256": "92b0454cfedd17c7f0df782daaecc5f77dcb022852bfc80c7092b35e93c96a33",
+      "bytes": 60018,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/747-8i/lufthansa/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 121786,
+      "sha256": "7888745adaed9c3d57529aef5aaac84f15063913df011415cd70a78e5f97ee80"
+    },
+    "side": {
+      "path": "/liveries/747-8i/lufthansa/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 19016,
+      "sha256": "92beb84ba965124d7d14ca3ff03740b5cd0d349a23018c9311df85989856994d"
+    },
+    "tail": {
+      "path": "/liveries/747-8i/lufthansa/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 23180,
+      "sha256": "0714162c588a55733ee2acbf820e4a72279e10a5d93a9b36c9d3914fc1934f21"
+    }
+  },
+  "preview": "/liveries/747-8i/lufthansa/preview.webp"
+}

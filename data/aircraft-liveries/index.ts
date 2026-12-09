@@ -58,7 +58,10 @@ export interface AircraftLivery {
   verifiedAt: string;
 }
 
-export const aircraftLiveries = catalog as AircraftLivery[];
+export const aircraftLiveries = (catalog as AircraftLivery[]).filter(
+  (livery) =>
+    aircraftAsset(livery.aircraftSlug)?.uvVersion === livery.uvVersion,
+);
 
 export function liveriesForAircraft(slug: string) {
   return aircraftLiveries.filter((livery) => livery.aircraftSlug === slug);

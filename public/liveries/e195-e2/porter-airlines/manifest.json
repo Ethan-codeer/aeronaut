@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "porter-airlines",
+  "nameZh": "波特航空",
+  "nameEn": "Porter Airlines",
+  "era": "2023–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-e195-e2-porter-airlines",
+  "brandColor": "#172e49",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://skiesmag.com/news/porter-airlines-takes-delivery-of-first-2-e195-e2s-from-embraer/",
+      "title": "Porter takes delivery of its first two E195-E2 jets in December 2022 for February 2023 service"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_E195-E2.jpg",
+      "title": "Porter E195-E2 C-GKQS in the standard repeat-tail scheme, April 2024"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Logo.svg",
+      "title": "Porter wordmark, public-domain simple typography with a trademark notice"
+    },
+    {
+      "kind": "rights",
+      "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright",
+      "title": "Canadian Intellectual Property Office copyright guide on one-word titles"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original vector paint and a new diagonal arrangement of the Porter name, outlined in freely licensed DejaVu Sans. The cited existing Porter wordmark is classified as public-domain simple typography. Porter is used to identify the depicted aircraft operator in an editorial museum. Trademark rights remain with their holders.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "e195-e2-porter-airlines",
+  "schemaVersion": 1,
+  "aircraftSlug": "e195-e2",
+  "uvVersion": "e195-e2-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/e195-e2/porter-airlines/basecolor-2k.webp",
+      "sha256": "944bf9b176874be0596f006df18144bf62d99dd0a6cef3fa309bec2a2abadb33",
+      "bytes": 157428,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/e195-e2/porter-airlines/basecolor-4k.webp",
+      "sha256": "76f8140f259554215062f5e52c37bc0097183df8baa6aca96d57089e843a621b",
+      "bytes": 384182,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/e195-e2/porter-airlines/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 126884,
+      "sha256": "93b96ca61449c338934cbf2f8fb0b43965cdfa606136ef0d6cd35ccd45e6e943"
+    },
+    "side": {
+      "path": "/liveries/e195-e2/porter-airlines/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 19242,
+      "sha256": "5dfcdecaff5b29521f24f2d58cb6e571f130c14527b4c7a615d17d1e7cf413bf"
+    },
+    "tail": {
+      "path": "/liveries/e195-e2/porter-airlines/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 48320,
+      "sha256": "ef43c28c822fbdd8abafb54b1f84091921793ea10ab09ca77fe84f0201cfed88"
+    }
+  },
+  "preview": "/liveries/e195-e2/porter-airlines/preview.webp"
+}

@@ -44,7 +44,7 @@ export const liveries = [
     return [
       {
         slug: entry.museumLiverySlug,
-        airlineSlug: entry.airlineSlug,
+        airlineSlug: getAirline(entry.airlineSlug)?.slug ?? null,
         organizationName: entry.nameZh,
         nameEn: entry.nameEn,
         name: `${entry.nameZh} · ${aircraft.model}`,

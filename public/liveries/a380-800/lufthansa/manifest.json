@@ -1,0 +1,88 @@
+{
+  "airlineSlug": "lufthansa",
+  "nameZh": "汉莎航空",
+  "nameEn": "Lufthansa",
+  "era": "May 2024",
+  "registration": "D-AIMC",
+  "scope": "registration-specific",
+  "category": "standard",
+  "museumLiverySlug": "3d-a380-800-lufthansa",
+  "brandColor": "#0a1d3d",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.lufthansa.com/us/en/388",
+      "title": "Lufthansa Airbus A380-800 fleet"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_A380_D-AIMC_Munich_Airport_2024-05-10_p02.jpg",
+      "title": "D-AIMC Blue Crane scheme at Munich Airport, 10 May 2024"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://newsroom.lufthansagroup.com/en/lufthansa-reactivates-airbus-a380/",
+      "title": "Lufthansa newsroom Blue Crane A380 photograph"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_2018.svg",
+      "title": "2018 crane and lettering, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original mesh-specific paint layout with German flag bands and typeset registration. The crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-08",
+  "id": "a380-800-lufthansa",
+  "schemaVersion": 1,
+  "aircraftSlug": "a380-800",
+  "uvVersion": "a380-800-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a380-800/lufthansa/basecolor-2k.webp",
+      "sha256": "33ff4cd1d8a86927e874edea76057369bb593201888915912e0515f502f4ad7e",
+      "bytes": 28226,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a380-800/lufthansa/basecolor-4k.webp",
+      "sha256": "bba3c8151997015d66fa8861398a7e9546c9073faf3b90413d2a3e4a010e07a2",
+      "bytes": 66210,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a380-800/lufthansa/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 120700,
+      "sha256": "332b8c3fce8deee07d6d1354e54b153301bd551fbc43e0940660889bd101c24d"
+    },
+    "side": {
+      "path": "/liveries/a380-800/lufthansa/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 21568,
+      "sha256": "9222e52c1c77d00a3cb369e158457058bf472b8195558163e1bb616660a29cf0"
+    },
+    "tail": {
+      "path": "/liveries/a380-800/lufthansa/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 25854,
+      "sha256": "4a36fe5a973f562e2d25ffb3600239d128186c7dc31b28b2514f2a77ee1fd930"
+    }
+  },
+  "preview": "/liveries/a380-800/lufthansa/preview.webp"
+}

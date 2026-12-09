@@ -1,0 +1,85 @@
+{
+  "airlineSlug": "air-canada",
+  "nameZh": "加拿大航空",
+  "nameEn": "Air Canada",
+  "era": "2017 fleet identity; 787-9 reference photographed in April 2018",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-787-9-air-canada",
+  "brandColor": "#1c1e22",
+  "design": "白色机身配黑色风挡周边、机腹、短舱和垂尾。红色枫叶圆标分布在前机身与垂尾。",
+  "story": "根据 2018 年伦敦希思罗拍摄的 Air Canada 787-9 C-FVLX 核对布局。展品呈现机队标准外观，采用共用的 787-9 GEnx 几何。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:C-FVLX_(aircraft)",
+      "title": "Air Canada Boeing 787-9 C-FVLX, MSN 38356 / line 668 aircraft record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:C-FVLX_06042018LHR_(40648721404).jpg",
+      "title": "Air Canada C-FVLX 787-9 with the 2017 identity at Heathrow, 6 April 2018"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+      "title": "Air Canada logo vector, Commons PD-textlogo with Canadian originality context and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The UV composition is original. The Air Canada lettering and red maple rondel use outline geometry from the Commons PD-textlogo entry, whose Canadian originality and trademark notices apply. The reference image is not redistributed. This editorial fleet-standard atlas carries no registration and does not certify an individual engine serial or fit.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-09",
+  "id": "787-9-air-canada",
+  "schemaVersion": 1,
+  "aircraftSlug": "787-9",
+  "uvVersion": "787-9-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/787-9/air-canada/basecolor-2k.webp",
+      "sha256": "3521ffc9f9c8b61bd957cce836af19e29cbe8bbde40d8c880043fae276287c4e",
+      "bytes": 24962,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/787-9/air-canada/basecolor-4k.webp",
+      "sha256": "c093005109c6fd48b5f2debf23fdece4680c1c924f886bb0e1b7b4cce7e490e1",
+      "bytes": 59356,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/787-9/air-canada/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 121000,
+      "sha256": "c19423514f63e1314aea5b4f99524cea44fd5a37731fe271d58b34e6155db35d"
+    },
+    "side": {
+      "path": "/liveries/787-9/air-canada/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 19290,
+      "sha256": "7d28bac7f292e5ea28d842a04826f3b9346c7410ad1e90cfa5ba2203735e3f08"
+    },
+    "tail": {
+      "path": "/liveries/787-9/air-canada/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 26980,
+      "sha256": "3839778d18de8c96540e5aee24b3e327fc510b9645d1c3005384eb630ef4d493"
+    }
+  },
+  "preview": "/liveries/787-9/air-canada/preview.webp"
+}
