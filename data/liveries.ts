@@ -9,8 +9,6 @@ export interface Livery {
   organizationName?: string;
   country?: string;
   nameEn?: string;
-  modelId?: string;
-  liveryId?: string;
   concept?: boolean;
   manufacturer: string;
   scope: "fleet-standard" | "individual-aircraft";

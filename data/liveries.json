@@ -1306,18 +1306,16 @@
     "category": "概念涂装",
     "aircraftModel": "Airbus A320neo",
     "aircraftSlug": "a320neo",
-    "modelId": "aeronaut-a320neo-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/a320neo-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1325,8 +1323,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1349,18 +1347,16 @@
     "category": "概念涂装",
     "aircraftModel": "Airbus A350-900",
     "aircraftSlug": "a350-900",
-    "modelId": "aeronaut-a350-900-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/a350-900-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1368,8 +1364,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1392,18 +1388,16 @@
     "category": "概念涂装",
     "aircraftModel": "Airbus A380-800",
     "aircraftSlug": "a380-800",
-    "modelId": "aeronaut-a380-800-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/a380-800-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1411,8 +1405,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1435,18 +1429,16 @@
     "category": "概念涂装",
     "aircraftModel": "Boeing 737 MAX 8",
     "aircraftSlug": "737-max-8",
-    "modelId": "aeronaut-737-max-8-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/737-max-8-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1454,8 +1446,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1478,18 +1470,16 @@
     "category": "概念涂装",
     "aircraftModel": "Boeing 787-9",
     "aircraftSlug": "787-9",
-    "modelId": "aeronaut-787-9-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/787-9-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1497,8 +1487,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1521,18 +1511,16 @@
     "category": "概念涂装",
     "aircraftModel": "COMAC C919",
     "aircraftSlug": "c919",
-    "modelId": "aeronaut-c919-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/c919-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1540,8 +1528,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",
@@ -1564,18 +1552,16 @@
     "category": "概念涂装",
     "aircraftModel": "Embraer E195-E2",
     "aircraftSlug": "e195-e2",
-    "modelId": "aeronaut-e195-e2-schematic-v13",
-    "liveryId": "aeronaut-ocean",
     "concept": true,
     "design": "原创深海蓝与青绿色材质分区；展示图由对应机型的简化 3D 教学外形渲染生成。",
-    "story": "Concept Livery：这是 AERONAUT 为互动教学模型创作的概念外观，不代表真实航空公司、制造商官方展示或历史运营涂装。配色通过机体材质实现，示意模型不是厂商工程模型；在机型百科中可查看同一模型并切换可用的原创配色。",
+    "story": "这款配色来自 AERONAUT 早期的互动教学项目。这里保留当时的概念渲染图，记录原创设计。",
     "period": null,
     "periodNote": "2026 年本站原创概念设计；无真实运营使用期。",
     "registration": null,
     "photoDate": null,
     "media": {
       "file": "/models/atlas/e195-e2-poster.webp",
-      "source": "/models/atlas/model-source.mjs",
+      "source": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs",
       "license": "CC0-1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "attribution": "AERONAUT — original geometry with OpenAI Codex assistance"
@@ -1583,8 +1569,8 @@
     "mediaStatus": "original-render",
     "sources": [
       {
-        "label": "对应模型与原创来源",
-        "url": "/models/atlas/model-source.mjs"
+        "label": "历史建模脚本",
+        "url": "https://github.com/Ethan-codeer/aeronaut/blob/v1.4.1/scripts/v13-models.mjs"
       },
       {
         "label": "原创模型与材质许可",

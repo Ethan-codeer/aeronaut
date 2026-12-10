@@ -1,0 +1,90 @@
+{
+  "airlineSlug": "helvetic-airways",
+  "nameZh": "赫尔维蒂航空",
+  "nameEn": "Helvetic Airways",
+  "era": "2021 fleet identity on the E195-E2",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-e195-e2-helvetic-airways",
+  "brandColor": "#e9242a",
+  "design": "白色机身、灰色字标和向机尾抬升的红色涂装。红色垂尾上有白色瑞士十字。",
+  "story": "参考 2022 年在苏黎世拍摄的 HB-AZI。赫尔维蒂航空于 2021 年接收 E195-E2。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.helvetic.com/en/fleet",
+      "title": "Helvetic Airways lists the 134-seat Embraer E195-E2"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:HB-AZI_@_ZRH,_2022-05-09.jpg",
+      "title": "Helvetic E195-E2 HB-AZI in white and red at Zürich on 9 May 2022"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Helvetic_Logo_2019_red.svg",
+      "title": "Helvetic Airways type-only identity, Commons PD-textlogo and trademark notice"
+    },
+    {
+      "kind": "rights",
+      "url": "https://www.wipo.int/wipolex/en/text/436070",
+      "title": "Swiss Coat of Arms Protection Act, Articles 1, 2 and 10 on the cross, shield and non-misleading use of public signs"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The gray titles use the Commons PD-textlogo outlines and remain subject to trademark rights. The original sweep and equal-arm white cross reproduce the Swiss carrier’s aircraft paint. The cross appears without a triangular shield and falls within the Swiss public-sign provisions for non-misleading use of flags and emblems in Article 10.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "e195-e2-helvetic-airways",
+  "schemaVersion": 1,
+  "aircraftSlug": "e195-e2",
+  "uvVersion": "e195-e2-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/e195-e2/helvetic-airways/basecolor-2k.webp",
+      "sha256": "4393590f975c8bd90e3c891d5464e729fea3468700fdf784174c63c97134ad41",
+      "bytes": 20870,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/e195-e2/helvetic-airways/basecolor-4k.webp",
+      "sha256": "2efc143f987b15a9ee3cdaeb4785c73c398949cfe7d155de4c5e8a5e73732540",
+      "bytes": 46312,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/e195-e2/helvetic-airways/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 126276,
+      "sha256": "15363290227cb7a7b6ca8e5294539123b848c8a6fbd8c112c1e7a79cce859545"
+    },
+    "side": {
+      "path": "/liveries/e195-e2/helvetic-airways/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18220,
+      "sha256": "26104a3be29c6e17c39eb5c50b89aabd95b4885a3b2ec6e8c7dec0e558e149ec"
+    },
+    "tail": {
+      "path": "/liveries/e195-e2/helvetic-airways/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 44518,
+      "sha256": "bb598e003572de1da77377c0b6d95981bacb5a1db55de97b80d82e3593495c21"
+    }
+  },
+  "preview": "/liveries/e195-e2/helvetic-airways/preview.webp"
+}

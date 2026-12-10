@@ -84,10 +84,8 @@ export default async function Livery({
               </Link>
             ))}
             {l.aircraftSlug && (
-              <Link
-                href={`/atlas/${l.aircraftSlug}${l.modelId ? "#aircraft-3d" : ""}`}
-              >
-                对应机型与 3D 探索 ↗
+              <Link href={`/atlas/${l.aircraftSlug}`}>
+                对应机型百科 ↗
               </Link>
             )}
             <Link href="/academy/tails">看机尾猜航司 ↗</Link>
@@ -103,7 +101,7 @@ export default async function Livery({
             {l.concept
               ? "原创概念涂装，不代表真实运营"
               : l.scope === "fleet-standard"
-                ? "机队标准涂装（照片为代表机型）"
+                ? `机队标准涂装${l.media ? "（照片为代表机型）" : ""}`
                 : "特定飞机或特别主题涂装"}
           </p>
           {l.photoDate && (

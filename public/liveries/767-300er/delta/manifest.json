@@ -1,0 +1,95 @@
+{
+  "airlineSlug": "delta",
+  "nameZh": "达美航空",
+  "nameEn": "Delta Air Lines",
+  "era": "2011 年实拍所见的原翼尖机队涂装",
+  "scope": "fleet-standard",
+  "category": "historical",
+  "registration": null,
+  "museumLiverySlug": "3d-767-300er-delta",
+  "brandColor": "#14294d",
+  "design": "白色机身、前舱窗上方的 Widget 标志、深蓝色短舱和红蓝垂尾。",
+  "story": "这套机队涂装依据 2011 年仍使用原翼尖的 GE CF6 动力 767-332ER 摄影资料绘制，保留了后来加装翼梢小翼前的外形。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "title": "Delta Air Lines Boeing 767-300ER fleet",
+      "url": "https://www.delta.com/us/en/aircraft/boeing/767-300er"
+    },
+    {
+      "kind": "fleet",
+      "title": "FAA Registry N1603, 767-332 with GE CF6-80 engines",
+      "url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?nNumberTxt=1603"
+    },
+    {
+      "kind": "appearance",
+      "title": "N1603, original wingtip, Amsterdam, 8 October 2011",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_767-300;_N1603@AMS;08.10.2011_620ah_(6298653588).jpg"
+    },
+    {
+      "kind": "appearance",
+      "title": "N1603 front quarter, blue CF6 cowls and title placement",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_767-300;_N1603@AMS;08.10.2011_620ak_(6298125397).jpg"
+    },
+    {
+      "kind": "rights",
+      "title": "Wikimedia Commons Delta logo.svg, simple geometry and typography (PD-textlogo; trademark)",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original UV layout drawn from visual references. The Delta wordmark and simple Widget shapes use Wikimedia Commons' PD-textlogo artwork; the trademark remains with its owner. Reference photographs are cited only.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "767-300er-delta",
+  "schemaVersion": 1,
+  "aircraftSlug": "767-300er",
+  "uvVersion": "767-300er-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/767-300er/delta/basecolor-2k.webp",
+      "sha256": "7e0118a1b336a0a9879832bd8e09b124e531088aa9a4a28b93f267f8126adeec",
+      "bytes": 26218,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/767-300er/delta/basecolor-4k.webp",
+      "sha256": "d0a4c5e1606ecdd90633aba084cb15aede83c92eda1d08eba393a2c362818013",
+      "bytes": 59282,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/767-300er/delta/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 122110,
+      "sha256": "cdfa97a50d1614acabb60ef9696e2f1128bc0bfcacc0726af09e02c74bc57c21"
+    },
+    "side": {
+      "path": "/liveries/767-300er/delta/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18416,
+      "sha256": "5cfab1ee8e7999cd119f67ee881453a706d363f5b5a8c10c0f04b86188e20534"
+    },
+    "tail": {
+      "path": "/liveries/767-300er/delta/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 28326,
+      "sha256": "99c12b3b67418189670aa69b68ff1246b28d2c1f06a158f171ff317d49bd2db1"
+    }
+  },
+  "preview": "/liveries/767-300er/delta/preview.webp"
+}

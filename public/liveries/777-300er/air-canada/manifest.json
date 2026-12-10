@@ -1,0 +1,90 @@
+{
+  "airlineSlug": "air-canada",
+  "nameZh": "加拿大航空",
+  "nameEn": "Air Canada",
+  "era": "2017 fleet identity; photographed on C-FIUR in July 2019 and June 2023",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-777-300er-air-canada",
+  "brandColor": "#171a20",
+  "design": "白色机身、黑色风挡周边与低位机腹，配黑色 GE90 短舱及红色枫叶垂尾。",
+  "story": "采用 2019 年希思罗和 2023 年苏黎世两侧拍摄的加拿大航空 777-300ER C-FIUR 核对涂装。机库重现 2017 年启用的标准机队外观。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:C-FIUR_(aircraft)",
+      "title": "Air Canada C-FIUR Boeing 777-333ER aircraft record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:C-FIUR_03072019LHR_(48315502226).jpg",
+      "title": "C-FIUR photographed port side at London Heathrow on 3 July 2019"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:28_C-FIUR_ZRH_180623.jpg",
+      "title": "C-FIUR photographed starboard side at Zurich on 18 June 2023"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+      "title": "Air Canada logo, PD-textlogo with Canadian originality and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The UV composition is original. The lettering and maple rondel use outline geometry from the Commons PD-textlogo entry, whose Canadian originality and trademark notices apply. The source photographs are used for placement reference and are not redistributed. This fleet-standard atlas omits the registration, fleet number, and small maintenance markings.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "777-300er-air-canada",
+  "schemaVersion": 1,
+  "aircraftSlug": "777-300er",
+  "uvVersion": "777-300er-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/777-300er/air-canada/basecolor-2k.webp",
+      "sha256": "ccb1315bf6d89bea6942f06170aff180bdecdb1e95be49be73a547385672ea00",
+      "bytes": 31504,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/777-300er/air-canada/basecolor-4k.webp",
+      "sha256": "4d1c3298887fe7d77fd8dc42b0fa5c3c9d849e238a06bc9d0219acda9beaa1da",
+      "bytes": 73028,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/777-300er/air-canada/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 124946,
+      "sha256": "ab0ae3c7765432a7a4578bc66dffaf387feb1a08227fc39f469aa55585dcc8f2"
+    },
+    "side": {
+      "path": "/liveries/777-300er/air-canada/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18028,
+      "sha256": "255c53a8d1c65e33ad794e25406a65ce332cb0ac09aced04f142c52bdfe7fdfd"
+    },
+    "tail": {
+      "path": "/liveries/777-300er/air-canada/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 29742,
+      "sha256": "975cdebbb9cbbbd38ce3f2746b8a7ea6ef28278fc1b40ca71caaa61004af83ac"
+    }
+  },
+  "preview": "/liveries/777-300er/air-canada/preview.webp"
+}

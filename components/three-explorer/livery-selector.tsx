@@ -4,26 +4,19 @@ import { useState } from "react";
 import Link from "next/link";
 import {
   liveryRightsStatement,
+  liveryKey,
   type AircraftLivery,
 } from "@/data/aircraft-liveries";
 import styles from "./livery-selector.module.css";
-
-export type ConceptLivery = {
-  id: string;
-  name: string;
-  colors: { paint: string; accent: string };
-};
 
 const labels = {
   standard: "标准",
   special: "特别",
   historical: "历史",
-  concept: "概念",
 };
 
 export function LiverySelector({
   real,
-  concepts,
   active,
   loading,
   error,
@@ -31,7 +24,6 @@ export function LiverySelector({
   onRetry,
 }: {
   real: AircraftLivery[];
-  concepts: ConceptLivery[];
   active: string;
   loading: string | null;
   error: string;
@@ -39,21 +31,18 @@ export function LiverySelector({
   onRetry: () => void;
 }) {
   const [category, setCategory] = useState<keyof typeof labels | "all">("all");
-  const selected = real.find((livery) => livery.airlineSlug === active);
+  const selected = real.find((livery) => liveryKey(livery) === active);
   const choices = real.filter(
     (livery) => category === "all" || category === livery.category,
   );
   const categories = [...new Set(real.map((livery) => livery.category))];
-  const showConcepts =
-    concepts.length > 0 && (category === "all" || category === "concept");
-
-  if (!real.length && !concepts.length) return null;
+  if (!real.length) return null;
 
   return (
     <section className={styles.selector} aria-label="飞机涂装">
       <div className={styles.heading}>
         <h3>飞机涂装</h3>
-        {categories.length + Number(concepts.length > 0) > 1 && (
+        {categories.length > 1 && (
           <label>
             分类
             <select
@@ -68,9 +57,6 @@ export function LiverySelector({
                   {labels[name]}
                 </option>
               ))}
-              {concepts.length > 0 && (
-                <option value="concept">{labels.concept}</option>
-              )}
             </select>
           </label>
         )}
@@ -87,8 +73,8 @@ export function LiverySelector({
           <button
             type="button"
             key={livery.id}
-            aria-pressed={active === livery.airlineSlug}
-            onClick={() => onSelect(livery.airlineSlug)}
+            aria-pressed={active === liveryKey(livery)}
+            onClick={() => onSelect(liveryKey(livery))}
           >
             <img
               alt=""
@@ -106,29 +92,11 @@ export function LiverySelector({
             </span>
           </button>
         ))}
-        {showConcepts &&
-          concepts.map((entry) => (
-            <button
-              type="button"
-              key={entry.id}
-              aria-pressed={active === entry.id}
-              onClick={() => onSelect(entry.id)}
-            >
-              <span>
-                <i
-                  aria-hidden="true"
-                  style={{ backgroundColor: entry.colors.paint }}
-                />
-                {entry.name}
-              </span>
-              <small>原创概念配色</small>
-            </button>
-          ))}
       </div>
       {loading && (
         <p role="status">
           正在载入{" "}
-          {real.find((entry) => entry.airlineSlug === loading)?.nameZh ??
+          {real.find((entry) => liveryKey(entry) === loading)?.nameZh ??
             "涂装"}
           …
         </p>
@@ -149,7 +117,7 @@ export function LiverySelector({
           </Link>
         </p>
       )}
-      {real.length > 0 && <small lang="en">{liveryRightsStatement}</small>}
+      <small lang="en">{liveryRightsStatement}</small>
     </section>
   );
 }

@@ -1,0 +1,80 @@
+[
+  {
+    "airlineSlug": "delta",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "era": "A330-900 机队标准涂装，2019 年起",
+    "scope": "fleet-standard",
+    "category": "standard",
+    "registration": null,
+    "museumLiverySlug": null,
+    "brandColor": "#14294d",
+    "design": "白色机身、红色 Widget 标志与午夜蓝标题，配深蓝发动机、翼尖和垂尾；机腹也有达美字样。",
+    "story": "这是达美航空在 A330-900 上采用的机队标准涂装。模型按 Trent 7000 发动机和 A330neo 后掠翼尖的布局绘制。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "Delta Air Lines A330-900 fleet specifications, Rolls-Royce Trent 7000",
+        "url": "https://www.delta.com/us/en/aircraft/airbus/a330-900"
+      },
+      {
+        "kind": "appearance",
+        "title": "N401DZ right side at CDG, August 2023",
+        "url": "https://commons.wikimedia.org/wiki/File:N401DZ_@_CDG,_2023-08-06.jpg"
+      },
+      {
+        "kind": "appearance",
+        "title": "N415DX left side, wingtip and belly at Boston, June 2025",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N415DX_departing_Boston_June_2025_1.jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Wikimedia Commons Delta logo.svg, simple geometry and typography (PD-textlogo; trademark)",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout drawn from visual references. The Delta wordmark and simple Widget shapes use Wikimedia Commons' PD-textlogo artwork; the trademark remains with its owner. Reference photographs are cited only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "airlineSlug": "condor",
+    "nameZh": "神鹰航空 · Island",
+    "nameEn": "Condor Island",
+    "era": "D-ANRA 的 2022 年 Island 涂装",
+    "scope": "individual-aircraft",
+    "category": "special",
+    "registration": "D-ANRA",
+    "museumLiverySlug": null,
+    "brandColor": "#009b69",
+    "design": "绿白条纹环绕机身并延伸至垂尾。黑色 condor 字样位于前舱窗下方，圆形标识出现在机头、垂尾与白色发动机短舱。",
+    "story": "D-ANRA 是装备 Trent 7000 的 Airbus A330-941。Island 是神鹰航空以度假目的地为主题的条纹配色之一。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "D-ANRA Airbus A330-941, serial 1998 and Rolls-Royce Trent 7000",
+        "url": "https://commons.wikimedia.org/wiki/Category:D-ANRA_(aircraft)"
+      },
+      {
+        "kind": "appearance",
+        "title": "D-ANRA Island green livery right side and nacelles",
+        "url": "https://commons.wikimedia.org/wiki/File:D-ANRA_AIRCRAFT_Airbus_A330-941.jpg"
+      },
+      {
+        "kind": "appearance",
+        "title": "Condor newsroom appearance reference for its green A330neo",
+        "url": "https://commons.wikimedia.org/wiki/File:Csm_condor-a330neo-island_e8158c3abe.jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Condor 2022 wordmark and monogram, Commons PD-textlogo and trademark notice",
+        "url": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout of parallel rectangular green and white bands. The Condor wordmark and geometric monogram use the public-domain textlogo source. Trademark rights remain with Condor. Appearance photos are cited only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
+  }
+]

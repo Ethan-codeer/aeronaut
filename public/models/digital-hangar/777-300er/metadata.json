@@ -1,0 +1,75 @@
+{
+  "slug": "777-300er",
+  "name": "Boeing 777-300ER",
+  "license": "CC0-1.0",
+  "uvVersion": "777-300er-v1",
+  "dimensions": {
+    "length": 73.86,
+    "span": 64.8,
+    "height": 18.5,
+    "diameter": 6.2
+  },
+  "sources": [
+    {
+      "title": "Boeing 777-200LR/-300ER/777F Airplane Characteristics for Airport Planning, Rev G, sections 2.2.2, 2.3.2, 2.7 and 7.3",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+      "evidence": "Boeing's three-view gives 73.86 m overall length, 73.08 m fuselage length, 64.80 m span, 6.20 m shell width and depth, 21.53 m tail span, 10.97 m main gear span, 31.22 m wheelbase and an inlet at station 25.76 m. The model uses 18.50 m for nominal height within the published parked range."
+    },
+    {
+      "title": "GE Aerospace GE90 engine, GE90-115B product and installation",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge90",
+      "evidence": "GE confirms the GE90-115B installation on the 777-300ER and shows its nacelle and composite fan arrangement."
+    },
+    {
+      "title": "Swiss 777-300ER exterior at Geneva, Wikimedia Commons photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Boeing_777-300ER,_Geneva_Airport,_Le_Grand-Saconnex_(BL7C0540).jpg",
+      "evidence": "Reference for cockpit framing, nacelle silhouette and three-axle main gear; no image content is included in the model."
+    }
+  ],
+  "notes": [
+    "The 777-300ER has a full-diameter single-deck pressure shell, six cockpit panes and a broad tapered tail cone.",
+    "The 64.80 m swept wing includes independently editable raked tips, with no upright winglets.",
+    "The GE90-115B installation has an enlarged round inlet, a 22-blade fan, a smooth bypass lip and a separate hot-stream nozzle.",
+    "Each main bogie has three axles and six wheels. Five cabin door pairs distinguish the passenger -300ER model.",
+    "Skin stations and wing outlines were sampled from Boeing reference views. Airfoil thickness, parked flex, detailed seals and internal shapes are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 6.09,
+      "triangles": 285224,
+      "bytes": 2691008,
+      "sha256": "a44e8dcdcfe8f56d9a6f351a97bd3c7c17978da918f6ea8800a730d9ad59c83e",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 2.07,
+      "triangles": 128484,
+      "bytes": 1288272,
+      "sha256": "cc7986940854b275a84d8b4fbcad032a7212512ea06c7042393aa2813fa077cd",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}

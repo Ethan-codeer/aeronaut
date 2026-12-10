@@ -58,7 +58,6 @@ export interface ExplorerHandle {
   autoRotate: (enabled: boolean) => void;
   selectPart: (part: string | null) => void;
   setLivery: (asset: BaseColorAsset | null) => Promise<boolean>;
-  setPalette: (colors: Record<string, string>) => boolean;
   display: (mode: DisplayMode) => void;
   dispose: () => void;
 }
@@ -690,30 +689,6 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
           emit(true);
         }
         return applied;
-      },
-      setPalette(colors) {
-        if (disposed || !paint.size) return false;
-        const body = colors.AeronautPaint;
-        const accent = colors.AeronautAccent;
-        if (
-          ![body, accent].every((color) => /^#[0-9a-f]{6}$/i.test(color ?? ""))
-        )
-          return false;
-        void textures.select(null);
-        for (const material of paintMaterials()) {
-          if (
-            material.name === "paint_fuselage" ||
-            material.name === "paint_engine"
-          )
-            material.color.set(body);
-          if (
-            material.name === "paint_vertical_tail" ||
-            material.name === "paint_winglet"
-          )
-            material.color.set(accent);
-        }
-        schedule();
-        return true;
       },
       zoom(factor) {
         if (disposed) return;

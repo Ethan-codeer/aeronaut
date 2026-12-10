@@ -165,5 +165,54 @@
     "rightsNote": "The UV composition is original. The Air Canada lettering and red maple rondel use outline geometry from the Commons PD-textlogo entry, whose Canadian originality and trademark notices apply. The reference image is not redistributed. This editorial fleet-standard atlas carries no registration and does not certify an individual engine serial or fit.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-09"
+  },
+  {
+    "airlineSlug": "klm",
+    "nameZh": "荷兰皇家航空",
+    "nameEn": "KLM Royal Dutch Airlines",
+    "era": "2015 fleet identity on the 787-9",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#00a1e4",
+    "design": "天蓝色上机身由一条深蓝色细带与白色机腹分隔。前机身采用白色公司字标，白色垂尾及短舱配天蓝色皇冠。",
+    "story": "参考 KLM 首架 787-9 PH-BHA 在 2016 年和 2017 年的照片。KLM 和该机的资料均确认使用 GEnx-1B。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://boeing.mediaroom.com/2015-11-14-Boeing-KLM-Royal-Dutch-Airlines-Celebrate-Delivery-of-Airlines-First-787-Dreamliner",
+        "title": "Boeing announces delivery of KLM’s first 787-9 in November 2015"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://news.klm.com/air-france-klm-selects-general-electrics-genx-1b-engine-to-power-its-boeing-787-fleet/",
+        "title": "Air France–KLM confirms the GE GEnx-1B installation for its 787-9 fleet"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://www.jetphotos.com/info/787-36113",
+        "title": "PH-BHA airframe record identifies its GEnx-1B engines"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Royal_Dutch_Airlines,_Boeing_787-9,_PH-BHA.jpg",
+        "title": "KLM 787-9 PH-BHA in the fleet-standard scheme, March 2016"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_787-9_PH-BHA_at_Schiphol_02-10-2017_(PIC_1609).jpg",
+        "title": "Opposite side of PH-BHA at Schiphol, October 2017"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+        "title": "KLM crown and initials, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The sky-blue and navy paint fields were drawn for this UV atlas. The KLM crown and initials use independent circle, cross and simple letter geometry. The Royal Dutch Airlines wordmark uses outlined Liberation Sans lettering. Commons identifies the mark as public-domain text and simple geometry. Trademark rights remain applicable.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
   }
 ]

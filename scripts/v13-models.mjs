@@ -2,7 +2,7 @@
 import * as T from 'three';
 import {Document, NodeIO} from '@gltf-transform/core';
 import {weld,dedup,prune} from '@gltf-transform/functions';
-import {writeFile,mkdir,copyFile} from 'node:fs/promises';
+import {writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 const specs=[
  {slug:'a320neo',name:'Airbus A320neo',length:37.57,span:35.8,height:11.76,r:1.975,engines:2,fan:1.16,tip:'sharklet',gear:2},
@@ -13,7 +13,7 @@ const specs=[
  {slug:'c919',name:'COMAC C919',length:38.9,span:35.8,height:11.95,r:1.98,engines:2,fan:1.15,tip:'curved',gear:2,mask:true},
  {slug:'e195-e2',name:'Embraer E195-E2',length:41.5,span:35.12,height:10.9,r:1.505,engines:2,fan:1.05,tip:'raked',gear:2},
 ];
-const directory='public/models/atlas'; await mkdir(directory,{recursive:true});
+const directory='assets/legacy-atlas'; await mkdir(directory,{recursive:true});
 const manifest=[];
 for(const s of specs){
  const doc=new Document(),buffer=doc.createBuffer(),scene=doc.createScene(s.name), buckets=new Map();
@@ -108,9 +108,8 @@ for(const s of specs){
  for(const[key,geometries]of buckets){const[part,mat]=key.split('|');partNames.add(part);const arrays={POSITION:[],NORMAL:[]};for(const g of geometries){arrays.POSITION.push(...g.attributes.position.array);arrays.NORMAL.push(...g.attributes.normal.array);}const primitive=doc.createPrimitive().setMaterial(mats[mat]);for(const[semantic,list]of Object.entries(arrays))primitive.setAttribute(semantic,doc.createAccessor().setType('VEC3').setArray(new Float32Array(list)).setBuffer(buffer));scene.addChild(doc.createNode(part+'_'+mat).setExtras({partId:part}).setMesh(doc.createMesh(part+'_'+mat).addPrimitive(primitive)));}
  await doc.transform(weld(),dedup(),prune()); const bytes=await new NodeIO().writeBinary(doc);await writeFile(`${directory}/${s.slug}.glb`,bytes);
  const triangles=doc.getRoot().listMeshes().reduce((n,m)=>n+m.listPrimitives().reduce((a,p)=>a+(p.getIndices()?.getCount()??p.getAttribute('POSITION').getCount())/3,0),0);
- manifest.push({aircraftSlug:s.slug,id:'aeronaut-'+s.slug+'-schematic-v13',name:s.name,kind:'原创简化教学外形 / Original schematic exterior',modelUrl:`/models/atlas/${s.slug}.glb`,url:`/models/atlas/${s.slug}.glb`,bytes:bytes.byteLength,sha256:createHash('sha256').update(bytes).digest('hex'),textures:0,triangles,drawCalls:buckets.size,parts:[...partNames],posterUrl:`/models/atlas/${s.slug}-poster.webp`,license:'CC0-1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',source:'/models/atlas/model-source.mjs',author:'AERONAUT — original geometry with OpenAI Codex assistance',dimensionsMetres:{length:L,wingspan:S,height:s.height},dimensionSource:'Existing Aircraft Atlas manufacturer-linked dimensional records; source URLs remain on aircraft page.',orientation:{up:'+Y',nose:'+Z'},capabilities:{meshHighlight:true,animations:false,liverySwitch:true},limitations:['按公开总体尺寸制作的简化教学外形，非厂商工程模型；局部曲面、发动机、翼型和起落架经过简化。','Original schematic geometry; not an OEM/certification/maintenance model.','无可用运动铰链或动画；不提供舵面和起落架运动。','材质色块为原创 Concept Livery，不代表真实航司、制造商展示或历史运营涂装。'],liveries:[{id:'aeronaut-ocean',name:'AERONAUT Ocean — Concept Livery',concept:true,colors:{paint:'#032d49',accent:'#05a6b8'}},{id:'aeronaut-sunset',name:'AERONAUT Sunset — Concept Livery',concept:true,colors:{paint:'#42344d',accent:'#ed9d46'}}]});
+ manifest.push({aircraftSlug:s.slug,id:'aeronaut-'+s.slug+'-schematic-v13',name:s.name,kind:'原创简化教学外形 / Original schematic exterior',archivePath:`${directory}/${s.slug}.glb`,bytes:bytes.byteLength,sha256:createHash('sha256').update(bytes).digest('hex'),textures:0,triangles,drawCalls:buckets.size,parts:[...partNames],posterUrl:`/models/atlas/${s.slug}-poster.webp`,license:'CC0-1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/',source:'scripts/v13-models.mjs',author:'AERONAUT — original geometry with OpenAI Codex assistance',dimensionsMetres:{length:L,wingspan:S,height:s.height},dimensionSource:'Existing Aircraft Atlas manufacturer-linked dimensional records; source URLs remain on aircraft page.',orientation:{up:'+Y',nose:'+Z'},capabilities:{meshHighlight:true,animations:false,liverySwitch:false},limitations:['按公开总体尺寸制作的简化教学外形，非厂商工程模型；局部曲面、发动机、翼型和起落架经过简化。','Original schematic geometry; not an OEM/certification/maintenance model.','无可用运动铰链或动画；不提供舵面和起落架运动。','材质色块为原创 Concept Livery，不代表真实航司、制造商展示或历史运营涂装。']});
  console.log(s.slug,bytes.byteLength,triangles,buckets.size);
 }
 await writeFile('data/atlas-models.json',JSON.stringify(manifest,null,2)+'\n');
-await copyFile('scripts/v13-models.mjs',directory+'/model-source.mjs');
 await writeFile(directory+'/LICENSE.txt','Generated geometry and original concept paint schemes: CC0-1.0.\nhttps://creativecommons.org/publicdomain/zero/1.0/legalcode\nGenerator source: MIT (AERONAUT contributors). Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to inclusion of this copyright and permission notice. THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. No third-party geometry, airline logos, or image textures used.\nAircraft names identify the educational subject only; no manufacturer endorsement.\n');

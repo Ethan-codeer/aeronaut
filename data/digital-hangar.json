@@ -52,6 +52,58 @@
     }
   },
   {
+    "slug": "767-300er",
+    "name": "Boeing 767-300ER",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "uvVersion": "767-300er-v1",
+    "variants": {
+      "balanced": {
+        "bytes": 1123536,
+        "sha256": "00697d0d01db3f9ab6f495df38a5afc427750d605797663c6468b79f5f25ffee",
+        "triangles": 111300,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 2347124,
+        "sha256": "47169510658b39f82ac62537e8ade721a541b9c11dc2edff6628493060e413c0",
+        "triangles": 248620,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "777-300er",
+    "name": "Boeing 777-300ER",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "uvVersion": "777-300er-v1",
+    "variants": {
+      "balanced": {
+        "bytes": 1288272,
+        "sha256": "cc7986940854b275a84d8b4fbcad032a7212512ea06c7042393aa2813fa077cd",
+        "triangles": 128484,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 2691008,
+        "sha256": "a44e8dcdcfe8f56d9a6f351a97bd3c7c17978da918f6ea8800a730d9ad59c83e",
+        "triangles": 285224,
+        "textures": 0
+      }
+    }
+  },
+  {
     "slug": "787-9",
     "name": "Boeing 787-9 Dreamliner",
     "renders": [
@@ -99,6 +151,58 @@
         "bytes": 1820156,
         "sha256": "29e1e879b67a33c0af166cab1e3e12620d9822997665c0930fc8a706844e95c2",
         "triangles": 174904,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "a321xlr",
+    "name": "Airbus A321XLR",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "uvVersion": "a321xlr-v1",
+    "variants": {
+      "balanced": {
+        "bytes": 858960,
+        "sha256": "c8f19ffbce7f262213b38c36bf77c5f06b1b973d288aed7983053fafdd2de775",
+        "triangles": 80156,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 1941620,
+        "sha256": "e34d3af2ffeefc76fb3a8d8e6ac40e16a2aeed28d67bedfbaf2c0dcc9399825a",
+        "triangles": 190268,
+        "textures": 0
+      }
+    }
+  },
+  {
+    "slug": "a330-900",
+    "name": "Airbus A330-900",
+    "renders": [
+      "front-quarter.webp",
+      "side.webp",
+      "front.webp",
+      "top.webp",
+      "rear-quarter.webp"
+    ],
+    "uvVersion": "a330-900-v1",
+    "variants": {
+      "balanced": {
+        "bytes": 1159436,
+        "sha256": "1c375b0b292ff03ea141b154aeea3395cb9dc5b5507610d47dda23ecb9b9d5bc",
+        "triangles": 114608,
+        "textures": 0
+      },
+      "ultra": {
+        "bytes": 2601372,
+        "sha256": "038beacf47a28bcace81772dfb94ee32be31119988dd976a9da3f1636a28f68f",
+        "triangles": 269026,
         "textures": 0
       }
     }

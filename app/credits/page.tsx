@@ -12,7 +12,8 @@ export default function Credits() {
       <section className="paper-panel reading-panel">
         <h2>数字机库模型与涂装授权</h2>
         <p>
-          V1.4 的八款 Blender 原创客机外观、展示涂装及渲染图采用 CC0 1.0。
+          数字机库的 Blender 原创几何、中性材质及白模渲染图采用 CC0 1.0。
+          航司涂装的来源及权利说明列在涂装详情中。
           各机型的 3D 页面列出几何资料与尺寸来源。开发者性能调试继续使用旧版
           FlightGear 747-8I，适用 GPL-2.0-only。
         </p>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1024" viewBox="0 0 2048 1024">
+  <title>Delta Boeing 767-300ER — Widget, original wing</title>
+  <desc>Original placement on the Blender UV template. Widget and Delta lettering geometry adapted from Wikimedia Commons File:Delta logo.svg (PD-textlogo, trademark).</desc>
+  <defs>
+
+    <g id="widget">
+      <path fill="#98002e" d="M185.7 137.6l-89.3-43V0Z M192.8 154l-96.4-40.7V154Z"/>
+      <path fill="#e31837" d="M7.1 137.6 96.4 0v94.6Z M0 154h96.4v-40.7Z"/>
+    </g>
+    <g id="letters">
+      <path d="M268.1 137.6h43.3c44.6 0 71.1-23.1 71.1-61.4S356 14.9 311.4 14.9h-43.3Zm27.4-101.4h15.9c28.9 0 43.4 14.3 43.4 40s-14.5 40-43.4 40h-15.9Z"/>
+      <path d="M475.7 84.4h52.1V63.1h-52.1V36.2h58.9V14.9h-86.4v122.7h88.3v-21.3h-60.8Z"/>
+      <path d="M692.7 116.3h-52.9V14.9h-27.5v122.7h80.4Z M840.7 14.9H730.6v21.3h41.2v101.4h27.6V36.2h41.3Z"/>
+      <path d="M1000 137.6h-28.7l-12-30.7h-49.9l-12 30.7h-26.8l51.3-123.2h27.7Zm-48.5-52.1-17.1-43.6-17.2 43.6Z" fill-rule="evenodd"/>
+    </g>
+    <g id="titles" fill="#162940"><use href="#widget"/><use href="#letters"/></g>
+    <g id="flag">
+      <rect width="19.5" height="10.3" fill="#fff"/>
+      <path d="M0 .4H19.5M0 2H19.5M0 3.6H19.5M0 5.2H19.5M0 6.8H19.5M0 8.4H19.5M0 10H19.5" stroke="#b31942" stroke-width=".79"/>
+      <rect width="7.8" height="5.55" fill="#24356a"/>
+      <path d="M1 1H6.8M1 2H6.8M1 3H6.8M1 4H6.8" stroke="white" stroke-width=".32" stroke-dasharray=".4 .65"/>
+    </g>
+    <path id="belly" d="M233 208V189C305 175 397 174 505 173L1246 173C1404 173 1508 184 1511 200V208Z"/>
+    <g id="tail-pattern">
+      <path fill="#e32134" d="M496 527H676L735 576L679 590L630 615L496 550Z"/>
+      <path fill="#a11332" d="M631 615L735 576L704 683L660 746H646Z"/>
+      <path fill="#d71d32" d="M496 573L620 650L633 747H601L496 621Z"/>
+    </g>
+    <clipPath id="fin-port"><rect x="24" y="440" width="464" height="305"/></clipPath>
+    <clipPath id="fin-starboard"><rect x="504" y="440" width="464" height="305"/></clipPath>
+    <clipPath id="belly-port"><rect x="24" y="151" width="2000" height="59"/></clipPath>
+    <clipPath id="belly-starboard"><rect x="24" y="355" width="2000" height="55"/></clipPath>
+    <g id="belly-titles" fill="#fff" transform="translate(567 174) scale(.69 .362)">
+      <path d="M0 137.6 96.4 0l96.4 137.6-96.4-41.1Z"/>
+      <use href="#letters"/>
+    </g>
+  </defs>
+  <rect width="2048" height="1024" fill="#fbfbfc"/>
+  <g fill="#14294d">
+    <use href="#belly"/>
+    <use href="#belly" transform="translate(2048 200) scale(-1 1)"/>
+    <path d="M24 440h464v304H24Z M504 440h464v304H504Z"/>
+    <path d="M992 440h476v196H992Z M1502 440h476v196h-476Z"/>
+  </g>
+  <g clip-path="url(#fin-port)"><use href="#tail-pattern" transform="translate(992 0) scale(-1 1)"/></g>
+  <g clip-path="url(#fin-starboard)"><use href="#tail-pattern"/></g>
+  <use href="#titles" transform="translate(270 75) scale(0.250 .106)"/>
+  <use href="#titles" transform="translate(1528 275) scale(0.250 .106)"/>
+  <use href="#flag" transform="translate(1356 93) scale(1 .57)"/>
+  <use href="#flag" transform="translate(692 293) scale(-1 .57)"/>
+</svg>

@@ -146,5 +146,96 @@
     "rightsNote": "The dated CFM A320-251N references establish the standard paint. Redistribution clearance for the red-and-blue swallow device is unresolved.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "sas",
+    "nameZh": "北欧航空",
+    "nameEn": "SAS Scandinavian Airlines",
+    "era": "2019–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#143788",
+    "design": "银白色机身、前段浅灰 SAS 字标与蓝色后机身，尾翼保留白色 SAS 字标。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:SE-ROY_(aircraft)",
+        "title": "SAS SE-ROY CFM A320-251N airframe record"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:SE-RUC_(aircraft)",
+        "title": "SAS SE-RUC CFM A320-251N airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-ROY,_Airbus_A320-251N_(49581186022).jpg",
+        "title": "Anna Zvereva, SE-ROY in the 2019 silver and blue livery"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-RUC,_Airbus_A320-251N.jpg",
+        "title": "Starboard appearance of SAS A320-251N SE-RUC"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Scandinavian_Airlines_logo.svg",
+        "title": "SAS letterform logo, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The silver and blue paint fields and Nordic flag colors are original to this UV layout. The SAS letters follow the cited public-domain textlogo. SAS retains trademark rights to its marks.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "airlineSlug": "airasia",
+    "nameZh": "亚洲航空",
+    "nameEn": "AirAsia",
+    "era": "2016-era red scheme",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#ce1430",
+    "design": "红色机身主体与尾翼，搭配白色机鼻、尾段斜带和大型 airasia.com 字样。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.cfmaeroengines.com/press-articles/airasia-takes-delivery-of-its-first-leap-1a-powered-a320neo",
+        "title": "CFM International, AirAsia first LEAP-1A A320neo delivery in September 2016"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:9M-AGA_(aircraft)",
+        "title": "AirAsia A320-251N 9M-AGA airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:9M-AGA_(30224719374).jpg",
+        "title": "AirAsia A320-251N 9M-AGA in November 2016"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Air_Asia_Airbus_A320Neo_9M-AGE.jpg",
+        "title": "Starboard appearance of AirAsia A320-251N 9M-AGE"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:AirAsia_Airbus_A320neo_9M-AGF_Kota_Kinabalu_2024_(01).jpg",
+        "title": "Underside appearance of AirAsia A320-251N 9M-AGF in 2024"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo.svg",
+        "title": "AirAsia brush-script text and circle, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original model-specific red and white paint fields and independently typeset website titles. The italic brush lettering uses the cited public-domain textlogo. AirAsia retains its trademark rights.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
   }
 ]

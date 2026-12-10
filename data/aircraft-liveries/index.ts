@@ -27,6 +27,7 @@ export interface AircraftLivery {
   id: string;
   aircraftSlug: string;
   airlineSlug: string;
+  liverySlug?: string;
   nameZh: string;
   nameEn: string;
   era: string;
@@ -67,10 +68,14 @@ export function liveriesForAircraft(slug: string) {
   return aircraftLiveries.filter((livery) => livery.aircraftSlug === slug);
 }
 
+export function liveryKey(livery: AircraftLivery) {
+  return livery.liverySlug ?? livery.airlineSlug;
+}
+
 export function liveryExplorerUrl(livery: AircraftLivery) {
   const query = new URLSearchParams({
     aircraft: livery.aircraftSlug,
-    livery: livery.airlineSlug,
+    livery: liveryKey(livery),
     quality: "balanced",
   });
   return `/lab/3d-explorer?${query}`;
@@ -81,7 +86,7 @@ export function readExplorerQuery(query: string) {
   const asset = aircraftAsset(params.get("aircraft") ?? "");
   if (!asset) return null;
   const livery = liveriesForAircraft(asset.slug).find(
-    (entry) => entry.airlineSlug === params.get("livery"),
+    (entry) => liveryKey(entry) === params.get("livery"),
   );
   const quality: ModelQuality =
     params.get("quality") === "ultra" ? "ultra" : "balanced";

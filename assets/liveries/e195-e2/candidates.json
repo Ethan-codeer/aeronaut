@@ -65,20 +65,39 @@
     "airlineSlug": "helvetic-airways",
     "nameZh": "赫尔维蒂航空",
     "nameEn": "Helvetic Airways",
-    "era": "2021–present",
+    "era": "2021 fleet identity on the E195-E2",
     "registration": null,
     "scope": "fleet-standard",
     "category": "standard",
     "museumLiverySlug": null,
     "brandColor": "#e9242a",
+    "design": "白色机身、灰色字标和向机尾抬升的红色涂装。红色垂尾上有白色瑞士十字。",
+    "story": "参考 2022 年在苏黎世拍摄的 HB-AZI。赫尔维蒂航空于 2021 年接收 E195-E2。",
     "sources": [
-      { "kind": "fleet", "url": "https://www.helvetic.com/en/fleet", "title": "Helvetic Airways lists the E195-E2 and its 134-seat cabin" },
-      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:HB-AZI_@_ZRH,_2022-05-09.jpg", "title": "Helvetic E195-E2 HB-AZI in white with red aft fuselage and Swiss cross, May 2022" },
-      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:Helvetic_Logo_2019_red.svg", "title": "Helvetic wordmark rights record" }
+      {
+        "kind": "fleet",
+        "url": "https://www.helvetic.com/en/fleet",
+        "title": "Helvetic Airways lists the 134-seat Embraer E195-E2"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:HB-AZI_@_ZRH,_2022-05-09.jpg",
+        "title": "Helvetic E195-E2 HB-AZI in white and red at Zürich on 9 May 2022"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Helvetic_Logo_2019_red.svg",
+        "title": "Helvetic Airways type-only identity, Commons PD-textlogo and trademark notice"
+      },
+      {
+        "kind": "rights",
+        "url": "https://www.wipo.int/wipolex/en/text/436070",
+        "title": "Swiss Coat of Arms Protection Act, Articles 1, 2 and 10 on the cross, shield and non-misleading use of public signs"
+      }
     ],
-    "rightsStatus": "pending-review",
-    "rightsNote": "The uniform red fin and white cross are reproduced geometrically in the proof. Swiss public-sign rules and treatment of the stylized Helvetic lettering require review.",
+    "rightsStatus": "cleared",
+    "rightsNote": "The gray titles use the Commons PD-textlogo outlines and remain subject to trademark rights. The original sweep and equal-arm white cross reproduce the Swiss carrier’s aircraft paint. The cross appears without a triangular shield and falls within the Swiss public-sign provisions for non-misleading use of flags and emblems in Article 10.",
     "verificationStatus": "verified",
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   }
 ]

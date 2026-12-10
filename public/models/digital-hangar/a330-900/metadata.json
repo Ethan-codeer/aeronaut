@@ -1,0 +1,84 @@
+{
+  "slug": "a330-900",
+  "name": "Airbus A330-900",
+  "license": "CC0-1.0",
+  "uvVersion": "a330-900-v1",
+  "dimensions": {
+    "length": 63.69,
+    "span": 64,
+    "height": 16.79,
+    "diameter": 5.64
+  },
+  "sources": [
+    {
+      "title": "Airbus A330-900 technical specifications",
+      "url": "https://www.aircraft.airbus.com/en/aircraft/a330/a330-900",
+      "evidence": "63.69 m length, 64.00 m span, 16.79 m height, 5.64 m fuselage width and Trent 7000 engines."
+    },
+    {
+      "title": "Airbus A330 Aircraft Characteristics, December 2026, figure 2-2-0-991-011-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf#page=66",
+      "evidence": "A330-900 side, front and plan views, 62.84 m fuselage shell, wing and tail profiles, 19.40 m tailplane span and nacelle station."
+    },
+    {
+      "title": "Airbus A330-900 ground clearances, figure 2-3-0-991-035-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf#page=77",
+      "evidence": "Door placement and representative fuselage, nacelle and swept wingtip ground clearances."
+    },
+    {
+      "title": "Airbus A330-900 landing gear footprint, figure 7-2-0-991-055-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf",
+      "evidence": "10.684 m main gear center track, 1.981 m axle spacing, 1.397 m wheel track and 1400 mm main tires."
+    },
+    {
+      "title": "Rolls-Royce Trent 7000 product description",
+      "url": "https://www.rolls-royce.com/products-and-services/civil-aerospace/widebody/trent-7000.aspx",
+      "evidence": "Trent 7000 engine configuration and external reference imagery."
+    }
+  ],
+  "notes": [
+    "Independently sampled A330-900 pressure shell with a wide constant-section barrel, four cabin doors per side and an upswept tail cone.",
+    "The 63.69 m overall length reaches the trailing corner of the horizontal stabilizer. The fuselage ends at 62.84 m.",
+    "The wing has a swept trailing-edge break, four flap-track fairings per side and blended wingtip extensions that sweep aft as they turn up.",
+    "The Trent 7000 installation has a separate fan cowl, bypass nozzle, exposed exhaust plug and pylon. Airfoils, fairing sections, nacelle surfaces and representative windows are visual approximations."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 49.61,
+      "triangles": 269026,
+      "bytes": 2601372,
+      "sha256": "038beacf47a28bcace81772dfb94ee32be31119988dd976a9da3f1636a28f68f",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 8,
+      "triangles": 114608,
+      "bytes": 1159436,
+      "sha256": "1c375b0b292ff03ea141b154aeea3395cb9dc5b5507610d47dda23ecb9b9d5bc",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 12,
+    "width": 1200,
+    "height": 750
+  }
+}

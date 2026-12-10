@@ -1,0 +1,96 @@
+{
+  "airlineSlug": "lufthansa",
+  "liverySlug": "lufthansa-retro",
+  "nameZh": "汉莎航空 60 周年复古",
+  "nameEn": "Lufthansa 60th Anniversary Retro",
+  "era": "2015 anniversary repaint",
+  "registration": "D-ABYT",
+  "scope": "individual-aircraft",
+  "category": "special",
+  "museumLiverySlug": "3d-747-8i-lufthansa-retro",
+  "brandColor": "#153b73",
+  "design": "深蓝色窗线贯穿机身，搭配浅灰机腹、黑色雷达罩和蓝底黄圆鹤标。",
+  "story": "D-ABYT 于 2015 年以复古涂装加入机队，纪念汉莎战后恢复运营 60 周年。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:D-ABYT_(Boeing_747-8)",
+      "title": "Boeing 747-830 D-ABYT, construction number 37844 and line number 1513"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://www.airlinereporter.com/2015/02/photos-lufthansa-paints-boeing-747-8-intercontinental-retro-livery/",
+      "title": "Lufthansa paint-hangar photos and February 2015 anniversary livery report"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_(Retro_livery)_Boeing_747-8_(D-ABYT)_at_Frankfurt_Airport.jpg",
+      "title": "D-ABYT in the retro livery, viewed from the starboard side"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Deutsche_Lufthansa_Boeing_747-830_Intercontinental_D-ABYT_(retro_livery)_at_JFK_Airport.jpg",
+      "title": "D-ABYT in the retro livery at John F. Kennedy International Airport"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_(Crane).svg",
+      "title": "Lufthansa circular crane, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original blue cheatline, gray lower-fuselage geometry, yellow disks, simple titles and registration. The crane was independently drawn using simple geometry in line with the Commons PD-textlogo record. The Lufthansa mark remains subject to applicable trademark rights and identifies the aircraft editorially.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "747-8i-lufthansa-retro",
+  "schemaVersion": 1,
+  "aircraftSlug": "747-8i",
+  "uvVersion": "747-8i-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/747-8i/lufthansa-retro/basecolor-2k.webp",
+      "sha256": "cfc6d76ad69739856dd24f9f64d5726f780d03a8bc8a8c87e544ae774a06291e",
+      "bytes": 29768,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/747-8i/lufthansa-retro/basecolor-4k.webp",
+      "sha256": "6510386796f541bfde44448c651445bf26c7ab7b986706fc866217dbf537947b",
+      "bytes": 65182,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/747-8i/lufthansa-retro/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 122762,
+      "sha256": "ace44bd865c72417f967e1f27ac93566ac9eda2279dbda43213ee4900ccad6fa"
+    },
+    "side": {
+      "path": "/liveries/747-8i/lufthansa-retro/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 19642,
+      "sha256": "bf0cbba318082d938ba8199a876bc258c6ea4e86423a60817ba6ca4db27a4476"
+    },
+    "tail": {
+      "path": "/liveries/747-8i/lufthansa-retro/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 34416,
+      "sha256": "498deb5871d57f4bb5e3cea6c389a4c328caa1cb072cd5c6c54ff767a73e1741"
+    }
+  },
+  "preview": "/liveries/747-8i/lufthansa-retro/preview.webp"
+}

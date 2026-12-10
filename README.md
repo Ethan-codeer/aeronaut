@@ -1,8 +1,8 @@
 # AERONAUT V1.4.1 — Beyond the White
 
-数字机库收录八款经精修的 Blender 客机，并提供按机型核实的真实航司涂装。3D Explorer 和机型百科默认按需加载 Balanced 模型，可切换 Ultra、Studio、Clay 和 Wireframe，也可直接查看五个视角的渲染图。
+数字机库收录与机型百科对应的十二款 Blender 客机。3D Explorer 和机型百科默认按需加载 Balanced 模型，可切换 Ultra、Studio、Clay 和 Wireframe，并提供五个角度的静态渲染图。3D 查看器提供中性白模和已核实的真实航司涂装，早期概念设计收录于涂装博物馆的静态档案。
 
-[V1.4.1 交付与回滚](docs/v1.4.1/RELEASE-REPORT.md) · [V1.4 资产库](docs/V1.4-DIGITAL-HANGAR.md) · [V1.3 交付记录](docs/V1.3-DELIVERY.md)
+[数字机库扩编与涂装记录](docs/DIGITAL-HANGAR-EXPANSION.md) · [V1.4.1 交付与回滚](docs/v1.4.1/RELEASE-REPORT.md) · [V1.4 资产库](docs/V1.4-DIGITAL-HANGAR.md) · [V1.3 交付记录](docs/V1.3-DELIVERY.md)
 
 ## 历史：V1.2
 

@@ -5,14 +5,26 @@ import {
   liveries,
   getLiveryOrganization,
   getLiveryCountry,
+  type Livery,
 } from "@/data/liveries";
-import { airlines, getAirline } from "@/data/airlines";
+import { getAirline } from "@/data/airlines";
 import { getAircraft } from "@/data/aircraft";
 import { aircraftLiveries } from "@/data/aircraft-liveries";
 import { LicensedPhoto } from "./licensed-photo";
-const rendersByMuseumSlug = new Map(
-  aircraftLiveries.map((entry) => [entry.museumLiverySlug, entry.preview]),
+const modelsByMuseumSlug = new Map(
+  aircraftLiveries.map((entry) => [entry.museumLiverySlug, entry]),
 );
+
+function airlineSlug(livery: Livery) {
+  return livery.airlineSlug ?? modelsByMuseumSlug.get(livery.slug)?.airlineSlug;
+}
+
+const operatorChoices = new Map<string, string>();
+for (const livery of liveries) {
+  const slug = airlineSlug(livery);
+  if (slug && !operatorChoices.has(slug))
+    operatorChoices.set(slug, getLiveryOrganization(livery));
+}
 
 export function LiveryGallery() {
   const [query, setQuery] = useState("");
@@ -27,7 +39,7 @@ export function LiveryGallery() {
       l.manufacturer ??
       (l.aircraftSlug ? getAircraft(l.aircraftSlug)?.manufacturer : undefined);
     return (
-      (airline === "全部" || l.airlineSlug === airline) &&
+      (airline === "全部" || airlineSlug(l) === airline) &&
       (country === "全部" || getLiveryCountry(l) === country) &&
       (era === "全部" || l.era === era) &&
       (manufacturer === "全部" || maker === manufacturer) &&
@@ -88,13 +100,11 @@ export function LiveryGallery() {
           航空公司
           <select value={airline} onChange={(e) => setAirline(e.target.value)}>
             <option value="全部">全部</option>
-            {airlines
-              .filter((a) => liveries.some((l) => l.airlineSlug === a.slug))
-              .map((a) => (
-                <option key={a.slug} value={a.slug}>
-                  {a.nameZh}
-                </option>
-              ))}
+            {[...operatorChoices].map(([slug, name]) => (
+              <option key={slug} value={slug}>
+                {name}
+              </option>
+            ))}
           </select>
         </label>
         <label>
@@ -122,7 +132,7 @@ export function LiveryGallery() {
       </p>
       <div className="explore-grid">
         {items.map((l) => {
-          const render = rendersByMuseumSlug.get(l.slug);
+          const render = modelsByMuseumSlug.get(l.slug)?.preview;
           return (
             <article className="livery-card" key={l.slug}>
               {render && !l.media ? (

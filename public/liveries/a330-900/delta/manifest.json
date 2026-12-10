@@ -1,0 +1,90 @@
+{
+  "airlineSlug": "delta",
+  "nameZh": "达美航空",
+  "nameEn": "Delta Air Lines",
+  "era": "A330-900 机队标准涂装，2019 年起",
+  "scope": "fleet-standard",
+  "category": "standard",
+  "registration": null,
+  "museumLiverySlug": "3d-a330-900-delta",
+  "brandColor": "#14294d",
+  "design": "白色机身、红色 Widget 标志与午夜蓝标题，配深蓝发动机、翼尖和垂尾；机腹也有达美字样。",
+  "story": "这是达美航空在 A330-900 上采用的机队标准涂装。模型按 Trent 7000 发动机和 A330neo 后掠翼尖的布局绘制。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "title": "Delta Air Lines A330-900 fleet specifications, Rolls-Royce Trent 7000",
+      "url": "https://www.delta.com/us/en/aircraft/airbus/a330-900"
+    },
+    {
+      "kind": "appearance",
+      "title": "N401DZ right side at CDG, August 2023",
+      "url": "https://commons.wikimedia.org/wiki/File:N401DZ_@_CDG,_2023-08-06.jpg"
+    },
+    {
+      "kind": "appearance",
+      "title": "N415DX left side, wingtip and belly at Boston, June 2025",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N415DX_departing_Boston_June_2025_1.jpg"
+    },
+    {
+      "kind": "rights",
+      "title": "Wikimedia Commons Delta logo.svg, simple geometry and typography (PD-textlogo; trademark)",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original UV layout drawn from visual references. The Delta wordmark and simple Widget shapes use Wikimedia Commons' PD-textlogo artwork; the trademark remains with its owner. Reference photographs are cited only.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a330-900-delta",
+  "schemaVersion": 1,
+  "aircraftSlug": "a330-900",
+  "uvVersion": "a330-900-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a330-900/delta/basecolor-2k.webp",
+      "sha256": "c452728b8c6956d6dcb06fecea3c86e01fce52269f89ace6beb7d1913f88ad29",
+      "bytes": 32028,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a330-900/delta/basecolor-4k.webp",
+      "sha256": "12a8a3b3f96d78f431a3db3dff62c527700033146b2c65cf97d666978d4d472c",
+      "bytes": 70076,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a330-900/delta/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 120764,
+      "sha256": "2f351fe8dbd8a4af8c899c0b893f781a7a18d5bf7e1ce31cd8783001b3163d84"
+    },
+    "side": {
+      "path": "/liveries/a330-900/delta/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18160,
+      "sha256": "16ac29e6061b397d7c3396b8a2146d36b65c0d4e5e8ae714652a7575e5d90cdd"
+    },
+    "tail": {
+      "path": "/liveries/a330-900/delta/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 30724,
+      "sha256": "f5496270ad934bf61df489b5c191cc0c1d9743a61b05b45b06ea203811617551"
+    }
+  },
+  "preview": "/liveries/a330-900/delta/preview.webp"
+}

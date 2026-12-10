@@ -93,6 +93,101 @@
     "preview": "/liveries/737-max-8/icelandair/preview.webp"
   },
   {
+    "airlineSlug": "air-canada",
+    "nameZh": "加拿大航空",
+    "nameEn": "Air Canada",
+    "era": "2017 fleet identity on the 737-8",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-737-max-8-air-canada",
+    "brandColor": "#1c1e22",
+    "design": "白色机身配黑色风挡周边、机腹、短舱与垂尾。红色枫叶圆标位于两侧前机身和垂尾。",
+    "story": "C-FSDB 在 2018 年和 2023 年的照片显示了两侧布局。展品以 LEAP-1B 版 737-8 呈现这一代加航标准涂装。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://airlinegeeks.com/2017/11/01/air-canada-rolls-first-boeing-737-max-out-of-paint-shop/",
+        "title": "First Air Canada 737 MAX 8 emerges wearing the 2017 paint scheme"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://www.safran-group.com/products-services/leap-1b-new-generation-engine-single-aisle-commercial-jets",
+        "title": "Safran confirms LEAP-1B is the only engine offered on the Boeing 737 MAX"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:C-FSDB_29042018LHR_(41861298341).jpg",
+        "title": "Air Canada 737 MAX 8 C-FSDB at Heathrow on 29 April 2018"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:C-FSDB_Boeing_737-Max_8_Air_Canada_SJU_21.1.23_(54326437697).jpg",
+        "title": "Opposite side of Air Canada C-FSDB at San Juan in January 2023"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+        "title": "Air Canada typography and maple rondel, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original Blender UV layout and paint fields. The lettering and maple rondel use the Commons PD-textlogo outlines. The Canadian flag is constructed from simple fields and the same maple outline. The airline marks identify the operator in the editorial exhibit and remain subject to applicable trademark rights.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "737-max-8-air-canada",
+    "schemaVersion": 1,
+    "aircraftSlug": "737-max-8",
+    "uvVersion": "737-max-8-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/737-max-8/air-canada/basecolor-2k.webp",
+        "sha256": "f54295f823b202cebedef390e654d5d8035e6514098484cb01fce1be99b4e852",
+        "bytes": 25662,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/737-max-8/air-canada/basecolor-4k.webp",
+        "sha256": "522f0247fbdb865f0d76578ca2958a3e66fee429469819707f1e47eae4d0a98c",
+        "bytes": 58880,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/737-max-8/air-canada/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 121480,
+        "sha256": "c617451628a3af68135497e1862c2843522be53f9a5fabee8bda1470b96407ba"
+      },
+      "side": {
+        "path": "/liveries/737-max-8/air-canada/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20520,
+        "sha256": "a5da515c9f4f0eba519f64f7dca9ad6a99b4ca365f9770013d8535f7a5cc0dd5"
+      },
+      "tail": {
+        "path": "/liveries/737-max-8/air-canada/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 27320,
+        "sha256": "47f13415568e602465ba4a513746251c4065a4654537642f70d376d10746a33a"
+      }
+    },
+    "preview": "/liveries/737-max-8/air-canada/preview.webp"
+  },
+  {
     "airlineSlug": "lufthansa",
     "nameZh": "汉莎航空",
     "nameEn": "Lufthansa",
@@ -274,6 +369,387 @@
     "preview": "/liveries/747-8i/korean-air/preview.webp"
   },
   {
+    "airlineSlug": "lufthansa",
+    "liverySlug": "lufthansa-retro",
+    "nameZh": "汉莎航空 60 周年复古",
+    "nameEn": "Lufthansa 60th Anniversary Retro",
+    "era": "2015 anniversary repaint",
+    "registration": "D-ABYT",
+    "scope": "individual-aircraft",
+    "category": "special",
+    "museumLiverySlug": "3d-747-8i-lufthansa-retro",
+    "brandColor": "#153b73",
+    "design": "深蓝色窗线贯穿机身，搭配浅灰机腹、黑色雷达罩和蓝底黄圆鹤标。",
+    "story": "D-ABYT 于 2015 年以复古涂装加入机队，纪念汉莎战后恢复运营 60 周年。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:D-ABYT_(Boeing_747-8)",
+        "title": "Boeing 747-830 D-ABYT, construction number 37844 and line number 1513"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://www.airlinereporter.com/2015/02/photos-lufthansa-paints-boeing-747-8-intercontinental-retro-livery/",
+        "title": "Lufthansa paint-hangar photos and February 2015 anniversary livery report"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_(Retro_livery)_Boeing_747-8_(D-ABYT)_at_Frankfurt_Airport.jpg",
+        "title": "D-ABYT in the retro livery, viewed from the starboard side"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Deutsche_Lufthansa_Boeing_747-830_Intercontinental_D-ABYT_(retro_livery)_at_JFK_Airport.jpg",
+        "title": "D-ABYT in the retro livery at John F. Kennedy International Airport"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_(Crane).svg",
+        "title": "Lufthansa circular crane, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original blue cheatline, gray lower-fuselage geometry, yellow disks, simple titles and registration. The crane was independently drawn using simple geometry in line with the Commons PD-textlogo record. The Lufthansa mark remains subject to applicable trademark rights and identifies the aircraft editorially.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "747-8i-lufthansa-retro",
+    "schemaVersion": 1,
+    "aircraftSlug": "747-8i",
+    "uvVersion": "747-8i-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/747-8i/lufthansa-retro/basecolor-2k.webp",
+        "sha256": "cfc6d76ad69739856dd24f9f64d5726f780d03a8bc8a8c87e544ae774a06291e",
+        "bytes": 29768,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/747-8i/lufthansa-retro/basecolor-4k.webp",
+        "sha256": "6510386796f541bfde44448c651445bf26c7ab7b986706fc866217dbf537947b",
+        "bytes": 65182,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/747-8i/lufthansa-retro/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 122762,
+        "sha256": "ace44bd865c72417f967e1f27ac93566ac9eda2279dbda43213ee4900ccad6fa"
+      },
+      "side": {
+        "path": "/liveries/747-8i/lufthansa-retro/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 19642,
+        "sha256": "bf0cbba318082d938ba8199a876bc258c6ea4e86423a60817ba6ca4db27a4476"
+      },
+      "tail": {
+        "path": "/liveries/747-8i/lufthansa-retro/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 34416,
+        "sha256": "498deb5871d57f4bb5e3cea6c389a4c328caa1cb072cd5c6c54ff767a73e1741"
+      }
+    },
+    "preview": "/liveries/747-8i/lufthansa-retro/preview.webp"
+  },
+  {
+    "airlineSlug": "delta",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "era": "2011 年实拍所见的原翼尖机队涂装",
+    "scope": "fleet-standard",
+    "category": "historical",
+    "registration": null,
+    "museumLiverySlug": "3d-767-300er-delta",
+    "brandColor": "#14294d",
+    "design": "白色机身、前舱窗上方的 Widget 标志、深蓝色短舱和红蓝垂尾。",
+    "story": "这套机队涂装依据 2011 年仍使用原翼尖的 GE CF6 动力 767-332ER 摄影资料绘制，保留了后来加装翼梢小翼前的外形。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "Delta Air Lines Boeing 767-300ER fleet",
+        "url": "https://www.delta.com/us/en/aircraft/boeing/767-300er"
+      },
+      {
+        "kind": "fleet",
+        "title": "FAA Registry N1603, 767-332 with GE CF6-80 engines",
+        "url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberResult?nNumberTxt=1603"
+      },
+      {
+        "kind": "appearance",
+        "title": "N1603, original wingtip, Amsterdam, 8 October 2011",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_767-300;_N1603@AMS;08.10.2011_620ah_(6298653588).jpg"
+      },
+      {
+        "kind": "appearance",
+        "title": "N1603 front quarter, blue CF6 cowls and title placement",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_767-300;_N1603@AMS;08.10.2011_620ak_(6298125397).jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Wikimedia Commons Delta logo.svg, simple geometry and typography (PD-textlogo; trademark)",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout drawn from visual references. The Delta wordmark and simple Widget shapes use Wikimedia Commons' PD-textlogo artwork; the trademark remains with its owner. Reference photographs are cited only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "767-300er-delta",
+    "schemaVersion": 1,
+    "aircraftSlug": "767-300er",
+    "uvVersion": "767-300er-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/767-300er/delta/basecolor-2k.webp",
+        "sha256": "7e0118a1b336a0a9879832bd8e09b124e531088aa9a4a28b93f267f8126adeec",
+        "bytes": 26218,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/767-300er/delta/basecolor-4k.webp",
+        "sha256": "d0a4c5e1606ecdd90633aba084cb15aede83c92eda1d08eba393a2c362818013",
+        "bytes": 59282,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/767-300er/delta/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 122110,
+        "sha256": "cdfa97a50d1614acabb60ef9696e2f1128bc0bfcacc0726af09e02c74bc57c21"
+      },
+      "side": {
+        "path": "/liveries/767-300er/delta/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18416,
+        "sha256": "5cfab1ee8e7999cd119f67ee881453a706d363f5b5a8c10c0f04b86188e20534"
+      },
+      "tail": {
+        "path": "/liveries/767-300er/delta/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 28326,
+        "sha256": "99c12b3b67418189670aa69b68ff1246b28d2c1f06a158f171ff317d49bd2db1"
+      }
+    },
+    "preview": "/liveries/767-300er/delta/preview.webp"
+  },
+  {
+    "airlineSlug": "air-canada",
+    "nameZh": "加拿大航空",
+    "nameEn": "Air Canada",
+    "era": "2017 fleet identity; photographed on C-FIUR in July 2019 and June 2023",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-777-300er-air-canada",
+    "brandColor": "#171a20",
+    "design": "白色机身、黑色风挡周边与低位机腹，配黑色 GE90 短舱及红色枫叶垂尾。",
+    "story": "采用 2019 年希思罗和 2023 年苏黎世两侧拍摄的加拿大航空 777-300ER C-FIUR 核对涂装。机库重现 2017 年启用的标准机队外观。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:C-FIUR_(aircraft)",
+        "title": "Air Canada C-FIUR Boeing 777-333ER aircraft record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:C-FIUR_03072019LHR_(48315502226).jpg",
+        "title": "C-FIUR photographed port side at London Heathrow on 3 July 2019"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:28_C-FIUR_ZRH_180623.jpg",
+        "title": "C-FIUR photographed starboard side at Zurich on 18 June 2023"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+        "title": "Air Canada logo, PD-textlogo with Canadian originality and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The UV composition is original. The lettering and maple rondel use outline geometry from the Commons PD-textlogo entry, whose Canadian originality and trademark notices apply. The source photographs are used for placement reference and are not redistributed. This fleet-standard atlas omits the registration, fleet number, and small maintenance markings.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "777-300er-air-canada",
+    "schemaVersion": 1,
+    "aircraftSlug": "777-300er",
+    "uvVersion": "777-300er-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/777-300er/air-canada/basecolor-2k.webp",
+        "sha256": "ccb1315bf6d89bea6942f06170aff180bdecdb1e95be49be73a547385672ea00",
+        "bytes": 31504,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/777-300er/air-canada/basecolor-4k.webp",
+        "sha256": "4d1c3298887fe7d77fd8dc42b0fa5c3c9d849e238a06bc9d0219acda9beaa1da",
+        "bytes": 73028,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/777-300er/air-canada/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 124946,
+        "sha256": "ab0ae3c7765432a7a4578bc66dffaf387feb1a08227fc39f469aa55585dcc8f2"
+      },
+      "side": {
+        "path": "/liveries/777-300er/air-canada/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18028,
+        "sha256": "255c53a8d1c65e33ad794e25406a65ce332cb0ac09aced04f142c52bdfe7fdfd"
+      },
+      "tail": {
+        "path": "/liveries/777-300er/air-canada/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 29742,
+        "sha256": "975cdebbb9cbbbd38ce3f2746b8a7ea6ef28278fc1b40ca71caaa61004af83ac"
+      }
+    },
+    "preview": "/liveries/777-300er/air-canada/preview.webp"
+  },
+  {
+    "airlineSlug": "klm",
+    "nameZh": "荷兰皇家航空",
+    "nameEn": "KLM Royal Dutch Airlines",
+    "era": "Fleet-standard scheme photographed on PH-BVP in 2017 and 2018",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-777-300er-klm",
+    "brandColor": "#00a1e4",
+    "design": "天蓝色上机身与暖白色机腹之间有一条深蓝细带。白色垂尾和 GE90 短舱带有天蓝色皇冠标志。",
+    "story": "参考 PH-BVP 在曼谷和阿姆斯特丹的照片，核对波音 777-300ER 上的机队标准涂装。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.jetphotos.com/info/777-44555",
+        "title": "KLM PH-BVP, Boeing 777-306ER, manufacturer serial number 44555"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge90",
+        "title": "GE Aerospace GE90-115B installation for the Boeing 777-300ER"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_(34385255580).jpg",
+        "title": "PH-BVP starboard paint at Bangkok Suvarnabhumi, 17 May 2017"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_departing_from_Amsterdam_(35335247790).jpg",
+        "title": "PH-BVP port titles and nacelle paint at Schiphol, 3 July 2017"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_(45165840345).jpg",
+        "title": "PH-BVP starboard side in flight at Schiphol, 4 May 2018"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+        "title": "KLM crown and initials, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The sky-blue field and navy belt were drawn for the 777-300ER UV atlas. The KLM crown and initials use independently drawn circles, a cross, and simple letter geometry. Commons identifies that mark as public-domain text and simple geometry. The Royal Dutch Airlines titles use outlined Liberation Sans lettering. Trademark rights remain applicable. Reference photographs are used for placement only. The atlas depicts the fleet scheme and omits registration, aircraft name, and small decals.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "777-300er-klm",
+    "schemaVersion": 1,
+    "aircraftSlug": "777-300er",
+    "uvVersion": "777-300er-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/777-300er/klm/basecolor-2k.webp",
+        "sha256": "1d99826a46a9af2722cbeb91b6743013f0535b2bc09cf3cdcb90ce90f8c101c2",
+        "bytes": 29350,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/777-300er/klm/basecolor-4k.webp",
+        "sha256": "922452b9f98e34f082134001e9a340fd0b6d2177b39c2636cd4dd349e26423e4",
+        "bytes": 68426,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/777-300er/klm/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 127834,
+        "sha256": "548565abb62995dbfed12d2678c0b5d26c1d976993514697f9e62bfc4eaa174c"
+      },
+      "side": {
+        "path": "/liveries/777-300er/klm/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20062,
+        "sha256": "7caff26a324efca8b8ce31471a5c388cd6db6e82df314509730349a69ae393ef"
+      },
+      "tail": {
+        "path": "/liveries/777-300er/klm/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 42382,
+        "sha256": "1e225a815f9d6c88092cda2bf44158c2e0c70141e602eff2e9fc7c15b4e8b633"
+      }
+    },
+    "preview": "/liveries/777-300er/klm/preview.webp"
+  },
+  {
     "airlineSlug": "air-canada",
     "nameZh": "加拿大航空",
     "nameEn": "Air Canada",
@@ -357,6 +833,106 @@
       }
     },
     "preview": "/liveries/787-9/air-canada/preview.webp"
+  },
+  {
+    "airlineSlug": "klm",
+    "nameZh": "荷兰皇家航空",
+    "nameEn": "KLM Royal Dutch Airlines",
+    "era": "2015 fleet identity on the 787-9",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-787-9-klm",
+    "brandColor": "#00a1e4",
+    "design": "天蓝色上机身由一条深蓝色细带与白色机腹分隔。前机身采用白色公司字标，白色垂尾及短舱配天蓝色皇冠。",
+    "story": "参考 KLM 首架 787-9 PH-BHA 在 2016 年和 2017 年的照片。KLM 和该机的资料均确认使用 GEnx-1B。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://boeing.mediaroom.com/2015-11-14-Boeing-KLM-Royal-Dutch-Airlines-Celebrate-Delivery-of-Airlines-First-787-Dreamliner",
+        "title": "Boeing announces delivery of KLM’s first 787-9 in November 2015"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://news.klm.com/air-france-klm-selects-general-electrics-genx-1b-engine-to-power-its-boeing-787-fleet/",
+        "title": "Air France–KLM confirms the GE GEnx-1B installation for its 787-9 fleet"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://www.jetphotos.com/info/787-36113",
+        "title": "PH-BHA airframe record identifies its GEnx-1B engines"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Royal_Dutch_Airlines,_Boeing_787-9,_PH-BHA.jpg",
+        "title": "KLM 787-9 PH-BHA in the fleet-standard scheme, March 2016"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_787-9_PH-BHA_at_Schiphol_02-10-2017_(PIC_1609).jpg",
+        "title": "Opposite side of PH-BHA at Schiphol, October 2017"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+        "title": "KLM crown and initials, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The sky-blue and navy paint fields were drawn for this UV atlas. The KLM crown and initials use independent circle, cross and simple letter geometry. The Royal Dutch Airlines wordmark uses outlined Liberation Sans lettering. Commons identifies the mark as public-domain text and simple geometry. Trademark rights remain applicable.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "787-9-klm",
+    "schemaVersion": 1,
+    "aircraftSlug": "787-9",
+    "uvVersion": "787-9-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/787-9/klm/basecolor-2k.webp",
+        "sha256": "59fe3f6befa6006455c2c24f1ee2486c3b1d0be62571f5146f8ee9f45288b16d",
+        "bytes": 34364,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/787-9/klm/basecolor-4k.webp",
+        "sha256": "03ae4e386243b6a66422f61c80c85a447644ca377ae667483649b0821d17590d",
+        "bytes": 79898,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/787-9/klm/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 125676,
+        "sha256": "d2dd60ce926d2157537d3b79cf3d89e3a4e09afb39a1044a69450b0719eea4a5"
+      },
+      "side": {
+        "path": "/liveries/787-9/klm/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 21940,
+        "sha256": "9fe8c58bfa8c522831ef4f897ecaa78a3a70057d277e1941141f3567309a1daf"
+      },
+      "tail": {
+        "path": "/liveries/787-9/klm/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 39078,
+        "sha256": "b349854f8e9ecde5d26d0b2333a69c3969b42043c9f2594b494251e0a07edfe4"
+      }
+    },
+    "preview": "/liveries/787-9/klm/preview.webp"
   },
   {
     "airlineSlug": "easyjet",
@@ -447,6 +1023,469 @@
     "preview": "/liveries/a320neo/easyjet/preview.webp"
   },
   {
+    "airlineSlug": "sas",
+    "nameZh": "北欧航空",
+    "nameEn": "SAS Scandinavian Airlines",
+    "era": "2019–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a320neo-sas",
+    "brandColor": "#143788",
+    "design": "银白色机身、前段浅灰 SAS 字标与蓝色后机身，尾翼保留白色 SAS 字标。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:SE-ROY_(aircraft)",
+        "title": "SAS SE-ROY CFM A320-251N airframe record"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:SE-RUC_(aircraft)",
+        "title": "SAS SE-RUC CFM A320-251N airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-ROY,_Airbus_A320-251N_(49581186022).jpg",
+        "title": "Anna Zvereva, SE-ROY in the 2019 silver and blue livery"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-RUC,_Airbus_A320-251N.jpg",
+        "title": "Starboard appearance of SAS A320-251N SE-RUC"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Scandinavian_Airlines_logo.svg",
+        "title": "SAS letterform logo, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The silver and blue paint fields and Nordic flag colors are original to this UV layout. The SAS letters follow the cited public-domain textlogo. SAS retains trademark rights to its marks.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a320neo-sas",
+    "schemaVersion": 1,
+    "aircraftSlug": "a320neo",
+    "uvVersion": "a320neo-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a320neo/sas/basecolor-2k.webp",
+        "sha256": "8f44c85961caff8a69e188aa079f61a19d4a21bf4c35a7c9f8e328b2ce923241",
+        "bytes": 28124,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a320neo/sas/basecolor-4k.webp",
+        "sha256": "31b58c047782a4d6afd46631ff49b9fcff79ceb8db20fdd1998f9ee502b339ef",
+        "bytes": 64720,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a320neo/sas/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 95628,
+        "sha256": "a9932d2d0445b8b5453b60807da201c973fdf1adcc6bb3bb091d1c777be324af"
+      },
+      "side": {
+        "path": "/liveries/a320neo/sas/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18602,
+        "sha256": "0fe08e1ba537654e6bf43f0d8752c6daf0c3191ed6899a1ba07500f0a7315b95"
+      },
+      "tail": {
+        "path": "/liveries/a320neo/sas/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 23246,
+        "sha256": "fa7f33f7ba9469a12e4741327d3847cee0ed9d0d75cd1b0d6a8f306e98eb0bae"
+      }
+    },
+    "preview": "/liveries/a320neo/sas/preview.webp"
+  },
+  {
+    "airlineSlug": "airasia",
+    "nameZh": "亚洲航空",
+    "nameEn": "AirAsia",
+    "era": "2016-era red scheme",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a320neo-airasia",
+    "brandColor": "#ce1430",
+    "design": "红色机身主体与尾翼，搭配白色机鼻、尾段斜带和大型 airasia.com 字样。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.cfmaeroengines.com/press-articles/airasia-takes-delivery-of-its-first-leap-1a-powered-a320neo",
+        "title": "CFM International, AirAsia first LEAP-1A A320neo delivery in September 2016"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:9M-AGA_(aircraft)",
+        "title": "AirAsia A320-251N 9M-AGA airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:9M-AGA_(30224719374).jpg",
+        "title": "AirAsia A320-251N 9M-AGA in November 2016"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Air_Asia_Airbus_A320Neo_9M-AGE.jpg",
+        "title": "Starboard appearance of AirAsia A320-251N 9M-AGE"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:AirAsia_Airbus_A320neo_9M-AGF_Kota_Kinabalu_2024_(01).jpg",
+        "title": "Underside appearance of AirAsia A320-251N 9M-AGF in 2024"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo.svg",
+        "title": "AirAsia brush-script text and circle, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original model-specific red and white paint fields and independently typeset website titles. The italic brush lettering uses the cited public-domain textlogo. AirAsia retains its trademark rights.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a320neo-airasia",
+    "schemaVersion": 1,
+    "aircraftSlug": "a320neo",
+    "uvVersion": "a320neo-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a320neo/airasia/basecolor-2k.webp",
+        "sha256": "e09c3817817e81423aabe9286e1712664c2b044ba0807666d391327f2bda35ff",
+        "bytes": 68530,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a320neo/airasia/basecolor-4k.webp",
+        "sha256": "43c0e6224701dae70dd82996ee7d693ee6fe1371325cad816764f5926fc81613",
+        "bytes": 151962,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a320neo/airasia/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 102032,
+        "sha256": "d79beef4962bd32a16d630afebaf15cfe27531e0b6e3f1bd30152a11224f160f"
+      },
+      "side": {
+        "path": "/liveries/a320neo/airasia/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 24144,
+        "sha256": "4c2ceac31ca223c60ba40dfe75b7b6f028cc24f28465cc8d4ca09bf1c120fde6"
+      },
+      "tail": {
+        "path": "/liveries/a320neo/airasia/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 33880,
+        "sha256": "a885e25d6eccb41bb13d39f3f79a2dd47871f5edb7f2bde368dd6365ae96f0e3"
+      }
+    },
+    "preview": "/liveries/a320neo/airasia/preview.webp"
+  },
+  {
+    "airlineSlug": "iberia",
+    "nameZh": "伊比利亚航空",
+    "nameEn": "Iberia",
+    "era": "A321XLR 机队标准涂装，2024 年起",
+    "scope": "fleet-standard",
+    "category": "standard",
+    "registration": null,
+    "museumLiverySlug": "3d-a321xlr-iberia",
+    "brandColor": "#cf142d",
+    "design": "白色机身配红色伊比利亚航空字样，红色从后机身延伸至垂尾，尾顶以白色弧带衬托金黄色，外侧翼尖也采用红色。",
+    "story": "伊比利亚航空于 2024 年成为 A321XLR 的首家运营商。这套机队涂装以首架 EC-OIL 的交付照片和波士顿进近照片为参考，短舱按 CFM LEAP-1A 构型绘制。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "Iberia Airbus A321XLR fleet page",
+        "url": "https://www.iberia.com/gb/fleet/iberia/A321XLR/"
+      },
+      {
+        "kind": "appearance",
+        "title": "Airbus October 2024 delivery release, EC-OIL starboard image and CFM LEAP-1A confirmation",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2024-10-airbus-delivers-first-a321xlr-to-iberia"
+      },
+      {
+        "kind": "appearance",
+        "title": "EC-OIL photographed port side on final approach to Boston in March 2025",
+        "url": "https://commons.wikimedia.org/wiki/File:Iberia_Airbus_A321XLR_EC-OIL_on_final_approach_to_Boston_March_2025_4.jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Wikimedia Commons Logotipo de Iberia.svg, public-domain textlogo with trademark notice",
+        "url": "https://commons.wikimedia.org/wiki/File:Logotipo_de_Iberia.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The paint layout and placement on the UV atlas are original. Iberia lettering and nacelle ribbon outlines use the exact Wikimedia Commons logo marked PD-textlogo and Trademarked. Photographs serve as placement references. The fleet-standard artwork omits the reference aircraft's registration, aircraft name, and small decals.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a321xlr-iberia",
+    "schemaVersion": 1,
+    "aircraftSlug": "a321xlr",
+    "uvVersion": "a321xlr-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a321xlr/iberia/basecolor-2k.webp",
+        "sha256": "b74483e55600ed9c619a56b5f19215332762416a7da11bf085dd80ce56528e4d",
+        "bytes": 31648,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a321xlr/iberia/basecolor-4k.webp",
+        "sha256": "5e5d3938e6cfe9b2bd226fd1d92ba6fbc4b13b7e644e86fbdfc6c45a72e5263f",
+        "bytes": 69826,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a321xlr/iberia/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 128036,
+        "sha256": "16184b03b8b05712bfc6cd58aa4bb14be14f7a38dd41e17d928637b90389a60b"
+      },
+      "side": {
+        "path": "/liveries/a321xlr/iberia/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20118,
+        "sha256": "0d38a8a7520996623b2b5087da5a8efdc8eabca8e5dbb424a3f2eb0b1fe2dc60"
+      },
+      "tail": {
+        "path": "/liveries/a321xlr/iberia/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 41772,
+        "sha256": "27f9d9fa6770785b2aa0e289c129b1285c138ace7262117145068de60c5c909e"
+      }
+    },
+    "preview": "/liveries/a321xlr/iberia/preview.webp"
+  },
+  {
+    "airlineSlug": "delta",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "era": "A330-900 机队标准涂装，2019 年起",
+    "scope": "fleet-standard",
+    "category": "standard",
+    "registration": null,
+    "museumLiverySlug": "3d-a330-900-delta",
+    "brandColor": "#14294d",
+    "design": "白色机身、红色 Widget 标志与午夜蓝标题，配深蓝发动机、翼尖和垂尾；机腹也有达美字样。",
+    "story": "这是达美航空在 A330-900 上采用的机队标准涂装。模型按 Trent 7000 发动机和 A330neo 后掠翼尖的布局绘制。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "Delta Air Lines A330-900 fleet specifications, Rolls-Royce Trent 7000",
+        "url": "https://www.delta.com/us/en/aircraft/airbus/a330-900"
+      },
+      {
+        "kind": "appearance",
+        "title": "N401DZ right side at CDG, August 2023",
+        "url": "https://commons.wikimedia.org/wiki/File:N401DZ_@_CDG,_2023-08-06.jpg"
+      },
+      {
+        "kind": "appearance",
+        "title": "N415DX left side, wingtip and belly at Boston, June 2025",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N415DX_departing_Boston_June_2025_1.jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Wikimedia Commons Delta logo.svg, simple geometry and typography (PD-textlogo; trademark)",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout drawn from visual references. The Delta wordmark and simple Widget shapes use Wikimedia Commons' PD-textlogo artwork; the trademark remains with its owner. Reference photographs are cited only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a330-900-delta",
+    "schemaVersion": 1,
+    "aircraftSlug": "a330-900",
+    "uvVersion": "a330-900-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a330-900/delta/basecolor-2k.webp",
+        "sha256": "c452728b8c6956d6dcb06fecea3c86e01fce52269f89ace6beb7d1913f88ad29",
+        "bytes": 32028,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a330-900/delta/basecolor-4k.webp",
+        "sha256": "12a8a3b3f96d78f431a3db3dff62c527700033146b2c65cf97d666978d4d472c",
+        "bytes": 70076,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a330-900/delta/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 120764,
+        "sha256": "2f351fe8dbd8a4af8c899c0b893f781a7a18d5bf7e1ce31cd8783001b3163d84"
+      },
+      "side": {
+        "path": "/liveries/a330-900/delta/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18160,
+        "sha256": "16ac29e6061b397d7c3396b8a2146d36b65c0d4e5e8ae714652a7575e5d90cdd"
+      },
+      "tail": {
+        "path": "/liveries/a330-900/delta/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 30724,
+        "sha256": "f5496270ad934bf61df489b5c191cc0c1d9743a61b05b45b06ea203811617551"
+      }
+    },
+    "preview": "/liveries/a330-900/delta/preview.webp"
+  },
+  {
+    "airlineSlug": "condor",
+    "nameZh": "神鹰航空 · Island",
+    "nameEn": "Condor Island",
+    "era": "D-ANRA 的 2022 年 Island 涂装",
+    "scope": "individual-aircraft",
+    "category": "special",
+    "registration": "D-ANRA",
+    "museumLiverySlug": "3d-a330-900-condor",
+    "brandColor": "#009b69",
+    "design": "绿白条纹环绕机身并延伸至垂尾。黑色 condor 字样位于前舱窗下方，圆形标识出现在机头、垂尾与白色发动机短舱。",
+    "story": "D-ANRA 是装备 Trent 7000 的 Airbus A330-941。Island 是神鹰航空以度假目的地为主题的条纹配色之一。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "title": "D-ANRA Airbus A330-941, serial 1998 and Rolls-Royce Trent 7000",
+        "url": "https://commons.wikimedia.org/wiki/Category:D-ANRA_(aircraft)"
+      },
+      {
+        "kind": "appearance",
+        "title": "D-ANRA Island green livery right side and nacelles",
+        "url": "https://commons.wikimedia.org/wiki/File:D-ANRA_AIRCRAFT_Airbus_A330-941.jpg"
+      },
+      {
+        "kind": "appearance",
+        "title": "Condor newsroom appearance reference for its green A330neo",
+        "url": "https://commons.wikimedia.org/wiki/File:Csm_condor-a330neo-island_e8158c3abe.jpg"
+      },
+      {
+        "kind": "rights",
+        "title": "Condor 2022 wordmark and monogram, Commons PD-textlogo and trademark notice",
+        "url": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout of parallel rectangular green and white bands. The Condor wordmark and geometric monogram use the public-domain textlogo source. Trademark rights remain with Condor. Appearance photos are cited only.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a330-900-condor",
+    "schemaVersion": 1,
+    "aircraftSlug": "a330-900",
+    "uvVersion": "a330-900-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a330-900/condor/basecolor-2k.webp",
+        "sha256": "388b31bbfaf20745098e90710bdeb91edca57619d60cb66b76a1e7a24b557e8b",
+        "bytes": 27748,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a330-900/condor/basecolor-4k.webp",
+        "sha256": "30603c5738db45175b36bd30ccc6f9c24bb56f4b47e678bafb86169b5da7f532",
+        "bytes": 61392,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a330-900/condor/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 123658,
+        "sha256": "8d833f4b3946554fe77148f4c55ed92a57d16fc6d0d5da1132af1a01ee158415"
+      },
+      "side": {
+        "path": "/liveries/a330-900/condor/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20464,
+        "sha256": "5019a3204fb89ff0aa938ecccac869af05a1e2456a50bcef598175ec4cc4a617"
+      },
+      "tail": {
+        "path": "/liveries/a330-900/condor/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 39538,
+        "sha256": "bb166c9851c0c19d46d18bd34087a2e940873c419981174f7fab2f62c894f929"
+      }
+    },
+    "preview": "/liveries/a330-900/condor/preview.webp"
+  },
+  {
     "airlineSlug": "lufthansa",
     "nameZh": "汉莎航空",
     "nameEn": "Lufthansa",
@@ -535,12 +1574,106 @@
     "preview": "/liveries/a350-900/lufthansa/preview.webp"
   },
   {
+    "airlineSlug": "delta",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a350-900-delta",
+    "brandColor": "#0e2346",
+    "design": "白色上机身与深蓝色腹部、深蓝发动机短舱，以及尾翼上的红色 Widget 几何图形。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.delta.com/us/en/aircraft/airbus/a350",
+        "title": "Delta Air Lines Airbus A350-900 fleet and specifications"
+      },
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:N501DN_(aircraft)",
+        "title": "Delta Airbus A350-941 N501DN first-delivery airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:N501DN@PEK_(20191024164855).jpg",
+        "title": "Delta A350-941 N501DN at Beijing, October 2019"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_%E2%80%98N501DN%E2%80%99_Delta_Air_Lines_(48630855503).jpg",
+        "title": "Delta A350-941 N501DN showing front titles, engines and tail"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+        "title": "Delta Widget and wordmark, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The atlas uses original model-specific navy fields and independently drawn geometric fin paint. The fuselage uses public-domain letter outlines and geometric Widget from the cited U.S. textlogo. Delta retains its trademarks, which identify the depicted aircraft. Photo pixels are excluded.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a350-900-delta",
+    "schemaVersion": 1,
+    "aircraftSlug": "a350-900",
+    "uvVersion": "a350-900-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a350-900/delta/basecolor-2k.webp",
+        "sha256": "f1354a7e7e9b51f4aa6cb63b6ad078000776254137c17618f13454a57685d946",
+        "bytes": 29934,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a350-900/delta/basecolor-4k.webp",
+        "sha256": "0588da82a7c76e9a6460e226f79957025887a09d75df12673f72f9207dbcbce1",
+        "bytes": 66660,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a350-900/delta/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 95218,
+        "sha256": "83ee38dcd0161d532b80e631308d3d153cb286b3397dd10a9a4b445c04bf0a7d"
+      },
+      "side": {
+        "path": "/liveries/a350-900/delta/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 15858,
+        "sha256": "67fb42ec1bb93f9bb8d63e371bf4aad2b40a86f482070ee1f3261fa7f5a8f12a"
+      },
+      "tail": {
+        "path": "/liveries/a350-900/delta/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 26140,
+        "sha256": "cde7305907c6566b6aaf5257eb75fc7c8ed008c029a492a32187d859147d427d"
+      }
+    },
+    "preview": "/liveries/a350-900/delta/preview.webp"
+  },
+  {
     "airlineSlug": "lufthansa",
     "nameZh": "汉莎航空",
     "nameEn": "Lufthansa",
     "era": "May 2024",
     "registration": "D-AIMC",
-    "scope": "registration-specific",
+    "scope": "individual-aircraft",
     "category": "standard",
     "museumLiverySlug": "3d-a380-800-lufthansa",
     "brandColor": "#0a1d3d",
@@ -621,6 +1754,100 @@
       }
     },
     "preview": "/liveries/a380-800/lufthansa/preview.webp"
+  },
+  {
+    "airlineSlug": "asiana-airlines",
+    "nameZh": "韩亚航空",
+    "nameEn": "Asiana Airlines",
+    "era": "2014-era Color of Korea",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-a380-800-asiana-airlines",
+    "brandColor": "#b40035",
+    "design": "白色前机身、红色楔形箭头，以及在尾段延伸的灰、红、金、蓝四色涂块。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:HL7625_(aircraft)",
+        "title": "Asiana HL7625 A380-841 and Trent 900 airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Airbus_A380-800_HL7625_of_Asiana_Airlines_departing_Los_Angeles_International_Airport,_August_2023.jpg",
+        "title": "Port appearance of HL7625 in August 2023"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:HL7625@HKG_(20181205135851).jpg",
+        "title": "Starboard appearance of HL7625 in December 2018"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines,_HL7625,_Airbus_A380-841_(49593360662).jpg",
+        "title": "Orthogonal port-side reference for Asiana A380-841 HL7625"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+        "title": "Asiana uppercase titles and two-segment chevron, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout for the four simple paint fields. The titles and two-segment chevron follow the public-domain text and geometric elements in the cited logo record. The national flag is independently drawn. Asiana retains its trademark rights.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "a380-800-asiana-airlines",
+    "schemaVersion": 1,
+    "aircraftSlug": "a380-800",
+    "uvVersion": "a380-800-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/a380-800/asiana-airlines/basecolor-2k.webp",
+        "sha256": "42c2a0e7482bb1c61c8c8ee2a2f4625ce3539a6505390608306c2623e9629852",
+        "bytes": 35418,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/a380-800/asiana-airlines/basecolor-4k.webp",
+        "sha256": "fbbda586c1f40884cb837029ba185826de2b183d1880eba887a26b852bb8a60f",
+        "bytes": 76666,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/a380-800/asiana-airlines/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 94870,
+        "sha256": "58242d8cedcec831d1cb86a4f9d0fa8c9f4f7bb4f33e3048bda4d0ede0363758"
+      },
+      "side": {
+        "path": "/liveries/a380-800/asiana-airlines/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 20004,
+        "sha256": "c6129401a93d4ab791a774657d7f44db90c628da712f27d7451c30b267972414"
+      },
+      "tail": {
+        "path": "/liveries/a380-800/asiana-airlines/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 28076,
+        "sha256": "a1f83874cb3e8cc9c9ef4b2099bffb8cff485a2238e4e998e7b47be4ede95af7"
+      }
+    },
+    "preview": "/liveries/a380-800/asiana-airlines/preview.webp"
   },
   {
     "airlineSlug": "klm-cityhopper",
@@ -797,5 +2024,95 @@
       }
     },
     "preview": "/liveries/e195-e2/porter-airlines/preview.webp"
+  },
+  {
+    "airlineSlug": "helvetic-airways",
+    "nameZh": "赫尔维蒂航空",
+    "nameEn": "Helvetic Airways",
+    "era": "2021 fleet identity on the E195-E2",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": "3d-e195-e2-helvetic-airways",
+    "brandColor": "#e9242a",
+    "design": "白色机身、灰色字标和向机尾抬升的红色涂装。红色垂尾上有白色瑞士十字。",
+    "story": "参考 2022 年在苏黎世拍摄的 HB-AZI。赫尔维蒂航空于 2021 年接收 E195-E2。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://www.helvetic.com/en/fleet",
+        "title": "Helvetic Airways lists the 134-seat Embraer E195-E2"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:HB-AZI_@_ZRH,_2022-05-09.jpg",
+        "title": "Helvetic E195-E2 HB-AZI in white and red at Zürich on 9 May 2022"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Helvetic_Logo_2019_red.svg",
+        "title": "Helvetic Airways type-only identity, Commons PD-textlogo and trademark notice"
+      },
+      {
+        "kind": "rights",
+        "url": "https://www.wipo.int/wipolex/en/text/436070",
+        "title": "Swiss Coat of Arms Protection Act, Articles 1, 2 and 10 on the cross, shield and non-misleading use of public signs"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The gray titles use the Commons PD-textlogo outlines and remain subject to trademark rights. The original sweep and equal-arm white cross reproduce the Swiss carrier’s aircraft paint. The cross appears without a triangular shield and falls within the Swiss public-sign provisions for non-misleading use of flags and emblems in Article 10.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10",
+    "id": "e195-e2-helvetic-airways",
+    "schemaVersion": 1,
+    "aircraftSlug": "e195-e2",
+    "uvVersion": "e195-e2-v1",
+    "textures": {
+      "balanced": {
+        "baseColor": "/liveries/e195-e2/helvetic-airways/basecolor-2k.webp",
+        "sha256": "4393590f975c8bd90e3c891d5464e729fea3468700fdf784174c63c97134ad41",
+        "bytes": 20870,
+        "width": 2048,
+        "height": 1024
+      },
+      "ultra": {
+        "baseColor": "/liveries/e195-e2/helvetic-airways/basecolor-4k.webp",
+        "sha256": "2efc143f987b15a9ee3cdaeb4785c73c398949cfe7d155de4c5e8a5e73732540",
+        "bytes": 46312,
+        "width": 4096,
+        "height": 2048
+      }
+    },
+    "materialSlots": [
+      "paint_fuselage",
+      "paint_fuselage_belly",
+      "paint_vertical_tail",
+      "paint_engine",
+      "paint_winglet"
+    ],
+    "imagery": {
+      "preview": {
+        "path": "/liveries/e195-e2/helvetic-airways/preview.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 126276,
+        "sha256": "15363290227cb7a7b6ca8e5294539123b848c8a6fbd8c112c1e7a79cce859545"
+      },
+      "side": {
+        "path": "/liveries/e195-e2/helvetic-airways/side.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 18220,
+        "sha256": "26104a3be29c6e17c39eb5c50b89aabd95b4885a3b2ec6e8c7dec0e558e149ec"
+      },
+      "tail": {
+        "path": "/liveries/e195-e2/helvetic-airways/tail.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 44518,
+        "sha256": "bb598e003572de1da77377c0b6d95981bacb5a1db55de97b80d82e3593495c21"
+      }
+    },
+    "preview": "/liveries/e195-e2/helvetic-airways/preview.webp"
   }
 ]

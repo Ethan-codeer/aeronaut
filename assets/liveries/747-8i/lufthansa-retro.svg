@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" width="2048" height="1024">
+  <title>Lufthansa Boeing 747-830 D-ABYT, 60th anniversary retro livery</title>
+  <desc>Original UV paint of the 2015 anniversary aircraft, using the historical blue cheatline, black radome, light gray underside, yellow crane disks and airframe registration.</desc>
+  <defs>
+    <g id="crane" fill="currentColor">
+      <path d="M-38-8c11 5 20 9 31 10 5-2 7-5 11-9 5-4 13-3 20-3h13l-4 2H17l-5 2h19l-4 2H13l-4 2h15l-4 2H7L4 2h12l-4 2H1l-5 5c-3 3-1 5 4 7 4 2 10 3 18 4l-5 2C4 21-2 19-10 15-20 10-31 5-37-2l10 4z"/>
+    </g>
+    <g id="lufthansa-title" fill="currentColor" fill-rule="evenodd">
+      <path d="M0 0h3.6v12.6H12V16H0z"/>
+      <path d="M14 4h3.5v6.5c0 1.8.8 2.6 2.2 2.6 1.6 0 2.7-1 2.7-2.7V4H26v12h-3.4v-1.5c-.7 1-1.8 1.7-3.7 1.7-3.1 0-4.9-1.9-4.9-4.8z"/>
+      <path d="M29.5 4v-.9C29.5.8 31.1-.5 33.6-.5 35-.5 36-.2 37 0l-.3 2.8a6 6 0 0 0-1.8-.3c-1.2 0-1.8.4-1.8 1.4V4h3.6v3h-3.6v9h-3.6V7h-2V4z"/>
+      <path d="M40 1h3.6v3h3.3v3h-3.3v4.6c0 1.1.3 1.6 1.4 1.6l1.7-.2v2.8c-.8.2-1.6.4-2.5.4-2.8 0-4.2-1.3-4.2-4V7h-2V4h2z"/>
+      <path d="M49 0h3.6v5.3a4.4 4.4 0 0 1 3.7-1.5c3.2 0 4.9 1.9 4.9 4.9V16h-3.6V9.5c0-1.7-.7-2.6-2.3-2.6s-2.7 1.1-2.7 2.8V16H49z"/>
+      <path d="M64 5.1a9.1 9.1 0 0 1 4.9-1.3c3.5 0 5.1 1.6 5.1 4.8V16h-3.2v-1.2a4.6 4.6 0 0 1-3.6 1.4c-2.5 0-4.2-1.3-4.2-3.5 0-2.8 2-4.1 5.6-4.1h2v-.3c0-1.2-.8-1.7-2.2-1.7-1.2 0-2.3.3-3.3.9zm6.6 5.7h-1.7c-1.8 0-2.6.5-2.6 1.5 0 .8.6 1.2 1.6 1.2 1.5 0 2.7-.8 2.7-2.1z"/>
+      <path d="M76.6 4h3.3v1.5c.8-1.1 2.1-1.7 3.8-1.7 3.2 0 4.9 1.9 4.9 4.9V16H85V9.5c0-1.7-.7-2.6-2.3-2.6-1.5 0-2.5 1-2.5 2.8V16h-3.6z"/>
+      <path d="M91.6 12.5a8.4 8.4 0 0 0 4.5 1.2c1.1 0 1.8-.3 1.8-.9 0-.7-.7-.9-2.4-1.3-2.6-.5-4.5-1.4-4.5-3.9 0-2.4 2-3.8 5-3.8 1.8 0 3.5.5 4.9 1.2l-1.1 2.5c-1.2-.6-2.6-.9-3.8-.9-.9 0-1.5.3-1.5.8 0 .7.8.9 2.5 1.2 2.4.5 4.4 1.3 4.4 3.9 0 2.4-2 3.7-5.3 3.7-2.2 0-4.2-.6-5.7-1.5z"/>
+      <path d="M104 5.1a9.1 9.1 0 0 1 4.9-1.3c3.5 0 5.1 1.6 5.1 4.8V16h-3.2v-1.2a4.6 4.6 0 0 1-3.6 1.4c-2.5 0-4.2-1.3-4.2-3.5 0-2.8 2-4.1 5.6-4.1h2v-.3c0-1.2-.8-1.7-2.2-1.7-1.2 0-2.3.3-3.3.9zm6.6 5.7h-1.7c-1.8 0-2.6.5-2.6 1.5 0 .8.6 1.2 1.6 1.2 1.5 0 2.7-.8 2.7-2.1z"/>
+    </g>
+    <path id="registration" aria-label="D-ABYT" fill="#161a24" d="M1393 715Q1393 497 1307.5 334.5Q1222 172 1065.5 86.0Q909 0 707 0H137V1409H647Q1003 1409 1198.0 1229.5Q1393 1050 1393 715ZM1096 715Q1096 942 978.0 1061.5Q860 1181 641 1181H432V228H682Q872 228 984.0 359.0Q1096 490 1096 715ZM1559 409V653H2079V409ZM3294 0 3169 360H2632L2507 0H2212L2726 1409H3074L3586 0ZM2900 1192 2894 1170Q2884 1134 2870.0 1088.0Q2856 1042 2698 582H3103L2964 987L2921 1123ZM5026 402Q5026 210 4882.0 105.0Q4738 0 4482 0H3777V1409H4422Q4680 1409 4812.5 1319.5Q4945 1230 4945 1055Q4945 935 4878.5 852.5Q4812 770 4676 741Q4847 721 4936.5 633.5Q5026 546 5026 402ZM4648 1015Q4648 1110 4587.5 1150.0Q4527 1190 4408 1190H4072V841H4410Q4535 841 4591.5 884.5Q4648 928 4648 1015ZM4730 425Q4730 623 4446 623H4072V219H4457Q4599 219 4664.5 270.5Q4730 322 4730 425ZM5950 578V0H5656V578L5154 1409H5463L5801 813L6143 1409H6452ZM7258 1181V0H6963V1181H6508V1409H7714V1181Z" transform="matrix(0.011892 0 0 -0.004968 1473 135)"/>
+    <path id="underside" d="M20 111C149 112 239 116 342 116H1674C1775 116 1831 119 1910 122L2028 124V210H20Z"/>
+    <path id="cheatline" d="M20 93C173 94 248 99 342 99H1654C1750 99 1828 101 1908 106L2028 107V124L1908 123C1827 118 1750 116 1654 116H342C248 116 169 112 20 111Z"/>
+    <path id="radome" d="M20 15H54C61 39 71 57 80 69Q91 84 95 107Q90 138 66 159L56 210H20Z"/>
+  </defs>
+  <rect width="2048" height="1024" fill="#f8f8f5"/>
+  <g fill="#ccd0d0">
+    <use href="#underside"/>
+    <use href="#underside" transform="translate(2048 200) scale(-1 1)"/>
+  </g>
+  <g fill="#153b73">
+    <use href="#cheatline"/>
+    <use href="#cheatline" transform="translate(2048 200) scale(-1 1)"/>
+    <rect x="24" y="440" width="464" height="304"/>
+    <rect x="504" y="440" width="464" height="304"/>
+    <rect x="992" y="672" width="166" height="96"/>
+  </g>
+  <g fill="#13151a">
+    <use href="#radome"/>
+    <use href="#radome" transform="translate(2048 200) scale(-1 1)"/>
+  </g>
+  <g color="#153b73">
+    <use href="#lufthansa-title" transform="translate(265 74) scale(2.44 1.16)"/>
+    <use href="#lufthansa-title" transform="translate(1505 274) scale(2.44 1.16)"/>
+  </g>
+  <g fill="#f3c340">
+    <ellipse cx="355" cy="581" rx="53" ry="61"/>
+    <ellipse cx="637" cy="581" rx="53" ry="61"/>
+  </g>
+  <g color="#153b73">
+    <use href="#crane" transform="translate(355 581) scale(1.05 1.21)"/>
+    <use href="#crane" transform="translate(637 581) scale(-1.05 1.21)"/>
+  </g>
+  <use href="#registration"/>
+  <use href="#registration" transform="translate(-990 200)"/>
+</svg>
