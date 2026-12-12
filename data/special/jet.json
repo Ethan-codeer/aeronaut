@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ana-r2d2",
+    "registration": "JA873A",
+    "subtype": "Boeing 787-9",
+    "engines": "2 × Rolls-Royce Trent 1000",
+    "introducedYear": 2015,
+    "retiredYear": 2025,
+    "liveryStatus": "historical",
+    "periodNote": "2015 年 9 月 12 日，JA873A 在埃弗里特以特别涂装亮相。2025 年 8 月 7 日完成最后一班特别涂装客运航班，随后飞往桃园检修、重喷。8 月 28 日，它换回全日空标准涂装，执飞羽田至法兰克福的 NH223 航班。",
+    "design": "左右两侧的差别藏在第一道舱门附近。左侧是几排蓝色矩形，右侧则有红色小面板和黑白圆环。沿舷窗向后看，蓝色条带逐渐让位于白色机身，机翼后方印着黑色的 STAR WARS 字样。",
+    "story": "这架飞机以特别涂装执飞的首末两班国际定期航班，恰好都用过羽田机场的 110 号机位。2015 年 10 月 18 日，NH116 从这里出发前往温哥华。近十年后，最后一次披着 R2-D2 涂装载客的 NH101 从华盛顿飞回，又停在了同一个机位。",
+    "storyEn": "At Tokyo Haneda, stand 110 links two flights nearly ten years apart. JA873A left that stand for Vancouver as NH116 on 18 October 2015, its first scheduled international flight. On 7 August 2025, it returned to the same stand from Washington, D.C., as NH101, its last passenger flight in the R2-D2 livery.",
+    "rightsNote": "两张实机照片按各自许可缩小并转为 WebP，均保留完整画面。照片许可不涵盖机身图案和商标。STAR WARS、R2-D2 等相关权利归 Lucasfilm Ltd. 及其关联方所有，ANA 标识归其权利人所有。",
+    "sources": [
+      {
+        "label": "全日空 · 合作授权与航线计划",
+        "url": "https://www.ana.co.jp/eng/aboutana/press/2015/150818.html"
+      },
+      {
+        "label": "JA Search · JA873A 注册记录",
+        "url": "https://jasearch.info/aircraft_hist.html?r_number=JA873A"
+      },
+      {
+        "label": "Wikidata · JA873A 发动机记录",
+        "url": "https://www.wikidata.org/wiki/Q64235024#P516"
+      },
+      {
+        "label": "Aviation Wire · 首航与特别涂装末班",
+        "url": "https://www.aviationwire.jp/archives/328867"
+      },
+      {
+        "label": "Aviation Wire · 换回标准涂装后复航",
+        "url": "https://www.aviationwire.jp/archives/329820"
+      }
+    ],
+    "photos": [
+      {
+        "side": "left",
+        "file": "/images/special/ana-r2d2-left.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_(Star_Wars_R2-D2_Livery),_JA873A,_Boeing_787-9_Dreamliner_(40665125243).jpg",
+        "attribution": "Anna Zvereva from Tallinn, Estonia",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "side": "right",
+        "file": "/images/special/ana-r2d2-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:JA873A_on_short_finals_at_Taipei_Songshan_Airport.jpg",
+        "attribution": "湯小沅",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  }
+]

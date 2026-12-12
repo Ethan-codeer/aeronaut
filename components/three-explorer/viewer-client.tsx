@@ -19,10 +19,8 @@ import {
   type ViewName,
 } from "@/lib/three-explorer/policy";
 import styles from "./explorer.module.css";
-import { liveriesForAircraft } from "@/data/aircraft-liveries";
-import { LiverySelector, type ConceptLivery } from "./livery-selector";
-
-const noConcepts: ConceptLivery[] = [];
+import { liveriesForAircraft, liveryKey } from "@/data/aircraft-liveries";
+import { LiverySelector } from "./livery-selector";
 
 export function ViewerClient({
   onClose,
@@ -30,7 +28,6 @@ export function ViewerClient({
   asset,
   onPart,
   part,
-  liveries = noConcepts,
   initialQuality = "balanced",
   initialLivery = "",
   onSelection,
@@ -39,7 +36,6 @@ export function ViewerClient({
   asset: HangarAsset;
   onPart?: (part: string | null) => void;
   part?: string | null;
-  liveries?: ConceptLivery[];
   initialQuality?: ModelQuality;
   initialLivery?: string;
   onSelection?: (quality: ModelQuality, livery: string) => void;
@@ -72,24 +68,21 @@ export function ViewerClient({
     async (id: string) => {
       const renderer = handle.current;
       if (!renderer) return;
+      const real = realLiveries.find((entry) => liveryKey(entry) === id);
+      if (id && !real) return;
       const attempt = ++liveryRequest.current;
       requestedLivery.current = id;
       setLoadingLivery(id || null);
       setLiveryError("");
-      const real = realLiveries.find((entry) => entry.airlineSlug === id);
-      const concept = liveries.find((entry) => entry.id === id);
       try {
-        const applied = concept
-          ? renderer.setPalette({
-              AeronautPaint: concept.colors.paint,
-              AeronautAccent: concept.colors.accent,
-            })
-          : await renderer.setLivery(real?.textures[quality] ?? null);
+        const applied = await renderer.setLivery(
+          real?.textures[quality] ?? null,
+        );
         if (attempt !== liveryRequest.current || handle.current !== renderer)
           return;
         if (!applied) throw Error("涂装切换失败");
         setActiveLivery(id);
-        onSelection?.(quality, real ? id : "");
+        onSelection?.(quality, id);
       } catch {
         if (attempt === liveryRequest.current && handle.current === renderer)
           setLiveryError("未能载入这套涂装，当前外观仍可使用。");
@@ -98,7 +91,7 @@ export function ViewerClient({
           setLoadingLivery(null);
       }
     },
-    [liveries, onSelection, quality, realLiveries],
+    [onSelection, quality, realLiveries],
   );
 
   useEffect(() => {
@@ -182,7 +175,7 @@ export function ViewerClient({
     onSelection?.(
       value,
       realLiveries.some(
-        (entry) => entry.airlineSlug === requestedLivery.current,
+        (entry) => liveryKey(entry) === requestedLivery.current,
       )
         ? requestedLivery.current
         : "",
@@ -368,7 +361,6 @@ export function ViewerClient({
           {ready && (
             <LiverySelector
               real={realLiveries}
-              concepts={liveries}
               active={activeLivery}
               loading={loadingLivery}
               error={liveryError}

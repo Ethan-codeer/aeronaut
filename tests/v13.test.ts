@@ -8,7 +8,7 @@ import { anatomyParts } from "@/data/anatomy";
 import dictionary from "@/data/dictionary.json";
 
 describe("V1.3 production relationships and model budgets", () => {
-  it("maps seven distinct original GLBs to exact Atlas subtypes, leaving the licensed 747 intact", () => {
+  it("preserves the seven exact Atlas subtypes as offline fallback assets", () => {
     expect(models.map((m) => m.aircraftSlug).sort()).toEqual(
       [
         "a320neo",
@@ -23,7 +23,8 @@ describe("V1.3 production relationships and model budgets", () => {
     expect(new Set(models.map((m) => m.sha256)).size).toBe(7);
     for (const m of models) {
       expect(aircraft.some((a) => a.slug === m.aircraftSlug)).toBe(true);
-      const bytes = readFileSync(`public${m.modelUrl}`);
+      const bytes = readFileSync(m.archivePath);
+      expect(existsSync(`public/models/atlas/${m.aircraftSlug}.glb`)).toBe(false);
       expect(bytes.byteLength).toBe(m.bytes);
       expect(createHash("sha256").update(bytes).digest("hex")).toBe(m.sha256);
       expect(bytes.readUInt32LE(0)).toBe(0x46546c67);
@@ -50,10 +51,9 @@ describe("V1.3 production relationships and model budgets", () => {
         expect(
           json.nodes.some((n: { name: string }) => n.name?.startsWith(prefix)),
         ).toBe(true);
-      expect(
-        m.liveries.every((l) => l.concept && l.name.includes("Concept Livery")),
-      ).toBe(true);
-      expect(existsSync(`public${m.source}`)).toBe(true);
+      expect(m.capabilities.liverySwitch).toBe(false);
+      expect(m).not.toHaveProperty("liveries");
+      expect(existsSync(m.source)).toBe(true);
       expect(existsSync(`public${m.posterUrl}`)).toBe(true);
     }
   });

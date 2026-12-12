@@ -1,0 +1,84 @@
+{
+  "slug": "a321xlr",
+  "name": "Airbus A321XLR",
+  "license": "CC0-1.0",
+  "uvVersion": "a321xlr-v1",
+  "dimensions": {
+    "length": 44.51,
+    "span": 35.8,
+    "height": 11.76,
+    "diameter": 3.95
+  },
+  "sources": [
+    {
+      "title": "Airbus A321XLR technical specifications",
+      "url": "https://www.aircraft.airbus.com/en/aircraft/a320-family/a321xlr",
+      "evidence": "Overall dimensions, external appearance and rear centre tank configuration."
+    },
+    {
+      "title": "Airbus A321 Aircraft Characteristics, July 2026, figure 2-2-0-991-012-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf#page=73",
+      "evidence": "A321neo-ACF and XLR three-views, 4.14 m fuselage depth, 12.45 m tailplane span, 2.43 m Sharklet rise, and gear and nacelle stations."
+    },
+    {
+      "title": "Airbus A321neo-XLR ground clearances, figure 2-3-0-991-049-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf#page=83",
+      "evidence": "Exit and cargo door arrangement, nacelle ground clearance and belly fairing."
+    },
+    {
+      "title": "Airbus A321neo-XLR landing gear footprint, figure 7-2-0-991-039-A01",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf",
+      "evidence": "7.590 m main track, dual 1270 mm main tires per side and 30-inch nose tires."
+    },
+    {
+      "title": "Airbus delivers first A321XLR to Iberia",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2024-10-airbus-delivers-first-a321xlr-to-iberia",
+      "evidence": "Confirms the CFM LEAP-1A installation for the first Iberia A321XLR."
+    }
+  ],
+  "notes": [
+    "The A321XLR shell uses the long A321 barrel, the rear tapered shell and the Airbus Cabin Flex layout, with paired overwing exits and a cabin exit aft of the wing.",
+    "The swept single Sharklets blend upward outboard of the 16.29 m main wing panel. The main gear carries one axle and two tires per side, as shown in the XLR pavement footprint.",
+    "The model shows a representative Airbus Cabin Flex layout. Exit activation and window blanking vary by operator. The rear centre tank is internal.",
+    "Airfoil thickness, gear fittings, nacelle contour and belly-fairing sections are visual approximations from published planning views."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 5.71,
+      "triangles": 190268,
+      "bytes": 1941620,
+      "sha256": "e34d3af2ffeefc76fb3a8d8e6ac40e16a2aeed28d67bedfbaf2c0dcc9399825a",
+      "primitives": 31,
+      "materials": 18,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 2.11,
+      "triangles": 80156,
+      "bytes": 858960,
+      "sha256": "c8f19ffbce7f262213b38c36bf77c5f06b1b973d288aed7983053fafdd2de775",
+      "primitives": 31,
+      "materials": 18,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 12,
+    "width": 1200,
+    "height": 750
+  }
+}

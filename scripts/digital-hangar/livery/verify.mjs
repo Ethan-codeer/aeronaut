@@ -7,6 +7,7 @@ import { NodeIO } from "@gltf-transform/core";
 import { ALL_EXTENSIONS } from "@gltf-transform/extensions";
 import { MeshoptDecoder } from "meshoptimizer";
 import sharp from "sharp";
+import { aircraftSlugs as aircraft } from "../fleet.mjs";
 
 const root = fileURLToPath(new URL("../../../", import.meta.url));
 const tiers = ["balanced", "ultra"];
@@ -28,16 +29,7 @@ const islands = {
   paint_winglet: [[1000, 680, 1150, 760]],
 };
 const materialSlots = Object.keys(islands);
-const aircraft = [
-  "737-max-8",
-  "747-8i",
-  "787-9",
-  "a320neo",
-  "a350-900",
-  "a380-800",
-  "c919",
-  "e195-e2",
-];
+const liveryKey = (entry) => entry.liverySlug ?? entry.airlineSlug;
 const json = async (file) => JSON.parse(await readFile(file, "utf8"));
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const sorted = (items) => [...items].sort();
@@ -220,14 +212,26 @@ async function entriesOrEmpty(dir) {
 
 async function validateEntry(entry, candidate, museum) {
   const { id, aircraftSlug, airlineSlug } = entry;
-  const label = `${aircraftSlug}/${airlineSlug}`;
-  assert.equal(id, aircraftSlug + "-" + airlineSlug, label + " identity");
+  const coat = liveryKey(entry);
+  const label = `${aircraftSlug}/${coat}`;
+  assert.equal(id, aircraftSlug + "-" + coat, label + " identity");
   assert.match(
     airlineSlug,
     /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
     label + " airline slug",
   );
   assert.equal(entry.schemaVersion, 1, label);
+  assert.match(coat, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, label + " livery slug");
+  assert(
+    ["standard", "special", "historical"].includes(entry.category) &&
+      !entry.concept,
+    label + " invalid airline livery category",
+  );
+  assert(
+    entry.scope === "fleet-standard" ||
+      (entry.scope === "individual-aircraft" && entry.registration),
+    label + " invalid livery scope",
+  );
   assert.equal(entry.uvVersion, aircraftSlug + "-v1", label);
   assert.deepEqual(
     sorted(entry.materialSlots),
@@ -247,6 +251,8 @@ async function validateEntry(entry, candidate, museum) {
   for (const key of [
     "nameZh",
     "nameEn",
+    "airlineSlug",
+    "liverySlug",
     "era",
     "registration",
     "scope",
@@ -309,7 +315,7 @@ async function validateEntry(entry, candidate, museum) {
     );
   }
   const original = await readFile(
-    join(root, "assets/liveries", aircraftSlug, airlineSlug + ".svg"),
+    join(root, "assets/liveries", aircraftSlug, coat + ".svg"),
     "utf8",
   );
   assert.match(
@@ -449,13 +455,13 @@ for (const slug of selected.length ? new Set(selected) : aircraft) {
       ? await json(join(sourceDir, "candidates.json"))
       : [];
     assert.equal(
-      new Set(candidates.map((c) => c.airlineSlug)).size,
+      new Set(candidates.map(liveryKey)).size,
       candidates.length,
       slug + " duplicate candidates",
     );
     const live = registry.filter((entry) => entry.aircraftSlug === slug);
     assert.deepEqual(
-      sorted(live.map((e) => e.airlineSlug)),
+      sorted(live.map(liveryKey)),
       sorted(
         candidates
           .filter(
@@ -463,7 +469,7 @@ for (const slug of selected.length ? new Set(selected) : aircraft) {
               c.rightsStatus === "cleared" &&
               c.verificationStatus === "verified",
           )
-          .map((c) => c.airlineSlug),
+          .map(liveryKey),
       ),
       slug + " verified inventory",
     );
@@ -472,12 +478,12 @@ for (const slug of selected.length ? new Set(selected) : aircraft) {
     );
     assert.deepEqual(
       sorted(directories.filter((f) => f.isDirectory()).map((f) => f.name)),
-      sorted(live.map((x) => x.airlineSlug)),
+      sorted(live.map(liveryKey)),
       slug + " orphaned or absent published livery",
     );
     for (const entry of live) {
       const candidate = candidates.find(
-        (c) => c.airlineSlug === entry.airlineSlug,
+        (c) => liveryKey(c) === liveryKey(entry),
       );
       assert(candidate, entry.id + " missing source record");
       await validateEntry(entry, candidate, museum);

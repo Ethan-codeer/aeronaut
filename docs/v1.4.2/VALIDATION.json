@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-12",
+  "public": {
+    "/images/special/ana-flying-honu-lani-left.webp": {
+      "width": 2400,
+      "height": 1350,
+      "bytes": 144952,
+      "sha256": "c38844df258ed8f23270ae13dff11b7346237c4a8a5ca6155b47bd03db2d224e"
+    },
+    "/images/special/ana-flying-honu-lani-right.webp": {
+      "width": 2400,
+      "height": 1600,
+      "bytes": 251830,
+      "sha256": "9df74c700924e4cfe149a59ca269c5020b65bb197b418370fe4845eda4d80c8e"
+    },
+    "/images/special/ana-flying-honu-kai-left.webp": {
+      "width": 2400,
+      "height": 1350,
+      "bytes": 124674,
+      "sha256": "38ef5a5c5a0dc2392c219af23e7b00c373809551af4e11f94a332be0ba7f9d41"
+    },
+    "/images/special/ana-flying-honu-kai-right.webp": {
+      "width": 2400,
+      "height": 1350,
+      "bytes": 153388,
+      "sha256": "e98c448d656cbfab3ceb0c54056a220914bced63e3ebc70d7dd62ce355358a7a"
+    },
+    "/images/special/ana-flying-honu-ka-la-left.webp": {
+      "width": 2400,
+      "height": 1350,
+      "bytes": 136998,
+      "sha256": "0ffe9fceae1084e9b20e397697c7edd26e168384cccc51407ebc0b48f232c969"
+    },
+    "/images/special/ana-flying-honu-ka-la-right.webp": {
+      "width": 2400,
+      "height": 1600,
+      "bytes": 149274,
+      "sha256": "28c231cafa206bab596867b2062ae4cf17cba3d6bc4a222658bc713e0a8978a7"
+    },
+    "/images/special/ana-r2d2-left.webp": {
+      "width": 960,
+      "height": 640,
+      "bytes": 142466,
+      "sha256": "37659301e4184903822a299e86361e6899a375547659a0d88882536a04d0f171"
+    },
+    "/images/special/ana-r2d2-right.webp": {
+      "width": 1280,
+      "height": 844,
+      "bytes": 271104,
+      "sha256": "c28b8dd0806a561e63caae943cd32e91ea1dd650152fe9249001b29a550d55aa"
+    },
+    "/images/special/emirates-expo-2020-right.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 127158,
+      "sha256": "4462234b1a2b6105ad879d10ae8961b01ac9664b09c9de3cdc13138eaa80d92a"
+    },
+    "/images/special/air-new-zealand-all-black-left.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 94502,
+      "sha256": "4c0c01056544793092dff7312d181ed6f4dd9566818fd9258e67904ecc7917d5"
+    },
+    "/images/special/air-new-zealand-all-black-right.webp": {
+      "width": 1280,
+      "height": 853,
+      "bytes": 278186,
+      "sha256": "da4cd44474b27bf62cd0d4a73269ba67f7348f5c8130e3576c58d7d60834ab9b"
+    },
+    "/liveries/747-8i/lufthansa-retro/preview.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 122762,
+      "sha256": "ace44bd865c72417f967e1f27ac93566ac9eda2279dbda43213ee4900ccad6fa"
+    },
+    "/liveries/747-8i/lufthansa-retro/side.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 19642,
+      "sha256": "bf0cbba318082d938ba8199a876bc258c6ea4e86423a60817ba6ca4db27a4476"
+    },
+    "/liveries/747-8i/lufthansa-retro/tail.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 34416,
+      "sha256": "498deb5871d57f4bb5e3cea6c389a4c328caa1cb072cd5c6c54ff767a73e1741"
+    },
+    "/liveries/747-8i/lufthansa-retro/gallery/right.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 26492,
+      "sha256": "d5e0de29b6b380b3a2f3a136988d05f0aecacf3e8840eb17266ffdb4b0ecd54d"
+    },
+    "/liveries/747-8i/lufthansa-retro/gallery/front-right.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 137462,
+      "sha256": "a545b1e78d1d85cd94a879f3f17280a2cc760ba995d3c428f55cc19db56a2f28"
+    },
+    "/liveries/747-8i/lufthansa-retro/gallery/detail.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 59208,
+      "sha256": "06660e5ca312aac5fdba2d8444045a2829566bace16eeec4f4df4a641174d2ee"
+    },
+    "/liveries/747-8i/lufthansa-retro/basecolor-2k.webp": {
+      "width": 2048,
+      "height": 1024,
+      "bytes": 29768,
+      "sha256": "cfc6d76ad69739856dd24f9f64d5726f780d03a8bc8a8c87e544ae774a06291e"
+    },
+    "/liveries/747-8i/lufthansa-retro/basecolor-4k.webp": {
+      "width": 4096,
+      "height": 2048,
+      "bytes": 65182,
+      "sha256": "6510386796f541bfde44448c651445bf26c7ab7b986706fc866217dbf537947b"
+    },
+    "/liveries/a330-900/condor/preview.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 123658,
+      "sha256": "8d833f4b3946554fe77148f4c55ed92a57d16fc6d0d5da1132af1a01ee158415"
+    },
+    "/liveries/a330-900/condor/side.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 20464,
+      "sha256": "5019a3204fb89ff0aa938ecccac869af05a1e2456a50bcef598175ec4cc4a617"
+    },
+    "/liveries/a330-900/condor/tail.webp": {
+      "width": 960,
+      "height": 600,
+      "bytes": 39538,
+      "sha256": "bb166c9851c0c19d46d18bd34087a2e940873c419981174f7fab2f62c894f929"
+    },
+    "/liveries/a330-900/condor/gallery/right.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 25736,
+      "sha256": "9a3be55559072c97c681b929ac122382b31ab64077dbe2954e3dda371306ea68"
+    },
+    "/liveries/a330-900/condor/gallery/front-right.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 138466,
+      "sha256": "5dc50d74fe6082ac33932c83e1ae8ed2a086f94ccb6fe67e8e4ec79f54352ac7"
+    },
+    "/liveries/a330-900/condor/gallery/detail.webp": {
+      "width": 1200,
+      "height": 750,
+      "bytes": 50020,
+      "sha256": "6009dd3abe98b2a50188b7a7ed0fefd1e4422dd7bf4fe29e4a6a7c170ed81135"
+    },
+    "/liveries/a330-900/condor/basecolor-2k.webp": {
+      "width": 2048,
+      "height": 1024,
+      "bytes": 27748,
+      "sha256": "388b31bbfaf20745098e90710bdeb91edca57619d60cb66b76a1e7a24b557e8b"
+    },
+    "/liveries/a330-900/condor/basecolor-4k.webp": {
+      "width": 4096,
+      "height": 2048,
+      "bytes": 61392,
+      "sha256": "30603c5738db45175b36bd30ccc6f9c24bb56f4b47e678bafb86169b5da7f532"
+    }
+  },
+  "privateStudies": {
+    "ana-flying-honu-lani": {
+      "registration": "JA381A",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 110376,
+          "sha256": "53ce6d435491211c05e19d4e5b87f8c2afa371ce00fc8f36fdb3ffdd13c8f667",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 285012,
+          "sha256": "6862828789dc960e4634474347d2eb3181665038676db6e35c2adda74463a5a5",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 31582,
+          "sha256": "b525a6764a58faee92612bc883406a3120f09ceea1b2a49ee4cb4692e85fd9b2"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 32170,
+          "sha256": "dd69b6f908d0f870a8336b9e909058614a627a29e02eaab9bf8e9c562c6d4506"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 138470,
+          "sha256": "66acebb9ee7b9eaecf86761a94021ddcb2ce0666bca26c9fd56c38728742689a"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 124348,
+          "sha256": "ddf70b9d794d59505b7379d16c850e61edc3859d743b4f4c72059a546fc3737a"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 70812,
+          "sha256": "24d4832e52f2f38dca9de16a6368a7e446716b06417dcfaea3aecb2190d9c8af"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 48306,
+          "sha256": "926083584dfdf23e245ea4a92d68aa848e646ff1ee51c9db5af96a8bce2e7161"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 5172,
+        "sha256": "7350d4df5a66c92cc0585085bc23ce6aa773501d8c39adf888a22f04b0c69592"
+      }
+    },
+    "ana-flying-honu-kai": {
+      "registration": "JA382A",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 110422,
+          "sha256": "d766c136f56a460add978875bb2b66e7ef3e01b30be5d8cf5ca58646a6fe9306",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 285160,
+          "sha256": "8623be972e56e338fb9c76e5bbb34b15df5bbeb1d9658017193b658b035f1bc4",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 30340,
+          "sha256": "7c8106244aa28db5c9d7c9eafc3eb3299b6c8cd71b554316fcc1382f37728bc7"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 31232,
+          "sha256": "4f664a3e1abad9907fcf883cc9f2f4d50f0ddb9e7ff493c4360e93eaf0f72c7e"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 138130,
+          "sha256": "6f6cac6637033e1d5bacfe54028d903214a355d85da0fcd0a1eafb5516ef0952"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 123894,
+          "sha256": "627d911e70ba869914724fce8a2d7e6b4f6fbac8e6009f35baf0e3ce33e3ad9c"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 69284,
+          "sha256": "a94104f8d2d8be650703ffb2230e894982bdf1f5a9a10823b1230f2e54a17d71"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 48292,
+          "sha256": "ff219999e5db27b5e060bb7e9dc7e1df445e3d500ac4620b92a5fccf9537e9ba"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 5154,
+        "sha256": "ce8aa749386484645c7e789c56d345bdc05607a836f24f286f63d90a7e513643"
+      }
+    },
+    "ana-flying-honu-ka-la": {
+      "registration": "JA383A",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 110798,
+          "sha256": "c5d111c8522644b387cb09ae725d1d43a073e744f08816e9656e8b5150c0ab0e",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 292836,
+          "sha256": "c168f097cfad9d4d4709e218132501bd8e2311615c13f223dd0130d8c9def301",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 31682,
+          "sha256": "324e01c2c004f725e71f5766619242d26b82439dda3c57822ec7c46c93f9c99a"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 32506,
+          "sha256": "4abcb1606bb58440c8761cf93153a722bcc118bc5e3083633b35901a993792e9"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 138582,
+          "sha256": "1f1f528a70eecfe82f356a103280cf743d0002628929611d93e7f613fd475195"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 124506,
+          "sha256": "30a359388a96cb66a52ea9b5cb3d242db87c75b65c44b05ec9a3e044f59e71ab"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 72290,
+          "sha256": "14780e00c3ad8f6900655207b5a3110bc3313fe86217331959fec81da42687df"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 48702,
+          "sha256": "42f016ec4370508986cd1535471a49822fe1b59e9b4fa426ca5510c520cb7d2b"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 5280,
+        "sha256": "168efcd35a5f9f1f8e1bcef88d3ffac47f5aecab5c2459d7e725200767543baa"
+      }
+    },
+    "ana-r2d2": {
+      "registration": "JA873A",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 23180,
+          "sha256": "459ef13f3e0614b541009c802e0b7e36664c7472ed68d2eb9d45378af3651f71",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 13204,
+          "sha256": "3650a52d8965cfeec276d57102f00fd75a72bf1a687a6244867b6baa64dc090a",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 21650,
+          "sha256": "e65352217851880cda2c9f335d7f935cf02fede24e7bc5f36c22d845354b928c"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 22144,
+          "sha256": "d6078e9668af4cf052292c57bf6e29ff48123c0a46ab4397edffb24a83f64581"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 138056,
+          "sha256": "b5b2ddcb8e46724d2350bee2796dbcd075c5a3509b535cbeb28142d8ecff760c"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 122286,
+          "sha256": "5f6618edd61cd46576f58644905c5832d3aba191f37edd7d38a0ed4d5aef3989"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 53622,
+          "sha256": "6d0e73cc6564ecfa2e3aecfdd99a7029dc37ac9bbda379673ed1700a79804cb1"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 29146,
+          "sha256": "9f6dbe3c16b1e9021678ac8c861d3db41f01aa5e3334610d4ffb8f19a673199c"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 4930,
+        "sha256": "2ebc342d210457e7420c0cf386b3e7ffa09717cec40a2172d680ab396a0a9413"
+      }
+    },
+    "emirates-expo-2020": {
+      "registration": "A6-EEU",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 124372,
+          "sha256": "6f7dff5deb49a8910e326cf09aa3864488c8ba589a2d3bbb326eb794e34598b0",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 279114,
+          "sha256": "f9923712473ecb5269ba1a53c84eb4fb3ce4cf39955b22b32baf6c15c2ac71d4",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 33114,
+          "sha256": "9c6360b68db9ba9c00a20cd985b40f4c42b27b81bf37574b8f7b2df23a8b3c19"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 33718,
+          "sha256": "58751b680eba1a832c6c0a937735887dc15fcf062445f80b875d7d41ed4c3cb2"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 140470,
+          "sha256": "1f72572c081c7c58cda8882a576b64bac45665cac3b529e9768c36b811e64f88"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 124944,
+          "sha256": "86e6eb86c1eea98dbc0a8e85d8898fe9a3c95c70642360f6651bee232493e1ad"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 70872,
+          "sha256": "9e5b66ae9a44e8db7987d7e71be9efce0d026bc81036b366b14405806f17c155"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 51668,
+          "sha256": "ba74ca8602a52d16a952d70f7a7cb8e9c57da3ccc3cdc0fbb243eeede2736ae7"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 5650,
+        "sha256": "d8d4bafa5e79ebcee45992056bdea65a86b08958604748852ea0feadd6068219"
+      }
+    },
+    "air-new-zealand-all-black": {
+      "registration": "ZK-NZE",
+      "rightsStatus": "pending-review",
+      "publicTexture": false,
+      "textures": {
+        "balanced": {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 39960,
+          "sha256": "b2f1dc54a8d293ea6f61d599d59fa64e345bfc659a0c6692523ef10c6172717a",
+          "rgbaMipBytes": 11184811
+        },
+        "ultra": {
+          "width": 4096,
+          "height": 2048,
+          "bytes": 57860,
+          "sha256": "dfdaf15665691dc0f8f311f85a205cdab6ec17eefa4118f306db24d9debc2ce3",
+          "rgbaMipBytes": 44739243
+        }
+      },
+      "renders": {
+        "side": {
+          "width": 960,
+          "height": 600,
+          "bytes": 20306,
+          "sha256": "4e843d032ab1a258f26d73e026b3e4c2c2491a389273848f049ad0cded10e534"
+        },
+        "right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 20900,
+          "sha256": "398ad6c8de19dabd6cc7ba67ee6a36ec0a272c0158e938401916b11fc20dfb0b"
+        },
+        "preview": {
+          "width": 960,
+          "height": 600,
+          "bytes": 133822,
+          "sha256": "4574953347683c0aec9861d8c57a98e3d889030658318144bae1da841bc4daca"
+        },
+        "front-right": {
+          "width": 960,
+          "height": 600,
+          "bytes": 117482,
+          "sha256": "b0c7ce8df99a9737f8e3285e1cda57e88aa7e680ec3e4ffa2500d6a3f6841f37"
+        },
+        "detail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 32170,
+          "sha256": "f8a34c85bca105dba603b66667f3b5ebba3a8e4642d40cc9f2883f82e49525f8"
+        },
+        "tail": {
+          "width": 960,
+          "height": 600,
+          "bytes": 29290,
+          "sha256": "39682e6ebcc9c0e7d6623c8ec79b8d8048791ecafd9ba97c8f99085eed1e3576"
+        }
+      },
+      "thumbnail": {
+        "width": 320,
+        "height": 200,
+        "bytes": 4994,
+        "sha256": "9d3216c54b41005f76758e0d6df0659a6e13922e983a31a0635ff22de08f1dff"
+      }
+    }
+  },
+  "note": "No rights-cleared atlas for the six subjects. Study checksums describe private proofs, not public resources.",
+  "privateTrio": {
+    "width": 2160,
+    "height": 600,
+    "bytes": 359598,
+    "sha256": "a19a9f7f40634c2a2f21476f4a8cbe11c38e6b617338ad587d2de2d75455ecef"
+  }
+}

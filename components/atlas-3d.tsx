@@ -3,7 +3,6 @@
 import { useState, useRef, useEffect, type ComponentType } from "react";
 import Link from "next/link";
 import { anatomyParts } from "@/data/anatomy";
-import legacyModels from "@/data/atlas-models.json";
 import {
   aircraftAsset,
   hangarPath,
@@ -28,18 +27,16 @@ export function Atlas3D({
     <section className="section" id="aircraft-3d">
       <span className="eyebrow blue">DIGITAL HANGAR</span>
       <h2>{name} · 飞机结构</h2>
-      <AtlasViewer key={slug} asset={asset} slug={slug} image={image} />
+      <AtlasViewer key={slug} asset={asset} image={image} />
     </section>
   );
 }
 
 function AtlasViewer({
   asset,
-  slug,
   image,
 }: {
   asset: HangarAsset;
-  slug: string;
   image: string;
 }) {
   const [Viewer, setViewer] = useState<ComponentType<
@@ -57,9 +54,6 @@ function AtlasViewer({
     [],
   );
   const selected = anatomyParts.find((entry) => entry.id === part);
-  const liveries = legacyModels.find(
-    (entry) => entry.aircraftSlug === slug,
-  )?.liveries;
 
   async function open() {
     const current = ++request.current;
@@ -92,7 +86,6 @@ function AtlasViewer({
           startedAt={startedAt}
           onPart={setPart}
           part={part}
-          liveries={liveries}
         />
       ) : (
         <HangarPoster asset={asset} fallback={image}>

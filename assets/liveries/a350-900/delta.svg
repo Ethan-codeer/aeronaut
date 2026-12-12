@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2048 1024">
+  <title>Delta Air Lines Widget on the Airbus A350-900</title>
+  <desc>Original Delta paint layout adapted to the A350-900 Blender UV coordinates. The geometric mark and outlined titles use the public-domain Delta textlogo cited in candidates.json. Delta retains its trademark rights.</desc>
+  <defs>
+    <g id="titles">
+      <path fill="#98002e" d="M185.7,137.6l-89.3-43V0L185.7,137.6z M192.8,154l-96.4-40.7V154H192.8z"/>
+      <path fill="#e31837" d="M7.1 137.6 96.4 0v94.6z M0 154h96.4v-40.7z"/>
+      <g fill="#003d79">
+        <path d="M268.1,137.6h43.3c44.6,0,71.1-23.1,71.1-61.4S356,14.9,311.4,14.9h-43.3V137.6z M295.5,36.2h15.9c28.9,0,43.4,14.3,43.4,40s-14.5,40-43.4,40h-15.9V36.2z"/>
+        <path d="M475.7 84.4h52.1V63.1h-52.1V36.2h58.9V14.9h-86.4v122.7h88.3v-21.3h-60.8z M692.7 116.3h-52.9V14.9h-27.5v122.7h80.4z M840.7 14.9H730.6v21.3h41.2v101.4h27.6V36.2h41.3z"/>
+        <path d="M1000,137.6h-28.7l-12-30.7h-49.9l-12,30.7h-26.8l51.3-123.2h27.7L1000,137.6z M951.5,86.3l-17.1-43.6l-17.2,43.6H951.5z"/>
+      </g>
+    </g>
+    <path id="belly" d="M55 208V200L110 171Q128 165 220 162H1100C1310 162 1455 165 1590 179L1645 200v8z"/>
+    <g id="tail">
+      <path fill="#0e2346" d="M24 440h464v304H24z"/>
+      <path fill="#e31837" d="M218 540 369 574 327 638 292 744 249 744 246 668 215 613z"/>
+      <path fill="#98002e" d="M369 574 488 599 488 624 347 673 323 744 292 744 327 638z M351 697 488 642 488 744H331z"/>
+      <path fill="#e31837" d="M351 697 488 642 488 664 361 707 346 744h-15z"/>
+    </g>
+  </defs>
+  <path fill="#fff" d="M0 0h2048v1024H0z"/>
+  <g fill="#0e2346">
+    <use xlink:href="#belly"/>
+    <use xlink:href="#belly" transform="translate(2048 200) scale(-1 1)"/>
+    <path d="M992 440h476v196H992z M1502 440h476v196h-476z"/>
+  </g>
+  <use xlink:href="#titles" transform="translate(319 69) scale(.238 .175)"/>
+  <use xlink:href="#titles" transform="translate(1491 269) scale(.238 .175)"/>
+  <use xlink:href="#tail"/>
+  <use xlink:href="#tail" transform="translate(992) scale(-1 1)"/>
+  <path fill="#c51230" d="M992 672h166v96H992z"/>
+</svg>

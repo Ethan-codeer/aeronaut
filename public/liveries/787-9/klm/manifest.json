@@ -1,0 +1,100 @@
+{
+  "airlineSlug": "klm",
+  "nameZh": "荷兰皇家航空",
+  "nameEn": "KLM Royal Dutch Airlines",
+  "era": "2015 fleet identity on the 787-9",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-787-9-klm",
+  "brandColor": "#00a1e4",
+  "design": "天蓝色上机身由一条深蓝色细带与白色机腹分隔。前机身采用白色公司字标，白色垂尾及短舱配天蓝色皇冠。",
+  "story": "参考 KLM 首架 787-9 PH-BHA 在 2016 年和 2017 年的照片。KLM 和该机的资料均确认使用 GEnx-1B。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://boeing.mediaroom.com/2015-11-14-Boeing-KLM-Royal-Dutch-Airlines-Celebrate-Delivery-of-Airlines-First-787-Dreamliner",
+      "title": "Boeing announces delivery of KLM’s first 787-9 in November 2015"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://news.klm.com/air-france-klm-selects-general-electrics-genx-1b-engine-to-power-its-boeing-787-fleet/",
+      "title": "Air France–KLM confirms the GE GEnx-1B installation for its 787-9 fleet"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://www.jetphotos.com/info/787-36113",
+      "title": "PH-BHA airframe record identifies its GEnx-1B engines"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_Royal_Dutch_Airlines,_Boeing_787-9,_PH-BHA.jpg",
+      "title": "KLM 787-9 PH-BHA in the fleet-standard scheme, March 2016"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_787-9_PH-BHA_at_Schiphol_02-10-2017_(PIC_1609).jpg",
+      "title": "Opposite side of PH-BHA at Schiphol, October 2017"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+      "title": "KLM crown and initials, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The sky-blue and navy paint fields were drawn for this UV atlas. The KLM crown and initials use independent circle, cross and simple letter geometry. The Royal Dutch Airlines wordmark uses outlined Liberation Sans lettering. Commons identifies the mark as public-domain text and simple geometry. Trademark rights remain applicable.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "787-9-klm",
+  "schemaVersion": 1,
+  "aircraftSlug": "787-9",
+  "uvVersion": "787-9-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/787-9/klm/basecolor-2k.webp",
+      "sha256": "59fe3f6befa6006455c2c24f1ee2486c3b1d0be62571f5146f8ee9f45288b16d",
+      "bytes": 34364,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/787-9/klm/basecolor-4k.webp",
+      "sha256": "03ae4e386243b6a66422f61c80c85a447644ca377ae667483649b0821d17590d",
+      "bytes": 79898,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/787-9/klm/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 125676,
+      "sha256": "d2dd60ce926d2157537d3b79cf3d89e3a4e09afb39a1044a69450b0719eea4a5"
+    },
+    "side": {
+      "path": "/liveries/787-9/klm/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 21940,
+      "sha256": "9fe8c58bfa8c522831ef4f897ecaa78a3a70057d277e1941141f3567309a1daf"
+    },
+    "tail": {
+      "path": "/liveries/787-9/klm/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 39078,
+      "sha256": "b349854f8e9ecde5d26d0b2333a69c3969b42043c9f2594b494251e0a07edfe4"
+    }
+  },
+  "preview": "/liveries/787-9/klm/preview.webp"
+}

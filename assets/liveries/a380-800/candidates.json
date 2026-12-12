@@ -85,7 +85,7 @@
     "nameEn": "Lufthansa",
     "era": "May 2024",
     "registration": "D-AIMC",
-    "scope": "registration-specific",
+    "scope": "individual-aircraft",
     "category": "standard",
     "museumLiverySlug": null,
     "brandColor": "#0a1d3d",
@@ -99,5 +99,48 @@
     "rightsNote": "Original mesh-specific paint layout with German flag bands and typeset registration. The crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "asiana-airlines",
+    "nameZh": "韩亚航空",
+    "nameEn": "Asiana Airlines",
+    "era": "2014-era Color of Korea",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#b40035",
+    "design": "白色前机身、红色楔形箭头，以及在尾段延伸的灰、红、金、蓝四色涂块。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:HL7625_(aircraft)",
+        "title": "Asiana HL7625 A380-841 and Trent 900 airframe record"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Airbus_A380-800_HL7625_of_Asiana_Airlines_departing_Los_Angeles_International_Airport,_August_2023.jpg",
+        "title": "Port appearance of HL7625 in August 2023"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:HL7625@HKG_(20181205135851).jpg",
+        "title": "Starboard appearance of HL7625 in December 2018"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines,_HL7625,_Airbus_A380-841_(49593360662).jpg",
+        "title": "Orthogonal port-side reference for Asiana A380-841 HL7625"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+        "title": "Asiana uppercase titles and two-segment chevron, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original UV layout for the four simple paint fields. The titles and two-segment chevron follow the public-domain text and geometric elements in the cited logo record. The national flag is independently drawn. Asiana retains its trademark rights.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
   }
 ]

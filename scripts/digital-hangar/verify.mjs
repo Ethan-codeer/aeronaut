@@ -11,17 +11,7 @@ import { getBounds } from "@gltf-transform/functions";
 import validator from "gltf-validator";
 import { MeshoptDecoder } from "meshoptimizer";
 import sharp from "sharp";
-
-const slugs = [
-  "a320neo",
-  "a350-900",
-  "a380-800",
-  "737-max-8",
-  "747-8i",
-  "787-9",
-  "c919",
-  "e195-e2",
-];
+import { aircraftSlugs as slugs } from "./fleet.mjs";
 const renders = [
   "front-quarter.webp",
   "side.webp",

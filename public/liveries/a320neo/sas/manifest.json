@@ -1,0 +1,94 @@
+{
+  "airlineSlug": "sas",
+  "nameZh": "北欧航空",
+  "nameEn": "SAS Scandinavian Airlines",
+  "era": "2019–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a320neo-sas",
+  "brandColor": "#143788",
+  "design": "银白色机身、前段浅灰 SAS 字标与蓝色后机身，尾翼保留白色 SAS 字标。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:SE-ROY_(aircraft)",
+      "title": "SAS SE-ROY CFM A320-251N airframe record"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:SE-RUC_(aircraft)",
+      "title": "SAS SE-RUC CFM A320-251N airframe record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-ROY,_Airbus_A320-251N_(49581186022).jpg",
+      "title": "Anna Zvereva, SE-ROY in the 2019 silver and blue livery"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:SAS,_SE-RUC,_Airbus_A320-251N.jpg",
+      "title": "Starboard appearance of SAS A320-251N SE-RUC"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Scandinavian_Airlines_logo.svg",
+      "title": "SAS letterform logo, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The silver and blue paint fields and Nordic flag colors are original to this UV layout. The SAS letters follow the cited public-domain textlogo. SAS retains trademark rights to its marks.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a320neo-sas",
+  "schemaVersion": 1,
+  "aircraftSlug": "a320neo",
+  "uvVersion": "a320neo-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a320neo/sas/basecolor-2k.webp",
+      "sha256": "8f44c85961caff8a69e188aa079f61a19d4a21bf4c35a7c9f8e328b2ce923241",
+      "bytes": 28124,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a320neo/sas/basecolor-4k.webp",
+      "sha256": "31b58c047782a4d6afd46631ff49b9fcff79ceb8db20fdd1998f9ee502b339ef",
+      "bytes": 64720,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a320neo/sas/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 95628,
+      "sha256": "a9932d2d0445b8b5453b60807da201c973fdf1adcc6bb3bb091d1c777be324af"
+    },
+    "side": {
+      "path": "/liveries/a320neo/sas/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 18602,
+      "sha256": "0fe08e1ba537654e6bf43f0d8752c6daf0c3191ed6899a1ba07500f0a7315b95"
+    },
+    "tail": {
+      "path": "/liveries/a320neo/sas/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 23246,
+      "sha256": "fa7f33f7ba9469a12e4741327d3847cee0ed9d0d75cd1b0d6a8f306e98eb0bae"
+    }
+  },
+  "preview": "/liveries/a320neo/sas/preview.webp"
+}

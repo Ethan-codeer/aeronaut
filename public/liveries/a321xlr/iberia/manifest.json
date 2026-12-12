@@ -1,0 +1,90 @@
+{
+  "airlineSlug": "iberia",
+  "nameZh": "伊比利亚航空",
+  "nameEn": "Iberia",
+  "era": "A321XLR 机队标准涂装，2024 年起",
+  "scope": "fleet-standard",
+  "category": "standard",
+  "registration": null,
+  "museumLiverySlug": "3d-a321xlr-iberia",
+  "brandColor": "#cf142d",
+  "design": "白色机身配红色伊比利亚航空字样，红色从后机身延伸至垂尾，尾顶以白色弧带衬托金黄色，外侧翼尖也采用红色。",
+  "story": "伊比利亚航空于 2024 年成为 A321XLR 的首家运营商。这套机队涂装以首架 EC-OIL 的交付照片和波士顿进近照片为参考，短舱按 CFM LEAP-1A 构型绘制。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "title": "Iberia Airbus A321XLR fleet page",
+      "url": "https://www.iberia.com/gb/fleet/iberia/A321XLR/"
+    },
+    {
+      "kind": "appearance",
+      "title": "Airbus October 2024 delivery release, EC-OIL starboard image and CFM LEAP-1A confirmation",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2024-10-airbus-delivers-first-a321xlr-to-iberia"
+    },
+    {
+      "kind": "appearance",
+      "title": "EC-OIL photographed port side on final approach to Boston in March 2025",
+      "url": "https://commons.wikimedia.org/wiki/File:Iberia_Airbus_A321XLR_EC-OIL_on_final_approach_to_Boston_March_2025_4.jpg"
+    },
+    {
+      "kind": "rights",
+      "title": "Wikimedia Commons Logotipo de Iberia.svg, public-domain textlogo with trademark notice",
+      "url": "https://commons.wikimedia.org/wiki/File:Logotipo_de_Iberia.svg"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The paint layout and placement on the UV atlas are original. Iberia lettering and nacelle ribbon outlines use the exact Wikimedia Commons logo marked PD-textlogo and Trademarked. Photographs serve as placement references. The fleet-standard artwork omits the reference aircraft's registration, aircraft name, and small decals.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a321xlr-iberia",
+  "schemaVersion": 1,
+  "aircraftSlug": "a321xlr",
+  "uvVersion": "a321xlr-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a321xlr/iberia/basecolor-2k.webp",
+      "sha256": "b74483e55600ed9c619a56b5f19215332762416a7da11bf085dd80ce56528e4d",
+      "bytes": 31648,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a321xlr/iberia/basecolor-4k.webp",
+      "sha256": "5e5d3938e6cfe9b2bd226fd1d92ba6fbc4b13b7e644e86fbdfc6c45a72e5263f",
+      "bytes": 69826,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a321xlr/iberia/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 128036,
+      "sha256": "16184b03b8b05712bfc6cd58aa4bb14be14f7a38dd41e17d928637b90389a60b"
+    },
+    "side": {
+      "path": "/liveries/a321xlr/iberia/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20118,
+      "sha256": "0d38a8a7520996623b2b5087da5a8efdc8eabca8e5dbb424a3f2eb0b1fe2dc60"
+    },
+    "tail": {
+      "path": "/liveries/a321xlr/iberia/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 41772,
+      "sha256": "27f9d9fa6770785b2aa0e289c129b1285c138ace7262117145068de60c5c909e"
+    }
+  },
+  "preview": "/liveries/a321xlr/iberia/preview.webp"
+}

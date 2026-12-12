@@ -1,5 +1,9 @@
 AERONAUT V1.3 — original teaching meshes
 
+This offline archive retains the seven original GLBs and their validation
+report. The site serves the historical poster images for the Livery Museum.
+Run scripts/v13-models.mjs from the repository root to regenerate the GLBs.
+
 These seven assets are independently generated schematic exterior models, parameterized for the named subtype's public overall dimensions. They are NOT detailed manufacturer geometry. The meshes intentionally simplify nose sections, aerofoils, sweep transitions, nacelles, pylons, landing gear and cockpit glazing. They must be presented with the schematic limitation visible.
 
 A320neo: sharklet-style upper tips, two engines, narrow-body dimensions.
@@ -10,7 +14,10 @@ A380-800: full double-deck oval section, four engines, fence-style tips, five la
 C919: narrow body dimensions, raised tips and cockpit mask.
 E195-E2: narrow/fine body and large engines, long high-aspect wing, unwingleted raked tips.
 
-The only available paint designs are original AERONAUT Ocean and AERONAUT Sunset. BOTH are Concept Livery designs; neither represents a real operator, a historical paint scheme, or manufacturer endorsement. Paint is supplied as actual mesh materials (AeronautPaint / AeronautAccent), not a 2D photo masquerading as a UV texture. Switching those colors requires no geometry reload. Upper hull white, lower hull navy, turquoise cheatline and fin flash, glazing, fan, gear and metal detail are independently batched.
+The archived GLBs use the original AERONAUT Ocean concept palette. Upper hull
+white, lower hull navy, turquoise cheatline and fin flash, glazing, fan, gear
+and metal detail are independently batched. The paint is original educational
+artwork.
 
 Mesh parts have partId metadata; selecting highlights their schematic external mesh geometry. No animations, independent hinged surfaces, cabin interiors or engineering internals are included. Do not advertise gear/flap/rudder motion or engineering precision.
 

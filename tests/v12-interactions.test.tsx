@@ -124,6 +124,18 @@ describe("V1.2 React interactions (DOM simulation, not browser layout)", () => {
       screen.getByText(`${liveries.length} / ${liveries.length} 件视觉档案`),
     ).toBeTruthy();
   });
+  it("finds 3D liveries for operators without a standalone airline page", () => {
+    render(<LiveryGallery />);
+    fireEvent.change(screen.getByLabelText("航空公司"), {
+      target: { value: "easyjet" },
+    });
+    expect(screen.getByRole("status").textContent).toContain(
+      `1 / ${liveries.length} 件视觉档案`,
+    );
+    expect(
+      screen.getByRole("link", { name: /易捷航空.*A320neo/ }),
+    ).toBeTruthy();
+  });
   it("keeps airport list search and selection usable with an unavailable map", () => {
     render(<AirportBrowser />);
     expect(screen.getByText("地图服务不可用，保留列表")).toBeTruthy();

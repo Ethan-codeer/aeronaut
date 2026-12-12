@@ -1,0 +1,100 @@
+{
+  "airlineSlug": "klm",
+  "nameZh": "荷兰皇家航空",
+  "nameEn": "KLM Royal Dutch Airlines",
+  "era": "Fleet-standard scheme photographed on PH-BVP in 2017 and 2018",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-777-300er-klm",
+  "brandColor": "#00a1e4",
+  "design": "天蓝色上机身与暖白色机腹之间有一条深蓝细带。白色垂尾和 GE90 短舱带有天蓝色皇冠标志。",
+  "story": "参考 PH-BVP 在曼谷和阿姆斯特丹的照片，核对波音 777-300ER 上的机队标准涂装。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.jetphotos.com/info/777-44555",
+      "title": "KLM PH-BVP, Boeing 777-306ER, manufacturer serial number 44555"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge90",
+      "title": "GE Aerospace GE90-115B installation for the Boeing 777-300ER"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_(34385255580).jpg",
+      "title": "PH-BVP starboard paint at Bangkok Suvarnabhumi, 17 May 2017"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_departing_from_Amsterdam_(35335247790).jpg",
+      "title": "PH-BVP port titles and nacelle paint at Schiphol, 3 July 2017"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_Boeing_777-300ER_PH-BVP_(45165840345).jpg",
+      "title": "PH-BVP starboard side in flight at Schiphol, 4 May 2018"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+      "title": "KLM crown and initials, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The sky-blue field and navy belt were drawn for the 777-300ER UV atlas. The KLM crown and initials use independently drawn circles, a cross, and simple letter geometry. Commons identifies that mark as public-domain text and simple geometry. The Royal Dutch Airlines titles use outlined Liberation Sans lettering. Trademark rights remain applicable. Reference photographs are used for placement only. The atlas depicts the fleet scheme and omits registration, aircraft name, and small decals.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "777-300er-klm",
+  "schemaVersion": 1,
+  "aircraftSlug": "777-300er",
+  "uvVersion": "777-300er-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/777-300er/klm/basecolor-2k.webp",
+      "sha256": "1d99826a46a9af2722cbeb91b6743013f0535b2bc09cf3cdcb90ce90f8c101c2",
+      "bytes": 29350,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/777-300er/klm/basecolor-4k.webp",
+      "sha256": "922452b9f98e34f082134001e9a340fd0b6d2177b39c2636cd4dd349e26423e4",
+      "bytes": 68426,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/777-300er/klm/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 127834,
+      "sha256": "548565abb62995dbfed12d2678c0b5d26c1d976993514697f9e62bfc4eaa174c"
+    },
+    "side": {
+      "path": "/liveries/777-300er/klm/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20062,
+      "sha256": "7caff26a324efca8b8ce31471a5c388cd6db6e82df314509730349a69ae393ef"
+    },
+    "tail": {
+      "path": "/liveries/777-300er/klm/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 42382,
+      "sha256": "1e225a815f9d6c88092cda2bf44158c2e0c70141e602eff2e9fc7c15b4e8b633"
+    }
+  },
+  "preview": "/liveries/777-300er/klm/preview.webp"
+}

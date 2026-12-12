@@ -1,0 +1,99 @@
+{
+  "airlineSlug": "airasia",
+  "nameZh": "亚洲航空",
+  "nameEn": "AirAsia",
+  "era": "2016-era red scheme",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a320neo-airasia",
+  "brandColor": "#ce1430",
+  "design": "红色机身主体与尾翼，搭配白色机鼻、尾段斜带和大型 airasia.com 字样。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.cfmaeroengines.com/press-articles/airasia-takes-delivery-of-its-first-leap-1a-powered-a320neo",
+      "title": "CFM International, AirAsia first LEAP-1A A320neo delivery in September 2016"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:9M-AGA_(aircraft)",
+      "title": "AirAsia A320-251N 9M-AGA airframe record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:9M-AGA_(30224719374).jpg",
+      "title": "AirAsia A320-251N 9M-AGA in November 2016"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Asia_Airbus_A320Neo_9M-AGE.jpg",
+      "title": "Starboard appearance of AirAsia A320-251N 9M-AGE"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:AirAsia_Airbus_A320neo_9M-AGF_Kota_Kinabalu_2024_(01).jpg",
+      "title": "Underside appearance of AirAsia A320-251N 9M-AGF in 2024"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:AirAsia_New_Logo.svg",
+      "title": "AirAsia brush-script text and circle, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original model-specific red and white paint fields and independently typeset website titles. The italic brush lettering uses the cited public-domain textlogo. AirAsia retains its trademark rights.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a320neo-airasia",
+  "schemaVersion": 1,
+  "aircraftSlug": "a320neo",
+  "uvVersion": "a320neo-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a320neo/airasia/basecolor-2k.webp",
+      "sha256": "e09c3817817e81423aabe9286e1712664c2b044ba0807666d391327f2bda35ff",
+      "bytes": 68530,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a320neo/airasia/basecolor-4k.webp",
+      "sha256": "43c0e6224701dae70dd82996ee7d693ee6fe1371325cad816764f5926fc81613",
+      "bytes": 151962,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a320neo/airasia/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 102032,
+      "sha256": "d79beef4962bd32a16d630afebaf15cfe27531e0b6e3f1bd30152a11224f160f"
+    },
+    "side": {
+      "path": "/liveries/a320neo/airasia/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 24144,
+      "sha256": "4c2ceac31ca223c60ba40dfe75b7b6f028cc24f28465cc8d4ca09bf1c120fde6"
+    },
+    "tail": {
+      "path": "/liveries/a320neo/airasia/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 33880,
+      "sha256": "a885e25d6eccb41bb13d39f3f79a2dd47871f5edb7f2bde368dd6365ae96f0e3"
+    }
+  },
+  "preview": "/liveries/a320neo/airasia/preview.webp"
+}

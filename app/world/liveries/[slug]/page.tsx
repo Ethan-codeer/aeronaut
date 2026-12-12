@@ -1,6 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { liveries, getLivery, getLiveryOrganization } from "@/data/liveries";
+import { exhibitBySlug } from "@/data/special";
+import { modelStudies } from "@/data/special/models";
+import { SpecialDetail, Studio } from "@/components/liveries/showcase";
+import {
+  legacyLiveries,
+  liveries,
+  getLivery,
+  getLiveryOrganization,
+} from "@/data/liveries";
 import {
   aircraftLiveries,
   liveryExplorerUrl,
@@ -10,7 +18,9 @@ import { getAirline } from "@/data/airlines";
 import { PageHeading } from "@/components/ui";
 import { LicensedPhoto } from "@/components/licensed-photo";
 export function generateStaticParams() {
-  return liveries.map((l) => ({ slug: l.slug }));
+  return [...liveries.map((l) => l.slug), ...legacyLiveries.keys()].map(
+    (slug) => ({ slug }),
+  );
 }
 export async function generateMetadata({
   params,
@@ -41,7 +51,11 @@ export default async function Livery({
         title={l.name}
         description={`${organization} · ${l.aircraftModel}`}
       />
-      {models.length > 0 && !l.media ? (
+      {exhibitBySlug(l.slug) ? (
+        <SpecialDetail id={l.slug} />
+      ) : modelStudies.some((m) => m.entry.museumLiverySlug === l.slug) ? (
+        <Studio id={l.slug} />
+      ) : models.length > 0 && !l.media ? (
         <figure className="paper-panel">
           <img
             src={models[0].preview}
@@ -84,11 +98,7 @@ export default async function Livery({
               </Link>
             ))}
             {l.aircraftSlug && (
-              <Link
-                href={`/atlas/${l.aircraftSlug}${l.modelId ? "#aircraft-3d" : ""}`}
-              >
-                对应机型与 3D 探索 ↗
-              </Link>
+              <Link href={`/atlas/${l.aircraftSlug}`}>对应机型百科 ↗</Link>
             )}
             <Link href="/academy/tails">看机尾猜航司 ↗</Link>
           </div>
@@ -103,7 +113,7 @@ export default async function Livery({
             {l.concept
               ? "原创概念涂装，不代表真实运营"
               : l.scope === "fleet-standard"
-                ? "机队标准涂装（照片为代表机型）"
+                ? `机队标准涂装${l.media ? "（照片为代表机型）" : ""}`
                 : "特定飞机或特别主题涂装"}
           </p>
           {l.photoDate && (

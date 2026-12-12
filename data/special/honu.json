@@ -1,0 +1,186 @@
+[
+  {
+    "id": "ana-flying-honu-lani",
+    "registration": "JA381A",
+    "subtype": "Airbus A380-841",
+    "engines": "4 × Rolls-Royce Trent 970",
+    "introducedYear": 2019,
+    "retiredYear": null,
+    "liveryStatus": "active",
+    "periodNote": "2018 年 12 月，蓝色涂装在汉堡亮相。全日空于 2019 年 3 月接收这架飞机，5 月 24 日开通成田至檀香山的 A380 定期航班。",
+    "design": "驾驶舱后上方是一只睁开的眼睛，深色瞳孔旁留着一弯眼白。天蓝色龟甲沿上层舷窗向后展开，前鳍从下层舱门旁伸向机腹。右后方可以看清跟着大海龟游动的两只小海龟。",
+    "story": "在夏威夷语中，honu 指绿海龟。全日空为成田至檀香山航线征集了 2,197 件设计，最终选中 Chihiro Masuoka 的《海龟一家》。第一架飞机用全日空的蓝色表现夏威夷的晴空。",
+    "storyEn": "In Hawaiian, honu means green sea turtle. ANA chose Chihiro Masuoka’s “Sea Turtle Family” from 2,197 entries for its Narita–Honolulu service. On the first aircraft, ANA blue evokes the Hawaiian sky.",
+    "rightsNote": "实机照片按各自许可缩小并转为 WebP，保留完整画面。照片许可不授予海龟图案及 ANA 标识的独立使用权，尚未确认可公开分发模型贴图。",
+    "sources": [
+      {
+        "label": "全日空 · 海龟一家设计征集",
+        "url": "https://www.anahd.co.jp/group/en/pr/201703/20170306.html"
+      },
+      {
+        "label": "全日空 · 首架交付与首航安排",
+        "url": "https://www.anahd.co.jp/group/en/pr/201903/20190321.html"
+      },
+      {
+        "label": "全日空 · 天空、海洋与落日三色设计",
+        "url": "https://www.anahd.co.jp/group/en/pr/201812/20181213.html"
+      },
+      {
+        "label": "全日空 · 成田至檀香山航班与角色名称",
+        "url": "https://www.ana.co.jp/en/jp/international/area/hawaii/a380/"
+      },
+      {
+        "label": "全日空 · A380 发动机与客舱配置",
+        "url": "https://www.ana.co.jp/en/jp/guide/prepare/seatmap/international/a380/"
+      },
+      {
+        "label": "JA Search · JA381A 注册与制造序号",
+        "url": "https://jasearch.info/aircraft_hist.html?r_number=JA381A"
+      },
+      {
+        "label": "Wikimedia Commons · JA381A 机历、运营方与彩绘名称",
+        "url": "https://commons.wikimedia.org/wiki/Category:JA381A_(aircraft)"
+      }
+    ],
+    "photos": [
+      {
+        "side": "left",
+        "file": "/images/special/ana-flying-honu-lani-left.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:JA381A_NRT_27.12.23_(53483036983).jpg",
+        "attribution": "Michael Steffen",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "note": "成田，左侧进近照。"
+      },
+      {
+        "side": "right",
+        "file": "/images/special/ana-flying-honu-lani-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:ANA_Airbus_A380_JA381A_in_Narita.jpg",
+        "attribution": "Kuroc622",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "成田，2019 年 8 月 10 日。右后方视角，机首被机翼遮挡，可见两只小海龟。"
+      }
+    ]
+  },
+  {
+    "id": "ana-flying-honu-kai",
+    "registration": "JA382A",
+    "subtype": "Airbus A380-841",
+    "engines": "4 × Rolls-Royce Trent 970",
+    "introducedYear": 2019,
+    "retiredYear": null,
+    "liveryStatus": "active",
+    "periodNote": "2019 年 5 月 15 日，全日空接收第二架 A380。6 月，Kai 加入成田至檀香山航线。",
+    "design": "机鼻两侧的眼睛都眯成向上拱起的弧线，嘴角微微上扬。海绿色从机鼻延伸到龟甲，前鳍的深绿色斑块由浅色细线分隔。白色尾翼上的蓝色 ANA 字样与另两架相同。",
+    "story": "Kai 的绿色取自夏威夷近海清澈的海水。全日空原定 7 月才让它载客，提前交付使它在 6 月就能与蓝色的 Lani 一起飞往檀香山。",
+    "storyEn": "The clear waters off Hawaii inspired Kai’s emerald green. ANA originally planned a July debut, but an early handover allowed Kai to join the blue Lani on the Honolulu route in June.",
+    "rightsNote": "实机照片按各自许可缩小并转为 WebP，保留完整画面。照片许可不授予海龟图案及 ANA 标识的独立使用权，尚未确认可公开分发模型贴图。",
+    "sources": [
+      {
+        "label": "全日空 · 第二架交付、微笑表情与提前运营",
+        "url": "https://www.anahd.co.jp/group/en/pr/201905/20190518.html"
+      },
+      {
+        "label": "全日空 · 天空、海洋与落日三色设计",
+        "url": "https://www.anahd.co.jp/group/en/pr/201812/20181213.html"
+      },
+      {
+        "label": "全日空 · 成田至檀香山航班与角色名称",
+        "url": "https://www.ana.co.jp/en/jp/international/area/hawaii/a380/"
+      },
+      {
+        "label": "全日空 · A380 发动机与客舱配置",
+        "url": "https://www.ana.co.jp/en/jp/guide/prepare/seatmap/international/a380/"
+      },
+      {
+        "label": "JA Search · JA382A 注册与制造序号",
+        "url": "https://jasearch.info/aircraft_hist.html?r_number=JA382A"
+      },
+      {
+        "label": "Wikimedia Commons · JA382A 机历、运营方与彩绘名称",
+        "url": "https://commons.wikimedia.org/wiki/Category:JA382A_(aircraft)"
+      }
+    ],
+    "photos": [
+      {
+        "side": "left",
+        "file": "/images/special/ana-flying-honu-kai-left.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:JA382A_NRT_27.12.23_(53483304780).jpg",
+        "attribution": "Michael Steffen",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "note": "成田，左侧进近照。"
+      },
+      {
+        "side": "right",
+        "file": "/images/special/ana-flying-honu-kai-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_All_Nippon_Airways_Airbus_A380-841_JA382A_@_RJAA_2026-06-12.jpg",
+        "attribution": "S5A-0043",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "note": "成田，2026 年 6 月 12 日。右侧可以看清闭眼的笑脸和深绿色前鳍。"
+      }
+    ]
+  },
+  {
+    "id": "ana-flying-honu-ka-la",
+    "registration": "JA383A",
+    "subtype": "Airbus A380-841",
+    "engines": "4 × Rolls-Royce Trent 970",
+    "introducedYear": 2023,
+    "retiredYear": null,
+    "liveryStatus": "active",
+    "periodNote": "2020 年的试飞照片已可见橙色彩绘。2021 年 10 月，这架飞机在日本注册为 JA383A。全日空将它的首个定期航班安排在 2023 年 10 月 20 日。",
+    "design": "橙红色龟甲取自夏威夷的落日。睁开的眼睛外侧有三根上翘的睫毛，机鼻下方是一条深色笑线。沿下层舷窗看向机尾，可以找到同样带着笑脸的小海龟。",
+    "story": "全日空把第三只海龟称为 Lā，英文官网写作 LA。它在法国试飞时用的是 F-WWAL，机头起落架舱门上已经写着 383。后来，这架飞机以 JA383A 的注册号加入成田至檀香山的定期航班。",
+    "storyEn": "ANA calls the third turtle Lā, written as LA on its English website. During tests in France the aircraft flew as F-WWAL, already carrying 383 on the nose gear doors. It later joined the scheduled Narita–Honolulu service as JA383A.",
+    "rightsNote": "实机照片按各自许可缩小并转为 WebP，保留完整画面。照片许可不授予海龟图案及 ANA 标识的独立使用权，尚未确认可公开分发模型贴图。",
+    "sources": [
+      {
+        "label": "全日空 · 第三架定期航班安排",
+        "url": "https://www.anahd.co.jp/group/en/pr/202308/20230822.html"
+      },
+      {
+        "label": "全日空 · 天空、海洋与落日三色设计",
+        "url": "https://www.anahd.co.jp/group/en/pr/201812/20181213.html"
+      },
+      {
+        "label": "全日空 · 成田至檀香山航班与角色名称",
+        "url": "https://www.ana.co.jp/en/jp/international/area/hawaii/a380/"
+      },
+      {
+        "label": "全日空 · A380 发动机与客舱配置",
+        "url": "https://www.ana.co.jp/en/jp/guide/prepare/seatmap/international/a380/"
+      },
+      {
+        "label": "JA Search · JA383A 注册与制造序号",
+        "url": "https://jasearch.info/aircraft_hist.html?r_number=JA383A"
+      },
+      {
+        "label": "Wikimedia Commons · JA383A 机历、运营方与彩绘名称",
+        "url": "https://commons.wikimedia.org/wiki/Category:JA383A_(aircraft)"
+      }
+    ],
+    "photos": [
+      {
+        "side": "left",
+        "file": "/images/special/ana-flying-honu-ka-la-left.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:JA383A_NRT_28.12.23_(53483225724).jpg",
+        "attribution": "Michael Steffen",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "note": "成田，左侧进近照。"
+      },
+      {
+        "side": "right",
+        "file": "/images/special/ana-flying-honu-ka-la-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Airbus_A380_ANA_(Kai_La_Livery)_F-WWAL.jpg",
+        "attribution": "Arthur CHI YEN",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "note": "图卢兹，2020 年 10 月 21 日。右侧为同一架飞机的试飞状态，机尾可见临时注册号 F-WWAL。"
+      }
+    ]
+  }
+]

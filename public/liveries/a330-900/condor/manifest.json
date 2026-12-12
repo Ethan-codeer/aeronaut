@@ -1,0 +1,90 @@
+{
+  "airlineSlug": "condor",
+  "nameZh": "神鹰航空 · Island",
+  "nameEn": "Condor Island",
+  "era": "D-ANRA 的 2022 年 Island 涂装",
+  "scope": "individual-aircraft",
+  "category": "special",
+  "registration": "D-ANRA",
+  "museumLiverySlug": "3d-a330-900-condor",
+  "brandColor": "#009b69",
+  "design": "绿白条纹环绕机身并延伸至垂尾。黑色 condor 字样位于前舱窗下方，圆形标识出现在机头、垂尾与白色发动机短舱。",
+  "story": "D-ANRA 是装备 Trent 7000 的 Airbus A330-941。Island 是神鹰航空以度假目的地为主题的条纹配色之一。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "title": "D-ANRA Airbus A330-941, serial 1966, Green Island livery",
+      "url": "https://commons.wikimedia.org/wiki/Category:D-ANRA_(aircraft)"
+    },
+    {
+      "kind": "appearance",
+      "title": "D-ANRA Island green livery right side and nacelles",
+      "url": "https://commons.wikimedia.org/wiki/File:D-ANRA_AIRCRAFT_Airbus_A330-941.jpg"
+    },
+    {
+      "kind": "appearance",
+      "title": "Condor newsroom appearance reference for its green A330neo",
+      "url": "https://commons.wikimedia.org/wiki/File:Csm_condor-a330neo-island_e8158c3abe.jpg"
+    },
+    {
+      "kind": "rights",
+      "title": "Condor 2022 wordmark and monogram, Commons PD-textlogo and trademark notice",
+      "url": "https://commons.wikimedia.org/wiki/File:Condor_logo_2022.svg"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original UV layout of parallel rectangular green and white bands. The Condor wordmark and geometric monogram use the public-domain textlogo source. Trademark rights remain with Condor. Appearance photos are cited only.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a330-900-condor",
+  "schemaVersion": 1,
+  "aircraftSlug": "a330-900",
+  "uvVersion": "a330-900-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a330-900/condor/basecolor-2k.webp",
+      "sha256": "388b31bbfaf20745098e90710bdeb91edca57619d60cb66b76a1e7a24b557e8b",
+      "bytes": 27748,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a330-900/condor/basecolor-4k.webp",
+      "sha256": "30603c5738db45175b36bd30ccc6f9c24bb56f4b47e678bafb86169b5da7f532",
+      "bytes": 61392,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a330-900/condor/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 123658,
+      "sha256": "8d833f4b3946554fe77148f4c55ed92a57d16fc6d0d5da1132af1a01ee158415"
+    },
+    "side": {
+      "path": "/liveries/a330-900/condor/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20464,
+      "sha256": "5019a3204fb89ff0aa938ecccac869af05a1e2456a50bcef598175ec4cc4a617"
+    },
+    "tail": {
+      "path": "/liveries/a330-900/condor/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 39538,
+      "sha256": "bb166c9851c0c19d46d18bd34087a2e940873c419981174f7fab2f62c894f929"
+    }
+  },
+  "preview": "/liveries/a330-900/condor/preview.webp"
+}

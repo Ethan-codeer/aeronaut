@@ -12,10 +12,11 @@
     "sources": [
       { "kind": "fleet", "url": "https://english.comac.cc/products/ca/", "title": "COMAC C919 program milestones and May 2023 commercial entry" },
       { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:20240107_Comac_C919_of_China_Eastern_Airlines_(B-919D)_at_SHA.jpg", "title": "Standard China Eastern C919 B-919D, Shanghai, January 2024" },
-      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:China_Eastern_Airlines_logo.svg", "title": "China Eastern mark copyright page, with US-specific public-domain assessment" }
+      { "kind": "rights", "url": "https://en.wikipedia.org/wiki/File:China_Eastern_Airlines_logo.svg", "title": "China Eastern mark copyright page, with US-specific public-domain assessment" },
+      { "kind": "rights", "url": "https://www.tmkoo.com/spw-ws!info.php?idEn=7d5ec9ca4366fe4f", "title": "Chinese Trademark Review and Adjudication Board decision No. 85445 (2018), recognizing the revised swallow's copyright" }
     ],
     "rightsStatus": "pending-review",
-    "rightsNote": "The source provides a US public-domain assessment and leaves source-country copyright unresolved. The release requires clearance for the revised swallow mark. The reference photograph is used for appearance only.",
+    "rightsNote": "The Wikimedia file's public-domain assessment is specific to the United States. Decision No. 85445 (2018) reports registration of the 2014 swallow as an artistic work on September 6, 2017 and recognizes China Eastern Airlines' prior copyright in China. Permission for global redistribution of the livery artwork remains pending. The reference photograph is used for appearance only.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-08"
   },

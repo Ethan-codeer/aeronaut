@@ -10,6 +10,7 @@ import {
   act,
 } from "@testing-library/react";
 import { ThreeExplorer } from "../../components/three-explorer/explorer";
+import { Atlas3D } from "../../components/atlas-3d";
 const fake = vi.hoisted(() => ({
   dispose: vi.fn(),
   view: vi.fn(),
@@ -54,11 +55,23 @@ vi.mock("../../data/digital-hangar.json", () => ({
 vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
   default: [
     {
+      id: "747-8i-unreleased",
+      aircraftSlug: "747-8i",
+      uvVersion: "747-8i-v1",
+      airlineSlug: "unreleased",
+      nameZh: "未获授权",
+      category: "special",
+      rightsStatus: "pending-review",
+      verificationStatus: "verified",
+    },
+    {
       id: "747-8i-test-airline",
       aircraftSlug: "747-8i",
       uvVersion: "747-8i-v1",
       airlineSlug: "test-airline",
       nameZh: "测试航司",
+      rightsStatus: "cleared",
+      verificationStatus: "verified",
       category: "standard",
       museumLiverySlug: "test-airline-story",
       textures: {
@@ -66,6 +79,23 @@ vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
         ultra: { baseColor: "/test/4k.webp" },
       },
       preview: "/test/preview.webp",
+    },
+    {
+      id: "747-8i-test-airline-retro",
+      aircraftSlug: "747-8i",
+      uvVersion: "747-8i-v1",
+      airlineSlug: "test-airline",
+      liverySlug: "test-airline-retro",
+      nameZh: "测试航司复古涂装",
+      rightsStatus: "cleared",
+      verificationStatus: "verified",
+      category: "historical",
+      museumLiverySlug: "test-airline-retro-story",
+      textures: {
+        balanced: { baseColor: "/test/retro-2k.webp" },
+        ultra: { baseColor: "/test/retro-4k.webp" },
+      },
+      preview: "/test/retro-preview.webp",
     },
   ],
 }));
@@ -291,6 +321,60 @@ describe("independent 3D explorer UI with simulated renderer", () => {
     expect(fake.create).toHaveBeenCalledTimes(2);
     expect(window.location.search).toContain("livery=test-airline");
     expect(window.location.search).toContain("quality=ultra");
+  });
+  it("keeps a historical scheme distinct from its airline's standard scheme", async () => {
+    readyMock();
+    window.history.replaceState(
+      null,
+      "",
+      "/lab/3d-explorer?aircraft=747-8i&livery=test-airline-retro",
+    );
+    render(<ThreeExplorer />);
+    await waitFor(() =>
+      expect(fake.setLivery).toHaveBeenCalledWith({
+        baseColor: "/test/retro-2k.webp",
+      }),
+    );
+    const story = await screen.findByRole("link", { name: /探索涂装故事/ });
+    expect(story.getAttribute("href")).toBe(
+      "/world/liveries/test-airline-retro-story",
+    );
+    fireEvent.click(screen.getByRole("button", { name: "测试航司" }));
+    await waitFor(() =>
+      expect(fake.setLivery).toHaveBeenLastCalledWith({
+        baseColor: "/test/2k.webp",
+      }),
+    );
+    expect(fake.create).toHaveBeenCalledTimes(1);
+    await waitFor(() =>
+      expect(new URLSearchParams(window.location.search).get("livery")).toBe(
+        "test-airline",
+      ),
+    );
+  });
+  it("ignores retired concept links and opens a neutral model", async () => {
+    readyMock();
+    window.history.replaceState(
+      null,
+      "",
+      "/lab/3d-explorer?aircraft=747-8i&livery=aeronaut-ocean",
+    );
+    render(<ThreeExplorer />);
+    fireEvent.click(screen.getByRole("button", { name: /启用3D探索/ }));
+    const white = await screen.findByRole("button", { name: "Default White" });
+    expect(white.getAttribute("aria-pressed")).toBe("true");
+    expect(fake.setLivery).not.toHaveBeenCalled();
+    expect(new URLSearchParams(window.location.search).has("livery")).toBe(false);
+  });
+  it("exposes only neutral and airline liveries in the Atlas viewer", async () => {
+    readyMock();
+    render(<Atlas3D slug="747-8" name="747-8" image="/test/747.webp" />);
+    fireEvent.click(screen.getByRole("button", { name: /启用此机型 3D/ }));
+    await screen.findByRole("button", { name: "测试航司" });
+    expect(screen.queryByRole("button", { name: "未获授权" })).toBeNull();
+    expect(screen.getByRole("button", { name: "Default White" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: /Ocean|Sunset|概念/ })).toBeNull();
+    expect(screen.queryByRole("option", { name: "概念" })).toBeNull();
   });
   it("can cancel the module activation before mounting the renderer", async () => {
     readyMock();

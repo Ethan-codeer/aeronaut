@@ -1,0 +1,94 @@
+{
+  "airlineSlug": "delta",
+  "nameZh": "达美航空",
+  "nameEn": "Delta Air Lines",
+  "era": "2017–present",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a350-900-delta",
+  "brandColor": "#0e2346",
+  "design": "白色上机身与深蓝色腹部、深蓝发动机短舱，以及尾翼上的红色 Widget 几何图形。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://www.delta.com/us/en/aircraft/airbus/a350",
+      "title": "Delta Air Lines Airbus A350-900 fleet and specifications"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:N501DN_(aircraft)",
+      "title": "Delta Airbus A350-941 N501DN first-delivery airframe record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:N501DN@PEK_(20191024164855).jpg",
+      "title": "Delta A350-941 N501DN at Beijing, October 2019"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_%E2%80%98N501DN%E2%80%99_Delta_Air_Lines_(48630855503).jpg",
+      "title": "Delta A350-941 N501DN showing front titles, engines and tail"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg",
+      "title": "Delta Widget and wordmark, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "The atlas uses original model-specific navy fields and independently drawn geometric fin paint. The fuselage uses public-domain letter outlines and geometric Widget from the cited U.S. textlogo. Delta retains its trademarks, which identify the depicted aircraft. Photo pixels are excluded.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a350-900-delta",
+  "schemaVersion": 1,
+  "aircraftSlug": "a350-900",
+  "uvVersion": "a350-900-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a350-900/delta/basecolor-2k.webp",
+      "sha256": "f1354a7e7e9b51f4aa6cb63b6ad078000776254137c17618f13454a57685d946",
+      "bytes": 29934,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a350-900/delta/basecolor-4k.webp",
+      "sha256": "0588da82a7c76e9a6460e226f79957025887a09d75df12673f72f9207dbcbce1",
+      "bytes": 66660,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a350-900/delta/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 95218,
+      "sha256": "83ee38dcd0161d532b80e631308d3d153cb286b3397dd10a9a4b445c04bf0a7d"
+    },
+    "side": {
+      "path": "/liveries/a350-900/delta/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 15858,
+      "sha256": "67fb42ec1bb93f9bb8d63e371bf4aad2b40a86f482070ee1f3261fa7f5a8f12a"
+    },
+    "tail": {
+      "path": "/liveries/a350-900/delta/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 26140,
+      "sha256": "cde7305907c6566b6aaf5257eb75fc7c8ed008c029a492a32187d859147d427d"
+    }
+  },
+  "preview": "/liveries/a350-900/delta/preview.webp"
+}

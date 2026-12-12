@@ -79,5 +79,28 @@
     "rightsNote": "Original mesh-specific paint layout and German flag bands. The actual crane and lettering paths are from the public-domain textlogo documented by Commons. Lufthansa marks retain trademark status and appear on this identified educational aircraft depiction. No reference-photo pixels are used.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "delta",
+    "nameZh": "达美航空",
+    "nameEn": "Delta Air Lines",
+    "era": "2017–present",
+    "registration": null,
+    "scope": "fleet-standard",
+    "category": "standard",
+    "museumLiverySlug": null,
+    "brandColor": "#0e2346",
+    "design": "白色上机身与深蓝色腹部、深蓝发动机短舱，以及尾翼上的红色 Widget 几何图形。",
+    "sources": [
+      { "kind": "fleet", "url": "https://www.delta.com/us/en/aircraft/airbus/a350", "title": "Delta Air Lines Airbus A350-900 fleet and specifications" },
+      { "kind": "fleet", "url": "https://commons.wikimedia.org/wiki/Category:N501DN_(aircraft)", "title": "Delta Airbus A350-941 N501DN first-delivery airframe record" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:N501DN@PEK_(20191024164855).jpg", "title": "Delta A350-941 N501DN at Beijing, October 2019" },
+      { "kind": "appearance", "url": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_%E2%80%98N501DN%E2%80%99_Delta_Air_Lines_(48630855503).jpg", "title": "Delta A350-941 N501DN showing front titles, engines and tail" },
+      { "kind": "rights", "url": "https://commons.wikimedia.org/wiki/File:Delta_logo.svg", "title": "Delta Widget and wordmark, Commons PD-textlogo and trademark notice" }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "The atlas uses original model-specific navy fields and independently drawn geometric fin paint. The fuselage uses public-domain letter outlines and geometric Widget from the cited U.S. textlogo. Delta retains its trademarks, which identify the depicted aircraft. Photo pixels are excluded.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
   }
 ]

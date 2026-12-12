@@ -1,0 +1,94 @@
+{
+  "airlineSlug": "asiana-airlines",
+  "nameZh": "韩亚航空",
+  "nameEn": "Asiana Airlines",
+  "era": "2014-era Color of Korea",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-a380-800-asiana-airlines",
+  "brandColor": "#b40035",
+  "design": "白色前机身、红色楔形箭头，以及在尾段延伸的灰、红、金、蓝四色涂块。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://commons.wikimedia.org/wiki/Category:HL7625_(aircraft)",
+      "title": "Asiana HL7625 A380-841 and Trent 900 airframe record"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Airbus_A380-800_HL7625_of_Asiana_Airlines_departing_Los_Angeles_International_Airport,_August_2023.jpg",
+      "title": "Port appearance of HL7625 in August 2023"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:HL7625@HKG_(20181205135851).jpg",
+      "title": "Starboard appearance of HL7625 in December 2018"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines,_HL7625,_Airbus_A380-841_(49593360662).jpg",
+      "title": "Orthogonal port-side reference for Asiana A380-841 HL7625"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines.svg",
+      "title": "Asiana uppercase titles and two-segment chevron, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original UV layout for the four simple paint fields. The titles and two-segment chevron follow the public-domain text and geometric elements in the cited logo record. The national flag is independently drawn. Asiana retains its trademark rights.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "a380-800-asiana-airlines",
+  "schemaVersion": 1,
+  "aircraftSlug": "a380-800",
+  "uvVersion": "a380-800-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/a380-800/asiana-airlines/basecolor-2k.webp",
+      "sha256": "42c2a0e7482bb1c61c8c8ee2a2f4625ce3539a6505390608306c2623e9629852",
+      "bytes": 35418,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/a380-800/asiana-airlines/basecolor-4k.webp",
+      "sha256": "fbbda586c1f40884cb837029ba185826de2b183d1880eba887a26b852bb8a60f",
+      "bytes": 76666,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/a380-800/asiana-airlines/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 94870,
+      "sha256": "58242d8cedcec831d1cb86a4f9d0fa8c9f4f7bb4f33e3048bda4d0ede0363758"
+    },
+    "side": {
+      "path": "/liveries/a380-800/asiana-airlines/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20004,
+      "sha256": "c6129401a93d4ab791a774657d7f44db90c628da712f27d7451c30b267972414"
+    },
+    "tail": {
+      "path": "/liveries/a380-800/asiana-airlines/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 28076,
+      "sha256": "a1f83874cb3e8cc9c9ef4b2099bffb8cff485a2238e4e998e7b47be4ede95af7"
+    }
+  },
+  "preview": "/liveries/a380-800/asiana-airlines/preview.webp"
+}

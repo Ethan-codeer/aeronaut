@@ -61,5 +61,50 @@
     "rightsNote": "The atlas uses independent vectors for solid-color fields, plain lettering and an original one-color interpretation of the traditional taegeuk with a circle and S-shaped divider. The historical logo source documents the originality and trademark treatment of the traditional components. The current paint is shown editorially and its marks remain trademarks.",
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "liverySlug": "lufthansa-retro",
+    "nameZh": "汉莎航空 60 周年复古",
+    "nameEn": "Lufthansa 60th Anniversary Retro",
+    "era": "2015 anniversary repaint",
+    "registration": "D-ABYT",
+    "scope": "individual-aircraft",
+    "category": "special",
+    "museumLiverySlug": null,
+    "brandColor": "#153b73",
+    "design": "深蓝色窗线贯穿机身，搭配浅灰机腹、黑色雷达罩和蓝底黄圆鹤标。",
+    "story": "D-ABYT 于 2015 年以复古涂装加入机队，纪念汉莎战后恢复运营 60 周年。",
+    "sources": [
+      {
+        "kind": "fleet",
+        "url": "https://commons.wikimedia.org/wiki/Category:D-ABYT_(Boeing_747-8)",
+        "title": "Boeing 747-830 D-ABYT, construction number 37844 and line number 1513"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://www.airlinereporter.com/2015/02/photos-lufthansa-paints-boeing-747-8-intercontinental-retro-livery/",
+        "title": "Lufthansa paint-hangar photos and February 2015 anniversary livery report"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_(Retro_livery)_Boeing_747-8_(D-ABYT)_at_Frankfurt_Airport.jpg",
+        "title": "D-ABYT in the retro livery, viewed from the starboard side"
+      },
+      {
+        "kind": "appearance",
+        "url": "https://commons.wikimedia.org/wiki/File:Deutsche_Lufthansa_Boeing_747-830_Intercontinental_D-ABYT_(retro_livery)_at_JFK_Airport.jpg",
+        "title": "D-ABYT in the retro livery at John F. Kennedy International Airport"
+      },
+      {
+        "kind": "rights",
+        "url": "https://commons.wikimedia.org/wiki/File:Lufthansa_Logo_(Crane).svg",
+        "title": "Lufthansa circular crane, Commons PD-textlogo and trademark notice"
+      }
+    ],
+    "rightsStatus": "cleared",
+    "rightsNote": "Original blue cheatline, gray lower-fuselage geometry, yellow disks, simple titles and registration. The crane was independently drawn using simple geometry in line with the Commons PD-textlogo record. The Lufthansa mark remains subject to applicable trademark rights and identifies the aircraft editorially.",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-10"
   }
 ]

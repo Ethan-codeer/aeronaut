@@ -17,7 +17,7 @@ const paintSlots = [
 const [action, selected] = process.argv.slice(2);
 if (
   !["prepare", "finalize", "catalog"].includes(action) ||
-  (action !== "catalog" && !selected)
+  (action === "catalog" ? selected : !selected)
 ) {
   throw Error(
     "Usage: node scripts/digital-hangar/livery/pack.mjs prepare <aircraft> | finalize <aircraft> | catalog",
@@ -31,16 +31,25 @@ const museum = await json(join(root, "data/liveries.json"));
 const rightsReviewed = ({ rightsStatus, verificationStatus }) =>
   rightsStatus === "cleared" && verificationStatus === "verified";
 const catalog = [];
-for (const aircraft of geometry) {
+for (const aircraft of selected ? [{ slug: selected }] : geometry) {
   const slug = aircraft.slug;
-  if (selected && selected !== slug) continue;
+  const { uvVersion } = await json(
+    join(root, "public/models/digital-hangar", slug, "metadata.json"),
+  );
+  if (!uvVersion || (action === "catalog" && aircraft.uvVersion !== uvVersion)) {
+    throw Error(`Geometry and catalog UV versions disagree for ${slug}`);
+  }
   const folder = join(sourceRoot, slug);
   if (!(await readdir(folder)).includes("candidates.json")) continue;
   const candidates = await json(join(folder, "candidates.json"));
   for (const candidate of candidates.filter(rightsReviewed)) {
-    const { airlineSlug, museumLiverySlug } = candidate;
+    const { airlineSlug, liverySlug = airlineSlug, museumLiverySlug } = candidate;
+    const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
     if (
-      !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(airlineSlug) ||
+      !slugPattern.test(airlineSlug) ||
+      !slugPattern.test(liverySlug) ||
+      !["standard", "special", "historical"].includes(candidate.category) ||
+      candidate.concept ||
       !candidate.rightsNote ||
       !candidate.verifiedAt ||
       !["fleet", "appearance", "rights"].every((kind) =>
@@ -49,11 +58,11 @@ for (const aircraft of geometry) {
         ),
       )
     ) {
-      throw Error(`Incomplete provenance for ${slug}/${airlineSlug}`);
+      throw Error(`Incomplete provenance for ${slug}/${liverySlug}`);
     }
-    const prefix = `/liveries/${slug}/${airlineSlug}`;
-    const dest = join(publicRoot, slug, airlineSlug);
-    const input = await readFile(join(folder, `${airlineSlug}.svg`));
+    const prefix = `/liveries/${slug}/${liverySlug}`;
+    const dest = join(publicRoot, slug, liverySlug);
+    const input = await readFile(join(folder, `${liverySlug}.svg`));
     const textures = {};
     await mkdir(dest, { recursive: true });
     for (const [quality, file, width] of [
@@ -79,7 +88,7 @@ for (const aircraft of geometry) {
       };
     }
     if (action === "prepare") {
-      console.log(slug, airlineSlug);
+      console.log(slug, liverySlug);
       continue;
     }
     const imagery = {};
@@ -87,7 +96,7 @@ for (const aircraft of geometry) {
       const bytes = await readFile(join(dest, `${view}.webp`));
       const { width, height, format } = await sharp(bytes).metadata();
       if (format !== "webp" || width !== 960 || height !== 600)
-        throw Error(`Invalid preview for ${slug}/${airlineSlug}`);
+        throw Error(`Invalid preview for ${slug}/${liverySlug}`);
       imagery[view] = {
         path: `${prefix}/${view}.webp`,
         width,
@@ -106,16 +115,7 @@ for (const aircraft of geometry) {
         (candidate.scope !== "individual-aircraft" ||
           entry.registration === candidate.registration),
     );
-    const { uvVersion } = await json(
-      join(root, "public/models/digital-hangar", slug, "metadata.json"),
-    );
-    if (
-      !uvVersion ||
-      (action === "catalog" && aircraft.uvVersion !== uvVersion)
-    ) {
-      throw Error(`Geometry and catalog UV versions disagree for ${slug}`);
-    }
-    const id = `${slug}-${airlineSlug}`;
+    const id = `${slug}-${liverySlug}`;
     const manifest = {
       ...candidate,
       id,

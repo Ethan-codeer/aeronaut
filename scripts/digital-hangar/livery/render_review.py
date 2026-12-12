@@ -31,10 +31,12 @@ def main():
     parser.add_argument("slug")
     parser.add_argument("--master", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--mode", choices=["geometry","details","livery"], required=True)
+    parser.add_argument("--mode", choices=["geometry","details","livery","collection"], required=True)
     parser.add_argument("--texture", type=Path)
     parser.add_argument("--review-spec", type=Path)
     parser.add_argument("--size", type=int)
+    parser.add_argument("--outboard-offset", type=float, default=0,
+                        help="Review only: move outboard paint islands down in normalized UV space")
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     args.output.mkdir(parents=True,exist_ok=True)
     spec = json.loads(args.review_spec.read_text()) if args.review_spec else load(args.slug).SPEC
@@ -70,7 +72,30 @@ def main():
 
     if args.texture is None:
         parser.error("--mode livery requires --texture")
+    if args.outboard_offset:
+        # In-memory preview only. Never save the master or change production UVs.
+        changed = 0
+        for obj in scene.objects:
+            if not obj.name.endswith("engine 2 nacelle and bypass duct"):
+                continue
+            mesh = obj.data
+            for face in mesh.polygons:
+                if mesh.materials[face.material_index].name == "paint_engine":
+                    for index in face.loop_indices:
+                        uv = mesh.uv_layers.active.data[index].uv
+                        uv.y -= args.outboard_offset
+                        if not 0 <= uv.y <= 1:
+                            raise ValueError("Outboard island exceeds atlas")
+                    changed += 1
+        if not changed:
+            raise ValueError("No outboard paint faces")
     attach_atlas(args.texture)
+    if args.mode == "collection":
+        shot("right", (1, 0, 0))
+        shot("front-right", (.84, .84, .37), frame="front-quarter")
+        shot("detail", (-1, .32, .12), (0, length * (.24 if args.slug=="747-8i" else .32), spec["diameter"] * .10),
+             max(spec["diameter"] * 3, length * .38))
+        return
     shot("preview",STUDIO_VIEWS["front-quarter"],frame="front-quarter")
     shot("side",STUDIO_VIEWS["side"])
     fin = spec["fin"]

@@ -1,0 +1,95 @@
+{
+  "airlineSlug": "air-canada",
+  "nameZh": "加拿大航空",
+  "nameEn": "Air Canada",
+  "era": "2017 fleet identity on the 737-8",
+  "registration": null,
+  "scope": "fleet-standard",
+  "category": "standard",
+  "museumLiverySlug": "3d-737-max-8-air-canada",
+  "brandColor": "#1c1e22",
+  "design": "白色机身配黑色风挡周边、机腹、短舱与垂尾。红色枫叶圆标位于两侧前机身和垂尾。",
+  "story": "C-FSDB 在 2018 年和 2023 年的照片显示了两侧布局。展品以 LEAP-1B 版 737-8 呈现这一代加航标准涂装。",
+  "sources": [
+    {
+      "kind": "fleet",
+      "url": "https://airlinegeeks.com/2017/11/01/air-canada-rolls-first-boeing-737-max-out-of-paint-shop/",
+      "title": "First Air Canada 737 MAX 8 emerges wearing the 2017 paint scheme"
+    },
+    {
+      "kind": "fleet",
+      "url": "https://www.safran-group.com/products-services/leap-1b-new-generation-engine-single-aisle-commercial-jets",
+      "title": "Safran confirms LEAP-1B is the only engine offered on the Boeing 737 MAX"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:C-FSDB_29042018LHR_(41861298341).jpg",
+      "title": "Air Canada 737 MAX 8 C-FSDB at Heathrow on 29 April 2018"
+    },
+    {
+      "kind": "appearance",
+      "url": "https://commons.wikimedia.org/wiki/File:C-FSDB_Boeing_737-Max_8_Air_Canada_SJU_21.1.23_(54326437697).jpg",
+      "title": "Opposite side of Air Canada C-FSDB at San Juan in January 2023"
+    },
+    {
+      "kind": "rights",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Canada_logo.svg",
+      "title": "Air Canada typography and maple rondel, Commons PD-textlogo and trademark notice"
+    }
+  ],
+  "rightsStatus": "cleared",
+  "rightsNote": "Original Blender UV layout and paint fields. The lettering and maple rondel use the Commons PD-textlogo outlines. The Canadian flag is constructed from simple fields and the same maple outline. The airline marks identify the operator in the editorial exhibit and remain subject to applicable trademark rights.",
+  "verificationStatus": "verified",
+  "verifiedAt": "2026-12-10",
+  "id": "737-max-8-air-canada",
+  "schemaVersion": 1,
+  "aircraftSlug": "737-max-8",
+  "uvVersion": "737-max-8-v1",
+  "textures": {
+    "balanced": {
+      "baseColor": "/liveries/737-max-8/air-canada/basecolor-2k.webp",
+      "sha256": "f54295f823b202cebedef390e654d5d8035e6514098484cb01fce1be99b4e852",
+      "bytes": 25662,
+      "width": 2048,
+      "height": 1024
+    },
+    "ultra": {
+      "baseColor": "/liveries/737-max-8/air-canada/basecolor-4k.webp",
+      "sha256": "522f0247fbdb865f0d76578ca2958a3e66fee429469819707f1e47eae4d0a98c",
+      "bytes": 58880,
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "materialSlots": [
+    "paint_fuselage",
+    "paint_fuselage_belly",
+    "paint_vertical_tail",
+    "paint_engine",
+    "paint_winglet"
+  ],
+  "imagery": {
+    "preview": {
+      "path": "/liveries/737-max-8/air-canada/preview.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 121480,
+      "sha256": "c617451628a3af68135497e1862c2843522be53f9a5fabee8bda1470b96407ba"
+    },
+    "side": {
+      "path": "/liveries/737-max-8/air-canada/side.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 20520,
+      "sha256": "a5da515c9f4f0eba519f64f7dca9ad6a99b4ca365f9770013d8535f7a5cc0dd5"
+    },
+    "tail": {
+      "path": "/liveries/737-max-8/air-canada/tail.webp",
+      "width": 960,
+      "height": 600,
+      "bytes": 27320,
+      "sha256": "47f13415568e602465ba4a513746251c4065a4654537642f70d376d10746a33a"
+    }
+  },
+  "preview": "/liveries/737-max-8/air-canada/preview.webp"
+}

@@ -8,7 +8,7 @@ import {
   useCallback,
   type ComponentType,
 } from "react";
-import { readExplorerQuery } from "@/data/aircraft-liveries";
+import { liveryKey, readExplorerQuery } from "@/data/aircraft-liveries";
 import {
   hangarAssets,
   hangarPath,
@@ -88,8 +88,16 @@ export function ThreeExplorer() {
       if (!query) return;
       setSlug(query.slug);
       setInitialQuality(query.quality);
-      setInitialLivery(query.livery?.airlineSlug ?? "");
-      if (query.livery) void activate("viewer");
+      setInitialLivery(query.livery ? liveryKey(query.livery) : "");
+      if (query.livery) {
+        void activate("viewer");
+      } else {
+        const url = new URL(window.location.href);
+        if (url.searchParams.has("livery")) {
+          url.searchParams.delete("livery");
+          window.history.replaceState(window.history.state, "", url);
+        }
+      }
     });
     return () => {
       closed = true;

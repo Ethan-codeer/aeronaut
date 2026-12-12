@@ -1,0 +1,74 @@
+{
+  "slug": "767-300er",
+  "name": "Boeing 767-300ER",
+  "license": "CC0-1.0",
+  "uvVersion": "767-300er-v1",
+  "dimensions": {
+    "length": 54.94,
+    "span": 47.57,
+    "height": 15.85,
+    "diameter": 5.03
+  },
+  "sources": [
+    {
+      "title": "Boeing 767 Airplane Characteristics for Airport Planning, Rev K, sections 2.2.2, 2.3.2, 2.4.3, 2.7 and 7.3",
+      "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/767_REV_K.pdf",
+      "evidence": "Boeing gives 54.94 m length, 47.57 m original span, 5.03 m shell width, 5.41 m shell depth, 18.62 m stabilizer span, 9.30 m main gear span, 22.76 m wheelbase and GE inlet at station 18.54 m. Nominal 15.85 m height lies within the parked range of 15.39–16.03 m."
+    },
+    {
+      "title": "GE Aerospace CF6 engine family, CF6-80C2 product specifications",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/cf6",
+      "evidence": "GE's technical table identifies the CF6-80C2. Boeing lists that engine series for the -300ER and labels its nacelle position and projected diameter."
+    },
+    {
+      "title": "Air Europa 767-300ER exterior, Wikimedia Commons photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Air_Europa_767-300ER.jpg",
+      "evidence": "Visual cross-check for the classic Boeing nose, smooth wingtips and the two-axle main gear. No photo is used as a texture."
+    }
+  ],
+  "notes": [
+    "The original 47.57 m wing ends in a rounded conventional tip. Retrofitted blended winglets and the 767-400ER raked tip are outside this configuration.",
+    "The GE CF6-80C2 installation uses a short fan cowl with a projecting smooth hot-stream nozzle and plug.",
+    "The original passenger door layout includes two overwing exit pairs and two-axle main bogies. Other 767 operators selected different door or engine configurations.",
+    "Airfoil sections, exact static deflection, panel fasteners and internal engine shapes are visual approximations based on the published exterior drawings."
+  ],
+  "variants": {
+    "ultra": {
+      "modelingAndExportSeconds": 27.38,
+      "triangles": 248620,
+      "bytes": 2347124,
+      "sha256": "47169510658b39f82ac62537e8ade721a541b9c11dc2edff6628493060e413c0",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    },
+    "balanced": {
+      "modelingAndExportSeconds": 15.74,
+      "triangles": 111300,
+      "bytes": 1123536,
+      "sha256": "00697d0d01db3f9ab6f495df38a5afc427750d605797663c6468b79f5f25ffee",
+      "primitives": 32,
+      "materials": 18,
+      "textures": 0
+    }
+  },
+  "renders": [
+    "front-quarter.webp",
+    "side.webp",
+    "front.webp",
+    "top.webp",
+    "rear-quarter.webp"
+  ],
+  "coordinates": {
+    "units": "metres",
+    "up": "+Y",
+    "forward": "-Z"
+  },
+  "preview": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 16,
+    "width": 1200,
+    "height": 750
+  }
+}
