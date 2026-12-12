@@ -40,3 +40,9 @@ Linux Chromium 和桌面 WebKit 触控模拟均验证了窄屏、系列左右切
 上一个原站版本为 Sites 14，提交 2e3e070946ba87eb9ffcd9b2d39e9bdccdbb97a3。GitHub 上一次稳定 main 为 110ba1ec3b6c01ef54d1404023afebbbbdd487b1，保留 v1.4.1。回滚网站时重新部署 Sites 14。代码回滚可从 main 开分支对本次合并执行 git revert -m 1，注意这也会撤回此前仅在 Sites 的扩编。如需保留 12 架模型，以 2e3e070 为回滚树并验证。不会重写 main 历史。
 
 专题功能提交 b4c8b8d667c6097e73e9c93f5e42bd46eaa2149b。最终源码、部署核验与发布状态见本版本发布记录。
+
+## 正式站点核验 · 2026-12-12
+
+- [变更 #3](https://github.com/Ethan-codeer/aeronaut/pull/3) 的 [GitHub Actions](https://github.com/Ethan-codeer/aeronaut/actions/runs/48961447241) 已通过。合并提交为 [632ea1a83f99f10515104158bd5113e4149fb448](https://github.com/Ethan-codeer/aeronaut/commit/632ea1a83f99f10515104158bd5113e4149fb448)。
+- [原网站](https://aeronaut-v1.ycwang1110.chatgpt.site) 已部署 Sites 第 15 版。构建源 405c4be202c959596d35c9307d0bd44aa0f43370 与合并提交的 Git 树一致。打包文件 55,210,918 字节，托管服务已接收。最大 Git 跟踪文件 5,616,986 字节。已核实 15 个公网页面，按 SHA-256 核实 156 个线上文件，包括全部 24 个 GLB、46 张已发布纹理、69 张原有预览及审查图、11 张实机照片、6 张新增 Blender 图。未发现内部试绘文件混入静态导出。
+- [GitHub Release · AERONAUT — Special Livery Collection](https://github.com/Ethan-codeer/aeronaut/releases/tag/v1.4.2) 已标为预发布。标签 v1.4.2 指向上述合并提交。已核实 GitHub Latest 仍为 v1.4.1。后续文档提交只补充此核验结果。
