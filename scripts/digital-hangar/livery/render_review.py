@@ -31,7 +31,7 @@ def main():
     parser.add_argument("slug")
     parser.add_argument("--master", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--mode", choices=["geometry","details","livery"], required=True)
+    parser.add_argument("--mode", choices=["geometry","details","livery","collection"], required=True)
     parser.add_argument("--texture", type=Path)
     parser.add_argument("--review-spec", type=Path)
     parser.add_argument("--size", type=int)
@@ -71,6 +71,12 @@ def main():
     if args.texture is None:
         parser.error("--mode livery requires --texture")
     attach_atlas(args.texture)
+    if args.mode == "collection":
+        shot("right", (1, 0, 0))
+        shot("front-right", (.84, .84, .37), frame="front-quarter")
+        shot("detail", (-1, .32, .12), (0, length * (.24 if args.slug=="747-8i" else .32), spec["diameter"] * .10),
+             max(spec["diameter"] * 3, length * .38))
+        return
     shot("preview",STUDIO_VIEWS["front-quarter"],frame="front-quarter")
     shot("side",STUDIO_VIEWS["side"])
     fin = spec["fin"]
