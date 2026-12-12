@@ -1,3 +1,5 @@
+import archive from "@/data/liveries.json";
+import { exhibits } from "@/data/special";
 import { liveries, getLiveryOrganization } from "@/data/liveries";
 import { PageHeading } from "@/components/ui";
 import photoCredits from "@/data/photo-credits.json";
@@ -13,9 +15,9 @@ export default function Credits() {
         <h2>数字机库模型与涂装授权</h2>
         <p>
           数字机库的 Blender 原创几何、中性材质及白模渲染图采用 CC0 1.0。
-          航司涂装的来源及权利说明列在涂装详情中。
-          各机型的 3D 页面列出几何资料与尺寸来源。开发者性能调试继续使用旧版
-          FlightGear 747-8I，适用 GPL-2.0-only。
+          航司涂装的来源及权利说明列在涂装详情中。 各机型的 3D
+          页面列出几何资料与尺寸来源。开发者性能调试继续使用旧版 FlightGear
+          747-8I，适用 GPL-2.0-only。
         </p>
         <div className="related-links">
           <a href="/models/digital-hangar/LICENSE.txt">
@@ -43,12 +45,29 @@ export default function Credits() {
           </a>
         </p>
         <h3>涂装图像逐件署名</h3>
-        {liveries
+        {exhibits.flatMap((s) =>
+          s.photos.slice(1).map((p) => (
+            <p key={p.file}>
+              <a href={"/world/liveries/" + s.id}>
+                {s.nameEn} · {p.side}
+              </a>{" "}
+              — © {p.attribution} · <a href={p.licenseUrl}>{p.license}</a> ·{" "}
+              <a href={p.source}>原作与来源 ↗</a> · WebP
+            </p>
+          )),
+        )}
+        {[
+          ...liveries,
+          ...archive.filter((r) =>
+            ["ana-a380", "ana-r2d2", "emirates-expo"].includes(r.slug),
+          ),
+        ]
           .filter((l) => l.media)
           .map((l) => (
-            <p key={l.slug}>
+            <p key={l.media!.file}>
               <a href={`/world/liveries/${l.slug}`}>
-                {getLiveryOrganization(l)} · {l.name}
+                {getLiveryOrganization(l as (typeof liveries)[number])} ·{" "}
+                {l.name}
               </a>{" "}
               — © {l.media!.attribution} ·{" "}
               <a href={l.media!.licenseUrl || l.media!.source}>

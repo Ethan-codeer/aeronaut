@@ -61,6 +61,8 @@ export interface AircraftLivery {
 
 export const aircraftLiveries = (catalog as AircraftLivery[]).filter(
   (livery) =>
+    livery.rightsStatus === "cleared" &&
+    livery.verificationStatus === "verified" &&
     aircraftAsset(livery.aircraftSlug)?.uvVersion === livery.uvVersion,
 );
 

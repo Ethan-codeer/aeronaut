@@ -7,6 +7,7 @@ import {
   liveryKey,
   type AircraftLivery,
 } from "@/data/aircraft-liveries";
+import { categoriesFor } from "@/data/special/models";
 import styles from "./livery-selector.module.css";
 
 const labels = {
@@ -33,9 +34,9 @@ export function LiverySelector({
   const [category, setCategory] = useState<keyof typeof labels | "all">("all");
   const selected = real.find((livery) => liveryKey(livery) === active);
   const choices = real.filter(
-    (livery) => category === "all" || category === livery.category,
+    (livery) => category === "all" || categoriesFor(livery).includes(category),
   );
-  const categories = [...new Set(real.map((livery) => livery.category))];
+  const categories = [...new Set(real.flatMap(categoriesFor))];
   if (!real.length) return null;
 
   return (
@@ -96,8 +97,7 @@ export function LiverySelector({
       {loading && (
         <p role="status">
           正在载入{" "}
-          {real.find((entry) => liveryKey(entry) === loading)?.nameZh ??
-            "涂装"}
+          {real.find((entry) => liveryKey(entry) === loading)?.nameZh ?? "涂装"}
           …
         </p>
       )}
@@ -111,11 +111,23 @@ export function LiverySelector({
       )}
       {selected && (
         <p>
+          {selected.registration && <strong>{selected.registration} · </strong>}
           {selected.era} ·{" "}
           <Link href={`/world/liveries/${selected.museumLiverySlug}`}>
             探索涂装故事 ↗
           </Link>
         </p>
+      )}
+      {categories.includes("special") && (
+        <Link href="/world/liveries/special">特别涂装专题 ↗</Link>
+      )}
+      {real[0]?.aircraftSlug === "a380-800" && (
+        <Link href="/world/liveries/collections/ana-flying-honu">
+          Flying Honu · 对比三架实机照片 ↗
+        </Link>
+      )}
+      {real[0]?.aircraftSlug === "787-9" && (
+        <Link href="/world/liveries/special">787-9 · 特别涂装摄影档案 ↗</Link>
       )}
       <small lang="en">{liveryRightsStatement}</small>
     </section>

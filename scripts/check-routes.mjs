@@ -41,6 +41,16 @@ const routes = [
     "/academy/cockpit",
     "/academy/tails",
     "/world/liveries",
+    "/world/liveries/special",
+    "/world/liveries/collections/ana-flying-honu",
+    ...["honu", "jet", "international"].flatMap((group) =>
+      JSON.parse(
+        readFileSync(
+          new URL(`../data/special/${group}.json`, import.meta.url),
+          "utf8",
+        ),
+      ).map((s) => "/world/liveries/" + s.id),
+    ),
     "/world/airports",
     ...["dictionary", "liveries", "airports"].flatMap((name) =>
       JSON.parse(

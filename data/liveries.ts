@@ -1,3 +1,4 @@
+import { exhibits } from "./special";
 import records from "./liveries.json";
 import { aircraftLiveries } from "./aircraft-liveries";
 import { getAircraft } from "./aircraft";
@@ -29,8 +30,43 @@ export interface Livery {
   sources: { label: string; url: string }[];
   verifiedAt: string;
 }
-const archive = records as Livery[];
+export const legacyLiveries = new Map([
+  ["ana-a380", "ana-flying-honu-lani"],
+  ["emirates-expo", "emirates-expo-2020"],
+]);
+const archive = (records as Livery[]).filter(
+  (l) => !legacyLiveries.has(l.slug) && !exhibits.some((s) => s.id === l.slug),
+);
+const specialRecords: Livery[] = exhibits.map((s) => ({
+  slug: s.id,
+  airlineSlug: getAirline(s.airlineSlug)?.slug ?? null,
+  ...(s.airlineSlug === "air-new-zealand"
+    ? { organizationName: "新西兰航空", country: "新西兰" }
+    : {}),
+  nameEn: s.nameEn,
+  name: s.nameZh + " · " + s.nameEn,
+  manufacturer: s.aircraftSlug === "787-9" ? "Boeing" : "Airbus",
+  scope: s.scope,
+  introducedYear: s.introducedYear,
+  era: s.introducedYear
+    ? Math.floor(s.introducedYear / 10) * 10 + " 年代"
+    : "待核实",
+  category: "特别涂装",
+  aircraftSlug: s.aircraftSlug,
+  aircraftModel: s.subtype,
+  design: s.design,
+  story: s.story,
+  period: null,
+  periodNote: s.periodNote,
+  registration: s.registration,
+  photoDate: null,
+  media: s.photos[0] ?? null,
+  mediaStatus: s.photos.length ? "licensed" : "download-rate-limited",
+  sources: s.sources,
+  verifiedAt: s.verifiedAt,
+}));
 export const liveries = [
+  ...specialRecords,
   ...archive,
   ...aircraftLiveries.flatMap((entry): Livery[] => {
     if (archive.some((livery) => livery.slug === entry.museumLiverySlug))
@@ -75,7 +111,7 @@ export const liveries = [
   }),
 ];
 export const getLivery = (slug: string) =>
-  liveries.find((l) => l.slug === slug);
+  liveries.find((l) => l.slug === (legacyLiveries.get(slug) ?? slug));
 export const liveriesForAirline = (slug: string) =>
   liveries.filter((l) => l.airlineSlug === slug);
 

@@ -1,4 +1,5 @@
 "use client";
+import { exhibitBySlug } from "@/data/special";
 import { useState } from "react";
 import Link from "next/link";
 import {
@@ -16,7 +17,11 @@ const modelsByMuseumSlug = new Map(
 );
 
 function airlineSlug(livery: Livery) {
-  return livery.airlineSlug ?? modelsByMuseumSlug.get(livery.slug)?.airlineSlug;
+  return (
+    livery.airlineSlug ??
+    exhibitBySlug(livery.slug)?.airlineSlug ??
+    modelsByMuseumSlug.get(livery.slug)?.airlineSlug
+  );
 }
 
 const operatorChoices = new Map<string, string>();
@@ -43,7 +48,7 @@ export function LiveryGallery() {
       (country === "全部" || getLiveryCountry(l) === country) &&
       (era === "全部" || l.era === era) &&
       (manufacturer === "全部" || maker === manufacturer) &&
-      `${l.name} ${l.nameEn ?? ""} ${getLiveryOrganization(l)} ${a?.nameEn ?? ""} ${l.aircraftModel} ${l.design}`
+      `${l.slug.replaceAll("-", " ")} ${airlineSlug(l)?.replaceAll("-", " ") ?? ""} ${l.name} ${l.registration ?? ""} ${l.nameEn ?? ""} ${getLiveryOrganization(l)} ${a?.nameEn ?? ""} ${l.aircraftModel} ${l.design}`
         .toLowerCase()
         .includes(query.trim().toLowerCase()) &&
       (category === "全部" || l.category === category)

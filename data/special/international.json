@@ -1,0 +1,98 @@
+[
+  {
+    "id": "emirates-expo-2020",
+    "registration": "A6-EEU",
+    "subtype": "Airbus A380-861",
+    "engines": "4 × Engine Alliance GP7270",
+    "introducedYear": 2021,
+    "retiredYear": 2022,
+    "liveryStatus": "historical",
+    "periodNote": "2021 年 9 月 28 日亮相。2022 年 3 月 20 日仍可见世博会字样，到同年 12 月 10 日已改为 Destination Dubai。具体改装日期待考。",
+    "design": "亮蓝色从机头延伸到垂尾。左舷写着 BE PART OF THE MAGIC，右舷写着 DUBAI EXPO。舱门旁的乘务员举着邀请牌，右侧两台发动机短舱分别标出展览的起止月份。",
+    "story": "机身写着 Expo，展期却藏在发动机上。右翼外侧发动机写着 OCT 2021，内侧发动机写着 MAR 2022。早在 2017 年，阿联酋航空就开始在白色机身上贴世博会圆环。到了 A6-EEU，工程团队剥去原漆，用 11 种颜色重绘全机，连机腹的红色航司标识也换成了橙色的 Dubai Expo 字样。",
+    "storyEn": "Look at the two engines on the right. One reads OCT 2021 and the other MAR 2022, the dates of Expo 2020 Dubai. Emirates had used ring decals on white aircraft since 2017. For A6-EEU the team stripped the original paint and applied eleven colours, even replacing the red branding underneath with orange Dubai Expo lettering.",
+    "rightsNote": "实机照片缩小后转为 WebP，保留完整画面。未确认世博会图案、人物形象和航司标识的独立再发行许可。实机使用 GP7270，站内 A380 模型使用 Trent 900。",
+    "sources": [
+      {
+        "label": "阿联酋航空 · A6-EEU 全机涂装与展期",
+        "url": "https://www.emirates.com/media-centre/emirates-takes-expo-2020-dubais-message-to-the-skies-with-its-first-ever-full-aircraft-livery/"
+      },
+      {
+        "label": "阿联酋航空 · 早期世博会圆环贴花",
+        "url": "https://www.emirates.com/media-centre/emirates-completes-installation-of-expo-2020-dubai-livery-on-40-aircraft/"
+      },
+      {
+        "label": "墨尔本 · 2022 年 12 月 10 日的 A6-EEU 与新字样",
+        "url": "https://commons.wikimedia.org/wiki/File:Emirates_A6-EEU_(Destination_Dubai_Livery)_Airbus_A380-861_Melbourne_International_Airport_(MEL_YMML)_(52553277242).jpg"
+      },
+      {
+        "label": "欧洲航空安全局 · A380-861 发动机（第 12 页）",
+        "url": "https://www.easa.europa.eu/en/downloads/7309/en#page=12"
+      }
+    ],
+    "photos": [
+      {
+        "side": "right",
+        "file": "/images/special/emirates-expo-2020-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:A6-EEU_Airbus_A380-800_Emirates_(Expo)_Gatwick_20.3.22_(51950936084).jpg",
+        "attribution": "Colin Cooke Photo",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ]
+  },
+  {
+    "id": "air-new-zealand-all-black",
+    "registration": "ZK-NZE",
+    "subtype": "Boeing 787-9",
+    "engines": "2 × Rolls-Royce Trent 1000",
+    "introducedYear": 2014,
+    "retiredYear": null,
+    "liveryStatus": "active",
+    "periodNote": "2014 年 7 月交付时已采用黑色涂装。2026 年 10 月 17 日在休斯敦、10 月 20 日在桃园拍摄的照片均可见这套涂装。",
+    "design": "机头、机身和垂尾连成一片黑色。白色航司名称排在前段舷窗上方，银蕨从后机身斜向上舒展，垂尾保留白色 koru 卷蕨标志。两台发动机短舱均为白色。",
+    "story": "2014 年 7 月，新西兰航空接收了全球首架交付的波音 787-9。一个月后，ZK-NZE 执飞 NZ103，从奥克兰飞往悉尼，再以 NZ104 返回。想从远处认出这架首发机，可以先看驾驶舱后方。黑色一路延伸到机鼻，衬出前舱上方的白色航司名称。",
+    "storyEn": "In July 2014 Air New Zealand took delivery of the world’s first 787-9. A month later ZK-NZE flew NZ103 from Auckland to Sydney and returned as NZ104. To pick out the launch aircraft from a distance, look just behind the cockpit. The black paint runs right to the nose, setting off the white airline name above the forward windows.",
+    "rightsNote": "两张实机照片均缩小后转为 WebP，保留完整画面。机身银蕨构图及航司标识的独立再发行许可待核实。实机使用 Trent 1000，站内 787-9 模型使用 GEnx-1B。",
+    "sources": [
+      {
+        "label": "波音 · 首架 787-9 交付、黑色涂装与发动机",
+        "url": "https://boeing.mediaroom.com/2014-07-09-Boeing-Air-New-Zealand-Celebrate-First-787-9-Dreamliner-Delivery"
+      },
+      {
+        "label": "Australian Aviation · ZK-NZE 首次商业载客飞行",
+        "url": "https://australianaviation.com.au/2014/08/air-new-zealand-operates-first-787-service/"
+      },
+      {
+        "label": "Australian Aviation · 787-9 机队的 Trent 1000 发动机",
+        "url": "https://australianaviation.com.au/2019/04/air-new-zealands-787-9-rolls-royce-engines-dogged-by-problems/"
+      },
+      {
+        "label": "休斯敦 · 2026 年 10 月 17 日的 ZK-NZE",
+        "url": "https://www.jetphotos.com/photo/12263512"
+      },
+      {
+        "label": "桃园 · 2026 年 10 月 20 日的 ZK-NZE",
+        "url": "https://www.jetphotos.com/photo/12266177"
+      }
+    ],
+    "photos": [
+      {
+        "side": "left",
+        "file": "/images/special/air-new-zealand-all-black-left.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand,_Boeing_787-9_ZK-NZE_%27All_Blacks%27_NRT_(27091961041).jpg",
+        "attribution": "Masakatsu Ukon",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      {
+        "side": "right",
+        "file": "/images/special/air-new-zealand-all-black-right.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98ZK-NZE%E2%80%99_Air_New_Zealand.jpg",
+        "attribution": "Hawkeye UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    ]
+  }
+]

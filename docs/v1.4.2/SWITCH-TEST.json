@@ -1,0 +1,201 @@
+{
+  "environment": "Headless Chromium, SwiftShader, intercepted local bytes, 640x400 CSS px. Private calibration artwork only. Concurrent cloud jobs. Not iPad.",
+  "results": [
+    {
+      "tier": "balanced",
+      "initial": {
+        "downloadMs": 334.59999999999854,
+        "parseMs": 42.69999999999709,
+        "firstFrameMs": 972.4000000000015,
+        "bytes": 1728848,
+        "mime": "model/gltf-binary",
+        "triangles": 174072,
+        "drawCalls": 34,
+        "geometries": 34,
+        "textures": 1,
+        "geometryBytes": 3559756,
+        "textureBytes": 0,
+        "framebufferBytes": 2048000,
+        "pixelWidth": 640,
+        "pixelHeight": 400,
+        "dpr": 1,
+        "benchmarkFps": null,
+        "benchmarkFrames": 0,
+        "benchmarkMs": 0,
+        "renderSubmissionMs": 0,
+        "state": "ready"
+      },
+      "metrics": [
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 1197.300000000003
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 57.099999999998545
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 178.5
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 75.5
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 89.30000000000291
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 57.19999999999709
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 119.70000000000437
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 99.5
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 116.10000000000582
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 84.19999999999709
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 105.69999999999709
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 95.29999999999563
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 110.89999999999418
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 57.10000000000582
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 41.900000000001455
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 55.30000000000291
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 76
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 74
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 108
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 95.59999999999854
+        },
+        {
+          "textures": 2,
+          "bytes": 11184811,
+          "ms": 53.799999999995634
+        }
+      ],
+      "rapid": [
+        false,
+        false,
+        true
+      ],
+      "after": 2,
+      "failed": true,
+      "kept": true,
+      "white": 1,
+      "fatal": null,
+      "geometryFetches": 1
+    },
+    {
+      "tier": "ultra",
+      "initial": {
+        "downloadMs": 422.5,
+        "parseMs": 61.299999999995634,
+        "firstFrameMs": 1032,
+        "bytes": 3869844,
+        "mime": "model/gltf-binary",
+        "triangles": 394384,
+        "drawCalls": 34,
+        "geometries": 34,
+        "textures": 1,
+        "geometryBytes": 8402860,
+        "textureBytes": 0,
+        "framebufferBytes": 2048000,
+        "pixelWidth": 640,
+        "pixelHeight": 400,
+        "dpr": 1,
+        "benchmarkFps": null,
+        "benchmarkFrames": 0,
+        "benchmarkMs": 0,
+        "renderSubmissionMs": 0,
+        "state": "ready"
+      },
+      "metrics": [
+        {
+          "textures": 2,
+          "bytes": 44739243,
+          "ms": 1918.199999999997
+        },
+        {
+          "textures": 2,
+          "bytes": 44739243,
+          "ms": 1103.5
+        },
+        {
+          "textures": 2,
+          "bytes": 44739243,
+          "ms": 1074.8999999999942
+        }
+      ],
+      "rapid": [
+        false,
+        false,
+        true
+      ],
+      "after": 2,
+      "failed": true,
+      "kept": true,
+      "white": 1,
+      "fatal": null,
+      "geometryFetches": 1
+    }
+  ]
+}

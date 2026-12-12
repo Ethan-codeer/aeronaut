@@ -685,6 +685,7 @@ export async function createExplorer(o: Options): Promise<ExplorerHandle> {
         const start = performance.now();
         const applied = await textures.select(asset);
         if (applied) {
+          metrics.textures = renderer.info.memory.textures;
           metrics.liveryLoadMs = asset ? performance.now() - start : undefined;
           emit(true);
         }

@@ -55,11 +55,23 @@ vi.mock("../../data/digital-hangar.json", () => ({
 vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
   default: [
     {
+      id: "747-8i-unreleased",
+      aircraftSlug: "747-8i",
+      uvVersion: "747-8i-v1",
+      airlineSlug: "unreleased",
+      nameZh: "未获授权",
+      category: "special",
+      rightsStatus: "pending-review",
+      verificationStatus: "verified",
+    },
+    {
       id: "747-8i-test-airline",
       aircraftSlug: "747-8i",
       uvVersion: "747-8i-v1",
       airlineSlug: "test-airline",
       nameZh: "测试航司",
+      rightsStatus: "cleared",
+      verificationStatus: "verified",
       category: "standard",
       museumLiverySlug: "test-airline-story",
       textures: {
@@ -75,6 +87,8 @@ vi.mock("../../data/aircraft-liveries/catalog.json", () => ({
       airlineSlug: "test-airline",
       liverySlug: "test-airline-retro",
       nameZh: "测试航司复古涂装",
+      rightsStatus: "cleared",
+      verificationStatus: "verified",
       category: "historical",
       museumLiverySlug: "test-airline-retro-story",
       textures: {
@@ -357,6 +371,7 @@ describe("independent 3D explorer UI with simulated renderer", () => {
     render(<Atlas3D slug="747-8" name="747-8" image="/test/747.webp" />);
     fireEvent.click(screen.getByRole("button", { name: /启用此机型 3D/ }));
     await screen.findByRole("button", { name: "测试航司" });
+    expect(screen.queryByRole("button", { name: "未获授权" })).toBeNull();
     expect(screen.getByRole("button", { name: "Default White" })).toBeTruthy();
     expect(screen.queryByRole("button", { name: /Ocean|Sunset|概念/ })).toBeNull();
     expect(screen.queryByRole("option", { name: "概念" })).toBeNull();
